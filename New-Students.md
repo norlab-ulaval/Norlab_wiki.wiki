@@ -45,6 +45,87 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * Keep track of all your readings via Mendeley (https://www.mendeley.com/).
 * Create tables to synthesize the papers you have read that are going to be part of your Previous Work section of a paper/thesis. An example of a table is like this:
 ![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/New_Students/images/table_articles.png)
+The selection of columns will be a challenge, but it’s part of the thinking process. Once you have a table like this, it’s easier to cluster prior work. Each cluster of work then becomes its own paragraph or sub-section in the Previous Work section. I encourage you to use Google Sheets for those tables, so I can easily peruse them.
+* Set up the proper google scholar alerts on the topic you are investigating. The alerts might serve as a way to ensure your weekly minimum reading.
+* If you want to sift through all the daily new arxiv submissions, check [here](http://www.arxiv-sanity.com/)
+* Take the time to read papers that are sometimes a little bit outside of your area of research. It’s good to have some broadness, and you never know when a paper might be useful to you. It might be 10 years down the line that you find the use for an idea you read in a paper!
+* Get involved in reading groups.
+
+***
+
+## Experimentations
+
+* **You might want to consider to Fail Fast.** Don’t stick to an idea if it will not produce results. Of course, you also need to be persistent. Find a happy trade-off between the two. Also graduate studies is like a safe-space where you are allowed to fail, without hard consequences (most of the time).
+* **Always save your intermediary results in an easily-readable format (CSV or others).** For instance, if you do tree diameter estimation, save the estimation for all trees in a single file. Then write a script that will extract the statistics from that file. That’s instead of having a giant script that takes the raw input data, performs data processing, sends it to the neural net/geometric approach, computes statistics, and produces a graph. The reason is that later on, for a journal paper extension for instance, someone else might need the raw results to plot better results.
+* **Always expect to redraw the same figure in 4 different formats.** One for the paper, one for the presentation, one for your thesis, and one for the poster. This means that you should have a script that can be easily modified to redraw the same figure. This also means that the data needed to make the plot can be accessed easily at any time. See previous item.
+* **Always have intermediary visualizations showing the data/results at various stages of the pipeline.** Think of it as a way to explain to some neophyte how your algorithm works, at each stage. Think of plotting them almost all the time, when you do your experiments. This way:
+   * You will catch bugs early.
+   * You will be able to debug easily, by seeing where the bugs appear.
+   * You often need a figure in a paper/presentation that shows the processing pipeline. You will be able to visually demonstrate the pipeline, for free.
+* **If you do deep learning on images, always check your training pipeline for bottlenecks on disk, CPU and GPU usage.** You can do this with top (or htop) and nvidia-smi -lms 500 . Your GPU must be close to 100% usage during train. If not, you have a problem. First, make sure you have the SIMD version of Pillow installed. These can increase by 400% the throughput of CPU image processing (which could solve the CPU bottleneck). Also remember that Linux does file caching in RAM. So if your dataset size on disk is smaller than like 30% of your RAM size, the linux file system will silently cache it in RAM entirely, bypassing the disk.
+* **In deep learning, nights have been invented to train or search for hyperparameters.** Think about having a generic script to run such trainings, for instance with a list of hyperparameters. In the morning, you can start your day by sifting through results. An unused GPU is a useless GPU.
+* **Six month of working on tweaking algorithms might save you three boring weeks of collecting and labelling data.** Think about it ;)
+
+***
+
+## Writing
+
+* A complete lifecycle of an idea is: Workshop paper → conference paper → journal paper.
+* Not all ideas will do the complete cycle. If the idea + experimentations are mature, we go straight to a conference paper. FSR is nice as it translates to an invitation to a journal, if the paper is good.
+* Journals are worth more, in the view of the community. They also typically gather 3-5 times more citations than conferences.
+* You will have to write a lot, to improve your scientific communication skills. The more you write, the better you will get at it.
+* You can’t write more than 2 hours a day in a productive manner. So plan to write over many days.
+* At the end of your 2 hours, you might feel that there are a few things that you would have liked to keep writing about. Pen these things down quickly. Next time you sit down to write, you already have something to get you started. Getting started is always the hardest part.
+* If it helps, just write things down as bullet lists. It will help structure the document/select what to talk about or not. Then writing becomes expanding these lists into sentences or paragraphs
+* Not everything you write will make it in the paper/thesis. But every bit of experience will stay with you.
+* It’s easier for your supervisor to guide you when he has a written-down document that he can focus all at once.
+* In my experience, it takes in general 5 iterations of corrections between a student and a supervisor before a text is in a good state.
+   * The first iteration will have a LOT of corrections. Don’t feel bad. Don’t feel intimidated.
+   * The following ones will have exponentially-decreasing number of corrections.
+* Read the following sites:
+   * [Weasel_word](https://en.wikipedia.org/wiki/Weasel_word)
+   * [How to write a good abstract](https://users.ece.cmu.edu/~koopman/essays/abstract.html)
+   * [To help you figure out what goes into an introduction vs. what goes into prior work](https://cs.stanford.edu/people/widom/paper-writing.html)
+* C Compiler rule applies: concepts should be explained/described before they are referenced!
+* Clean code rules apply too! Concepts should be declared NEAR where they are used.
+We use the package for abreviations  `\usepackage{acronym}` 
+* Use autoref. See [this site](https://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing).
+* For more packages, look at our official preamble .tex file [here](https://github.com/norlab-ulaval/latexGoodPractices/blob/master/preamble.tex).
+* Nice figures tell the whole story. When you think about a paper, you should envision **THE figure** that will capture the idea and results. Then your research work becomes producing this figure.
+* We have `Annette.Schwerdtfeger@gel.ulaval.ca` for language corrections and proofreading. Don’t hesitate to submit your nearly-final version to her. Don’t abuse her time, so only use her once per paper.
+* Do not forget punctuation in equations:
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/New_Students/images/ponctuation_in_equation.png)
+* For your thesis’ list of figures/tables, make sure you create both long and short captions in latex: \`caption[Short version for LoF]{Long version to appear next to the figure}`
+* Journal papers get frequently 4 times the number of citations than their conference versions. They are worth it.
+* Workshop papers can be good for exposure (you can have more people in a workshop track than a paper track) and to bounce ideas. And to force you in writing something, that will eventually become a conference paper.
+* Figures are very important. Well-polished figures will help your paper get accepted. For some guidelines regarding figures, see [this cheatsheet](https://drive.google.com/file/d/1mteAT-clCJ7PDZbpQKn5FWdzQj7A98MW/view?usp=sharing)
+(Thanks Johann Laconte).
+
+***
+
+## Oral presentations
+
+* A visually-pleasing presentation wins. It’s sad, but the container matters as much as the content. This is why we have marketing departments in businesses. A product won’t sell by itself. Your research IS a product.
+* Use our [Lab Logo](https://github.com/norlab-ulaval/visualIdentity). The university logo.
+* Do not use beamer or google slides. Why?
+   * Beamer: it makes it difficult to have intuitive placement of text and images, so will not be inclined to do it. And it’s nearly impossible to do animation.
+   * Google slides: the font size and arrangement by default is horrendous. When you give your talk, the network WILL be down, and you won’t be able to access your presentation online.
+* Ensure that the TAKE HOME message on each slide is clear. Why are you showing me this graph? This slide?
+* Have very limited text. Use telegraphic style.
+* Make sure you adapt your content to the audience. 
+* C Compiler rule applies: concepts should be explained/described before they are referenced!
+* Clean code rules apply too! Concepts should be declared NEAR where they are used.
+* Everybody likes to learn a little something. So if you give a talk to a research group, it’s nice to have 5-10 minutes of explaining an algorithm or a technology. 
+* Equations are nearly impossible to digest in a talk. Make sure you leave enough time to explain every term/variable in it.  With that rule in place, you will realize you won’t have enough time to explain more than a handful (one?) equation. That is why we have papers: to store and explain equations.
+* Practice many times. 10 times. Over a few days. Take notes on what are the key sentences you like. 
+* Do a practice talk in front of our group. People will get exposed to your project, and you will get invaluable feedback.
+
+## Administration
+
+* **Purchases.** The purchasing process at Laval U. is **HEAVILY regulated**, and is CONSTANTLY CHANGING. <u>Before making purchases, always consult with your supervisor.</u> Purchases of equipment MUST be done with a purchase order (*bon de commande*) or a virtual credit card number ISSUED by the university. Failure to respect these rules might mean you do not get reimbursed, or that our lab keeps accumulating negative karma. The sub-200$ rule has been abolished. 
+
+
+
 
 
 
