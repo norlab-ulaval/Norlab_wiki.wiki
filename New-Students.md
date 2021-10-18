@@ -29,6 +29,7 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * Have your supervisor help you fine-tune and proofread your demand. Ask a colleague to proof-read your demand.
 * **For master : 4 paragraphs context/problematic, one objective, methodology, impact (2-3 sentences). At least 6 references, ideally 10. NO BLANK SPACE. No need to write the title, nor to use page numbers. References DO NOT count on the 1 page limit.**
 * **For PhD : at least 3 objectives, to target 3 papers essentially.**
+* You can refer to the [Tips for Grants page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tips-for-Grants) for some details about each important shcolarships.
 
 
 ***
