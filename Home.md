@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/autonomous_animalerie.png" />
+</p>
+
+
 ![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/autonomous_animalerie.png)
 **Welcome to the Norlab's wiki**. The goal behind this tool is to assemble the knowledge acquired by every member of the laboratory. This simple platform allows to easily add or modify pages with the information that you want. Here is a small tutorial on how to modify the wiki based on [this github website](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
 
