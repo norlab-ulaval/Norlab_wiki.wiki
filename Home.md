@@ -2,6 +2,8 @@
 
 If you want to use Markdown, look at [this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for some tips.
 
+To add files like images, PDFs or others, you need to push them into the repository first, and then link them by their URL into your page. Please keep the following format when importing files into the repository: **<PAGE_NAME>/<TYPE_FILE>/<FILE_NAME>**. Here is an example: **New_Students/Images/example.png**
+
 <p align="center">
   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/autonomous_animalerie.png" />
 </p>
