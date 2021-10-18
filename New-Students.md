@@ -95,7 +95,7 @@ We use the package for abreviations  `\usepackage{acronym}`
 * We have `Annette.Schwerdtfeger@gel.ulaval.ca` for language corrections and proofreading. Don’t hesitate to submit your nearly-final version to her. Don’t abuse her time, so only use her once per paper.
 * Do not forget punctuation in equations:
 ![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/New_Students/images/ponctuation_in_equation.png)
-* For your thesis’ list of figures/tables, make sure you create both long and short captions in latex: \`caption[Short version for LoF]{Long version to appear next to the figure}`
+* For your thesis’ list of figures/tables, make sure you create both long and short captions in latex: `\caption[Short version for LoF]{Long version to appear next to the figure}`
 * Journal papers get frequently 4 times the number of citations than their conference versions. They are worth it.
 * Workshop papers can be good for exposure (you can have more people in a workshop track than a paper track) and to bounce ideas. And to force you in writing something, that will eventually become a conference paper.
 * Figures are very important. Well-polished figures will help your paper get accepted. For some guidelines regarding figures, see [this cheatsheet](https://drive.google.com/file/d/1mteAT-clCJ7PDZbpQKn5FWdzQj7A98MW/view?usp=sharing)
