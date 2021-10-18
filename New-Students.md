@@ -44,7 +44,7 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * You are only as good and knowledgeable as the number of papers you read. The more the better. Get in the habit of reading 1-3 papers per week as a background activity. During paper writing you might need to read a lot more, but quickly. Or when you are investigating an area.
 * Keep track of all your readings via Mendeley (https://www.mendeley.com/).
 * Create tables to synthesize the papers you have read that are going to be part of your Previous Work section of a paper/thesis. An example of a table is like this:
-
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/New_Students/images/table_articles.png)
 
 
 
