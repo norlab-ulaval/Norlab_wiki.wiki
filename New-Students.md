@@ -18,6 +18,10 @@ Here are the first things you need to know to start your Master / PhD on the goo
    * https://www.ift.ulaval.ca/fileadmin/ift/documents/PDF/Doctorat/Bourses-re%CC%81ussite-FESP-2018-2019-FSG.pdf
    * https://www.fsg.ulaval.ca/fileadmin/fsg/documents/PDF/Procedure-bourse-FESP-Capsule.pdf
 
+
+***
+
+
 ## Scholarships
 
 * It’s important to apply to all possible scholarships (NSERC, FR-QNT). First, it gives you money. Second, it might free up some budgets for other activities (conferences, field trips, equipment). But importantly, it helps build your academic resumé. Future scholarships depend on previous ones. Even when you apply to a professor position, we look to see if you have won any scholarships during your undergrads. Why? Because it’s the closest thing to writing a grant. And it shows your willingness to write, to sell yourself, and demonstrates your excellency.
