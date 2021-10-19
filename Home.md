@@ -1,7 +1,9 @@
-**Welcome to the Norlab's wiki**. The goal behind this tool is to assemble the knowledge acquired by every member of the laboratory. This simple platform allows to easily add or modify pages with the information that you want. Here is a small tutorial on how to modify the wiki based on [this github website](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
+**Welcome to the Norlab's wiki**. The goal behind this tool is to assemble the knowledge acquired by every member of the laboratory. This simple platform allows to easily add or modify pages with the information that you want.
+Use the menu on the right to access content of this wiki.
 
+
+Here is a small tutorial on how to modify the wiki based on [this github website](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
 If you want to use Markdown, look at [this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for some tips.
-
 To add files like images, PDFs or others, you need to push them into the repository first, and then link them by their URL into your page. Please keep the following format when importing files into the repository: **<PAGE_NAME>/<TYPE_FILE>/<FILE_NAME>**. Here is an example: **New_Students/Images/example.png**
 
 <p align="center">
