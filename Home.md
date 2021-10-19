@@ -1,5 +1,5 @@
 **Welcome to the Norlab's wiki**. The goal behind this tool is to assemble the knowledge acquired by every member of the laboratory. This simple platform allows to easily add or modify pages with the information that you want.
-Use the menu on the right to access content of this wiki.
+Use the menu on the right to access content of this wiki. :point_right:
 
 
 Here is a small tutorial on how to modify the wiki based on [this github website](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
