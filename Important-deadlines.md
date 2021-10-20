@@ -41,6 +41,7 @@
 
 * Submission deadline: Oct 7 2021 16h
 * Results announcement: End of April 2022
+* [FRQNT Scholarship for Francophonie Canadienne](https://frq.gouv.qc.ca/programme/bourses-pour-la-francophonie-canadienne-2022-2023)
 
 ## CRSNG 2022
 
