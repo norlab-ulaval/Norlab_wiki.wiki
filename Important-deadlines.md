@@ -45,6 +45,6 @@
 
 ## CRSNG 2022
 
-* [Master: Dec 1st 2021 20h](https://repertoire.bbaf.ulaval.ca/bourse/63586/bourse-detudes-superieures-du-canada-alexa[…]trise-du-crsng-sciences-naturelles-ou-genie-automne-2021)
-* [PhD: Oct 6 2021 16h](https://repertoire.bbaf.ulaval.ca/bourse/62717/bourse-detudes-superieures-du-canada-alexa[…]-du-crsng-es-d-sciences-naturelles-ou-genie-automne-2021)
+* Master: Dec 1st 2021 20h
+* PhD: Oct 6 2021 16h
 * Results announcement: April 2022
