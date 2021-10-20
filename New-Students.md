@@ -121,6 +121,8 @@ We use the package for abreviations  `\usepackage{acronym}`
 * Practice many times. 10 times. Over a few days. Take notes on what are the key sentences you like. 
 * Do a practice talk in front of our group. People will get exposed to your project, and you will get invaluable feedback.
 
+***
+
 ## Administration
 
 * **Purchases.** The purchasing process at Laval U. is **HEAVILY regulated**, and is CONSTANTLY CHANGING. <u>Before making purchases, always consult with your supervisor.</u> Purchases of equipment MUST be done with a purchase order (*bon de commande*) or a virtual credit card number ISSUED by the university. Failure to respect these rules might mean you do not get reimbursed, or that our lab keeps accumulating negative karma. The sub-200$ rule has been abolished. 
