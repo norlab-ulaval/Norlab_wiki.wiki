@@ -4,9 +4,12 @@
 
 Copy the content of the usb key in a folder named demo/ in your home folder.
 
+************** Need to modify beginning *************************
+
 ## Installing libnabo
 
-> cd ~/
+```
+cd ~/
 mkdir repos && cd repos/
 git clone git://github.com/ethz-asl/libnabo.git
 cd libnabo/
@@ -14,3 +17,141 @@ mkdir build && cd build/
 cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
 make
 sudo make install
+```
+N.B.: By default, parallel compilation is disabled. You can add the -j option
+followed by a number to set the maximum number of parallel jobs after the make
+command to allow a faster compilation. If you put nothing after -j , there will be no
+limit to the number of jobs.
+
+## Installing libpointmatcher
+
+```
+cd ~/repos/
+git clone https://github.com/ethz-asl/libpointmatcher.git
+cd libpointmatcher/
+mkdir build && cd build/
+cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo -DBUILD_SHARED_LIBS=ON ..
+make
+sudo make install
+```
+## Installing norlab_icp_mapper
+
+```
+cd ~/repos/
+git clone https://github.com/norlab-ulaval/norlab_icp_mapper.git
+cd norlab_icp_mapper/
+mkdir build && cd build/
+cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
+make
+sudo make install
+```
+
+## Fetching libpointmatcher_ros
+
+```
+cd ~/
+mkdir -p catkin_ws/src && cd catkin_ws/src/
+git clone https://github.com/norlab-ulaval/libpointmatcher_ros.git
+```
+
+## Fetching norlab_icp_mapper_ros
+
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/norlab-ulaval/norlab_icp_mapper_ros.git
+```
+
+## Fetching mapper_config_template
+
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/norlab-ulaval/mapper_config_template.git
+```
+
+## Compiling the catkin workspace
+
+```
+cd ~/catkin_ws/
+catkin_make
+```
+
+# Mapping basics
+
+## Behind the scenes
+
+Behind the scenes, the mapper node takes a lidar point cloud, registers it in the
+existing map using libpointmatcher and add it at the right place in the map. All of
+this is done while keeping track of the pose of the robot. During this process, some
+filters are applied on point clouds before and after map updates. Furthermore, between
+map updates (slow), the mapper continuously localizes the robot in the map (fast) to
+ensure good localization at all times.
+
+## Mapper configuration files
+
+The mapper configuration template contains four important files :
+
+* params/icp_config.yaml : This file contains the ICP parameters used by
+libpointmatcher to do the registration of new point clouds in the map.
+* params/input_filters_config.yaml : This file contains the list of filters which
+are applied to the new point clouds before being processed.
+* params/map_post_filters_config.yaml : This file contains the list of filters
+which are applied to the map after adding the new point cloud.
+* launch/mapper.launch : This file contains general mapping parameters (e.g. map
+density, map update conditions, etc.)
+
+************** Add image *************************
+
+## Setting up the mapper for the demo
+
+Open the file ~/catkin_ws/src/mapper_config_template/launch/mapper.launch and change
+the following parameter:
+points_in : velodyne_points -> rslidar32_points
+
+## Running the demo
+
+```
+roscore
+rosparam set use_sim_time true
+roslaunch mapper_config_template mapper.launch
+rviz -d ~/demo/config.rviz
+rosbag play ~/demo/demo.bag --clock
+```
+
+# Adjusting mapping parameters
+
+## Lowering the map density
+
+Open the file `~/catkin_ws/src/mapper_config_template/launch/mapper.launch` and change
+the following parameter:
+`min_dist_new_point : 0.03 -> 0.1`
+
+## Changing the map update condition
+
+Open the file `~/catkin_ws/src/mapper_config_template/launch/mapper.launch` and change the following parameters:
+* `map_update_condition` : `overlap` -> `distance`
+* `map_update_distance` : `0.5` -> `5`
+
+## Removing Warthog points
+
+Open the file `~/catkin_ws/src/mapper_config_template/params/input_filters_config.yaml` and add the following lines:
+```
+- BoundingBoxDataPointsFilter:
+    xMin: -1.5
+    xMax: 0.5
+    yMin: -1
+    yMax: 1
+    zMin: -1
+    zMax: 0.5
+    removeInside: 1
+```
+
+## Removing dynamic points
+
+************** Need to be finish *******************
+
+
+
+
+
+
+
