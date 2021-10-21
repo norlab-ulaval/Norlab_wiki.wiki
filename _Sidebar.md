@@ -1,3 +1,3 @@
 # [Home](Home)
 # Tutorials
-## [tips](Tips\ for\ Grants)
+## [tips](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tips-for-Grants)
