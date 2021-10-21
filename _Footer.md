@@ -1,1 +1,1 @@
-[Home](https://github.com/norlab-ulaval/Norlab_wiki/wiki)
+[Home](https://github.com/norlab-ulaval/Norlab_wiki/wiki) | [Norlab's Website](https://norlab.ulaval.ca/)
