@@ -4,6 +4,8 @@
 
 Copy the content from the Google Drive [link](https://drive.google.com/file/d/1_74Mj6WF0as-YmDcVgGX_V6sVjELzb0Y/view) in a folder named demo/ in your home folder.
 
+(This tutorial is a copy from the PDF that you will find in the downloaded folder)
+
 ## Installing libnabo
 
 ```
