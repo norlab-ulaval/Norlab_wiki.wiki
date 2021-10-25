@@ -2,9 +2,7 @@
 
 ## Copying the demonstration data
 
-Copy the content of the usb key in a folder named demo/ in your home folder.
-
-************** Need to modify beginning *************************
+Copy the content from the Google Drive [link](https://drive.google.com/file/d/1_74Mj6WF0as-YmDcVgGX_V6sVjELzb0Y/view) in a folder named demo/ in your home folder.
 
 ## Installing libnabo
 
@@ -98,8 +96,9 @@ are applied to the new point clouds before being processed.
 which are applied to the map after adding the new point cloud.
 * launch/mapper.launch : This file contains general mapping parameters (e.g. map
 density, map update conditions, etc.)
-
-************** Add image *************************
+<p align="center">
+   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/3D_mapping/images/mapper_flowchart.png" alt="drawing" width="900" height="700"/>
+</p>
 
 ## Setting up the mapper for the demo
 
@@ -116,6 +115,10 @@ roslaunch mapper_config_template mapper.launch
 rviz -d ~/demo/config.rviz
 rosbag play ~/demo/demo.bag --clock
 ```
+
+<p align="center">
+   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/3D_mapping/images/trajectory.png" alt="drawing" width="900" height="600"/>
+</p>
 
 # Adjusting mapping parameters
 
@@ -147,7 +150,38 @@ Open the file `~/catkin_ws/src/mapper_config_template/params/input_filters_confi
 
 ## Removing dynamic points
 
-************** Need to finish *******************
+Open the file `~/catkin_ws/src/mapper_config_template/params/map_post_filters_config.yaml` and add the following lines:
+
+```
+- SurfaceNormalDataPointsFilter:
+    knn: 15
+
+- CutAtDescriptorThresholdDataPointsFilter:
+    descName: probabilityDynamic
+    useLargerThan: 1
+    threshold: 0.8
+```
+Open the file `~/catkin_ws/src/mapper_config_template/launch/mapper.launch` and change the following parameter:
+
+`compute_prob_dynamic` : `false` -> `true`
+
+## Saving the map
+
+```
+rosservice call /save_map "filename:
+   data: '$HOME/demo/demo.vtk'"
+```
+
+# Final Result
+
+<p align="center">
+   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/3D_mapping/images/result.png" alt="drawing" width="600" height="400"/>
+</p>
+
+
+## Further information
+
+A detailed tutorial about the YAML configuration file of libpointmatcher is available [here](https://github.com/ethz-asl/libpointmatcher/blob/master/doc/Configuration.md). Finally, a full list of the mapper parameters and their description can be found [here](https://github.com/norlab-ulaval/norlab_icp_mapper/blob/master/README.md).
 
 
 
