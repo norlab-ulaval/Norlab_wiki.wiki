@@ -147,7 +147,7 @@ Open the file `~/catkin_ws/src/mapper_config_template/params/input_filters_confi
 
 ## Removing dynamic points
 
-************** Need to be finish *******************
+************** Need to finish *******************
 
 
 
