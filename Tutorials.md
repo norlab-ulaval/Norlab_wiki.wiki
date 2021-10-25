@@ -1,4 +1,4 @@
-This page contains a list of all the tutorials available on the Norlab's Wiki! Here is the list:
+This page contains a list of all the tutorials available on Norlab's Wiki! Here is the list:
 * [Tutorial: 3D Mapping](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping)
 * [Tutorial: Tikz](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Tikz)
 * [Tutorial: Time Synchronization](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-Time-Synchronization)
