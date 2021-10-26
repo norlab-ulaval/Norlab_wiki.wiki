@@ -6,7 +6,7 @@ First, a small presentation to explain what is Tikz and why you should use it: [
 
 ## Practical examples
 
-For those examples, you can copy the code in Overleaf directly or in your desktop LaTex application (i.e. TexStudio).
+For those examples, you can copy the code in Overleaf directly or in your desktop LaTex application (i.e. TexStudio). I suggest you to modify the code to see the effect of each command on the figure and see how the figure itself responds if you change the coordinates. 
 
 ### Robot on a trajectory
 
