@@ -1,4 +1,4 @@
-Here is a small tutorial on how to use Tikz to create figures. This tutorial was created by Johann Laconte (Thanks :tada:).
+Here is a small tutorial on how to use Tikz to create figures. This tutorial was created by [Johann Laconte](https://norlab.ulaval.ca/people/j_laconte/) (Thanks :tada:).
 
 ## Presentation
 
