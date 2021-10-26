@@ -1,4 +1,4 @@
-This tutorial was created by Simon-Pierre Deschênes (Thanks :tada:).
+This tutorial was created by [Simon-Pierre Deschênes](https://norlab.ulaval.ca/people/sp_deschenes/) (Thanks :tada:).
 
 # Preparation
 
