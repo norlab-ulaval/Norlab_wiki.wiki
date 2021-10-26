@@ -1,3 +1,5 @@
+This tutorial was created by Simon-Pierre Deschênes (Thanks :tada:).
+
 # Preparation
 
 ## Copying the demonstration data
