@@ -6,6 +6,8 @@ First, a small presentation to explain what is Tikz and why you should use it: [
 
 ## Practical examples
 
+For those examples, you can copy the code in Overleaf directly or in your desktop LaTex application (i.e. TexStudio).
+
 ### Robot on a trajectory
 
 ```
