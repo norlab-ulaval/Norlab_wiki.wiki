@@ -1,4 +1,5 @@
 ## [Home](https://github.com/norlab-ulaval/Norlab_wiki/wiki)
+## [Documents](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Documents)
 ## [Field Robotics](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Field-Robotics)
 ## [Important deadlines](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Important-deadlines)
 ## [New Students](https://github.com/norlab-ulaval/Norlab_wiki/wiki/New-Students)
