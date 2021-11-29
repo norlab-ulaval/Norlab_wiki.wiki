@@ -1,0 +1,3 @@
+Here is a list of documents that can be useful for every student sometime in their graduate studies:
+
+* [Fast track Master → PhD](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Fast-track-Master-%E2%86%92-PhD)
