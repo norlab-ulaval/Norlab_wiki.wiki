@@ -6,8 +6,6 @@ We recommend Narval for deep learning as of now (2021-2022) because it has 4 NVI
 
 *This guide was written by William Guimont-Martin, 2021*
 
-TODO table of content
-
 # Account creation
 
 First of all, you'll need a Compute Canada account to access the clusters. To do so, please see [Tips for new students](https://docs.google.com/document/d/1fk0P_4wIKaP1giUD0rtbpCtxzj3YYm797RQKklQjpuk/edit?usp=sharing). You'll see the URL to apply for an account and Philippe Giguère's sponsor code.
