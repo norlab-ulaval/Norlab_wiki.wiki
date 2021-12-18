@@ -234,7 +234,7 @@ More information is available [here](https://docs.computecanada.ca/wiki/Running_
 
 `sq`: view your queued jobs
 
-`skill <id>`: kill job with id <id>
+`1003558 <id>`: cancel job with id <id>
 
 `salloc --account=def-philg --gres=gpu:2 --cpus-per-task=4 --mem=32000M --time=5:00:00`: start an interactive job, which will allow you to test your scripts before queuing jobs
 
