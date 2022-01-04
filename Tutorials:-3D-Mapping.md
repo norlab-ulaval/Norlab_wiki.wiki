@@ -16,7 +16,7 @@ mkdir repos && cd repos/
 git clone git://github.com/ethz-asl/libnabo.git
 cd libnabo/
 mkdir build && cd build/
-cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
+cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 sudo make install
 ```
@@ -32,7 +32,7 @@ cd ~/repos/
 git clone https://github.com/ethz-asl/libpointmatcher.git
 cd libpointmatcher/
 mkdir build && cd build/
-cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo -DBUILD_SHARED_LIBS=ON ..
+cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 sudo make install
 ```
@@ -43,7 +43,7 @@ cd ~/repos/
 git clone https://github.com/norlab-ulaval/norlab_icp_mapper.git
 cd norlab_icp_mapper/
 mkdir build && cd build/
-cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
+cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 sudo make install
 ```
