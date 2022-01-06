@@ -1,7 +1,7 @@
 # Motivation
 Typically, a robotic system is composed of multiple sensors, each streaming data with their own timestamps.
 In order to put in relation these different measurements, it is important that they are timestamped in a coherent way.
-For instance, if a camera detects that a car must take a left turn in 5 seconds and that the command is sent six seconds later, a crash can occur.
+For instance, if a camera detects that a car must take a left turn in 5 seconds and that the command is sent 6 seconds later, a crash can occur.
 In order to ensure coherent timestamping of all the data, the clocks of the different devices on the robot must be synchronized.
 
 # Network Time Protocol (NTP)
