@@ -125,7 +125,7 @@ sudo hwclock
 It is possible to see which time sources are used by using the following command:  
 ```
 chronyc sources -v
-``  
+```  
 If more information about time synchronization is wanted, the following command can be used:  
 ```
 chronyc tracking
