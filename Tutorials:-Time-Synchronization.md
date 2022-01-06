@@ -10,7 +10,7 @@ In order to ensure coherent timestamping of all the data, the clocks of the diff
 This protocol is used to synchronize the clocks of multiple devices over a network.
 To do so, packets are sent between devices with information about the current time of their clock.
 <p align="center"><img src="https://i.imgur.com/AAeUECJ.png"/></p>
-If a client sends its current time to a server at time t0, there will be a communication delay and the packet will be received on the server at time t1.
+If a client sends a packet to a server at time t0, there will be a communication delay and the packet will be received on the server at time t1.
 Then, if the server sends back a packet to the client at time t2, there will be another communication delay and the packet will be received by the client at time t3.
 Times t0 and t3 were stamped by the client clock while times t1 and t2 were stamped by the server clock.
 Knowing all these timestamps and assuming that the communication delays between the client and server were the same in both directions, it is possible to synchronize a client clock to a server clock.
