@@ -1,3 +1,5 @@
+This tutorial was created by [Simon-Pierre Deschênes](https://norlab.ulaval.ca/people/sp_deschenes/) (Thanks :tada:).
+
 # Motivation
 Typically, a robotic system is composed of multiple sensors, each streaming data with their own timestamps.
 In order to put in relation these different measurements, it is important that they are timestamped in a coherent way.
