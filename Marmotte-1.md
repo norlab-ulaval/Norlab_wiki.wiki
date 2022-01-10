@@ -3,5 +3,4 @@
 
 
 # Platform
-* HD2 Treaded Tank Robot Platform from ([superdroidrobots.com](https://www.superdroidrobots.com/shop/item.aspx/hd2-treaded-
-atr-tank-robot-platform/789/))
+* HD2 Treaded Tank Robot Platform from ([superdroidrobots.com](https://www.superdroidrobots.com/shop/item.aspx/hd2-treaded-atr-tank-robot-platform/789/))
