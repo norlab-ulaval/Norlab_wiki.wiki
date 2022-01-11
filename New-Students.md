@@ -67,7 +67,7 @@ The selection of columns will be a challenge, but it’s part of the thinking pr
    * You often need a figure in a paper/presentation that shows the processing pipeline. You will be able to visually demonstrate the pipeline, for free.
 * **If you do deep learning on images, always check your training pipeline for bottlenecks on disk, CPU and GPU usage.** You can do this with top (or htop) and nvidia-smi -lms 500 . Your GPU must be close to 100% usage during train. If not, you have a problem. First, make sure you have the SIMD version of Pillow installed. These can increase by 400% the throughput of CPU image processing (which could solve the CPU bottleneck). Also remember that Linux does file caching in RAM. So if your dataset size on disk is smaller than like 30% of your RAM size, the linux file system will silently cache it in RAM entirely, bypassing the disk.
 * **In deep learning, nights have been invented to train or search for hyperparameters.** Think about having a generic script to run such trainings, for instance with a list of hyperparameters. In the morning, you can start your day by sifting through results. An unused GPU is a useless GPU.
-* **Six month of working on tweaking algorithms might save you three boring weeks of collecting and labelling data.** Think about it ;)
+* **Six month of working on tweaking algorithms might save you three boring weeks of collecting and labelling data.** Think about it :wink:
 
 ***
 
