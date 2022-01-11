@@ -4,5 +4,6 @@
 ## [Important deadlines](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Important-deadlines)
 ## [New Students](https://github.com/norlab-ulaval/Norlab_wiki/wiki/New-Students)
 ## [Norlab's Robots](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab's-Robots)
+## [Recipes](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Recipes)
 ## [Tips for Grants](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tips-for-Grants)
 ## [Tutorials](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials)
