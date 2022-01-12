@@ -22,7 +22,8 @@ vim hri.config.yaml
 * To change the linear speed, comment the line with the `scale_linear` value and create your own `scale_linear` value. The speed value is calculated like this:
 ```
 We know from experiements that a value of 0.0015 is approximately 1.5 m/s with the wheels.
-We need to apply a speed factor related to type of wheels mount on the Warthog. For the wheels, the factor is F = 1. For the tracks, the factor is F = 0.6632.
+We need to apply a speed factor related to type of wheels mount on the Warthog. 
+For the wheels, the factor is F = 1. For the tracks, the factor is F = 0.6632.
 So, if by example you want a speed of v = 0.25 m/s with the tracks, you will do the following:
 
 speed_value = [(v/1.5) x 0.0015] / F
