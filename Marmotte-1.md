@@ -3,4 +3,14 @@
 
 
 # Platform
+This is a platform ordered from superdroidrobots.com. An existing model was modified by the manufacturer to fit the specific needs of our equipment on board.
 * HD2 Treaded Tank Robot Platform from ([superdroidrobots.com](https://www.superdroidrobots.com/shop/item.aspx/hd2-treaded-atr-tank-robot-platform/789/))
+
+# Motors
+Our robot uses two motors with encoders, and two without. The motors chosen are the IG52-04 24VDC 285 RPM Gear Motors
+* Link to motors ([with encoders]( https://www.superdroidrobots.com/shop/item.aspx/ig52-04-24vdc-285-rpm-gear-motor-with-encoder/843/))
+* Link to motors ([without encoders](https://www.superdroidrobots.com/shop/item.aspx/ig52-04-24vdc-285-rpm-gear-motor/871/))
+
+# Motor controller
+The hardware used to communicate from the computer and send commands directly to the motors is the Roboclaw 2X30A Motor Controller from basic micro
+* Link to ([Roboclaw]( https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html))
