@@ -8,3 +8,40 @@
 * Model: Dalsa Genie Nanon C1920 ([website link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/)
 * To tranfer the images from the camera to the Warthog computer, the ethernet card called **enp4s0** on linux _(need to verify if it is the complete name, but is the port LAN4 of the computer)_ now take Jumbo Packets. Regular ethernet connection supports 1500 bytes packet, but by enabling Jumbo Packets, we can send packets as large as 9000 bytes. It allows the camera to increase its number of Frame Per Second (FPS). The command to change the size of the packet is done in the **rc.local** each time the computer boots.
 
+# Warthog's speed (from controller)
+To modify the speed sends by the controller, follow these steps:
+
+* Connect to the low-level computer with SSH and go in this config folder
+```
+roscd warthog_teleop_twist_joy/config
+```
+* Enter the file
+```
+vim hri.config.yaml
+```
+* To change the linear speed, comment the line with the `scale_linear` value and create your own `scale_linear` value. The speed value is calculated like this:
+```
+We know from experiements that a value of 0.0015 is approximately 1.5 m/s with the wheels.
+We need to apply a speed factor related to type of wheels mount on the Warthog. For the wheels, the factor is F = 1. For the tracks, the factor is F = 0.6632.
+So, if by example you want a speed of v = 0.25 m/s with the tracks, you will do the following:
+
+speed_value = [(v/1.5) x 0.0015] / F
+speed_value = [(0.25/1.5) x 0.0015] / 0.6332
+speed_value = 0.000395 m/s
+```
+
+* When the speed is changed, save the file. You now need to kill the node and restart it to apply the changes. There are two methods:
+1. Manually kill and restart the node from the terminal. 
+* First, kill the node
+```
+rosnode kill /hri_teleop_twist_joy
+```
+* Then, **in a screen**, restart it
+```
+roslaunch warthog_teleop_twist_joy teleop.launch
+```
+2. Just reboot the whole computer by powering off the Warthog and reboot it.
+
+
+
+
