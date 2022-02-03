@@ -34,4 +34,4 @@ Recipe from Dominic Baril
 * Lower the heat to low, let cook for two hours with a closed lid
 * Cook one more hour with an open lid, or until the sauce has a good degree of thickness
 
-![](https://github.com/norlab-ulaval/Norlab_wiki/blob/Recipes/spaghetti_sauce.jpg)
+![](https://github.com/norlab-ulaval/Norlab_wiki/Recipes/spaghetti_sauce.jpg)
