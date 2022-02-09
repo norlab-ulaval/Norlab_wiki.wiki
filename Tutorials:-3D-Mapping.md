@@ -172,7 +172,7 @@ Open the file `~/catkin_ws/src/mapper_config_template/launch/mapper.launch` and 
 ## Saving the map
 
 ```
-rosservice call /save_map "filename:
+rosservice call /save_map "map_file_name:
    data: '$HOME/demo/demo.vtk'"
 ```
 
