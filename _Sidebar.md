@@ -1,4 +1,5 @@
 ## [Home](https://github.com/norlab-ulaval/Norlab_wiki/wiki)
+## [Datasets](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Datasets)
 ## [Documents](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Documents)
 ## [Field Robotics](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Field-Robotics)
 ## [Important deadlines](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Important-deadlines)
