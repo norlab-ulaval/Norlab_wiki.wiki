@@ -6,9 +6,9 @@ Recipe from Dominic Baril
 
 ---
 
-## Ingredients:
+# Ingredients:
 
-# Base
+## Base
 
 * 1X [pack of deep dish pie shells](https://www.iga.net/en/product/pie-shellsdeep-dish-all-vegetable/00000_000000006872100857)
 * 8 eggs
@@ -16,13 +16,13 @@ Recipe from Dominic Baril
 * Thyme
 * Salt and pepper
 
-# Filling
+## Filling
 
 * Half a [pack of feta cheese cubes](https://www.iga.net/en/product/feta-cheesein-brine--pieces/00000_000000006354999102) 
 * Two small or one big branch of leek
 * Optional : Filling can be switched for tomatoes, brocoli, ham or many more, be creative!
 
-## Steps:
+# Steps:
 
 * Whisk all the eggs and cream in a large bowl until uniform;
 * Add salt, pepper and thyme to the egg mix;
