@@ -13,5 +13,13 @@ Two versions of the dataset are present. "with_mapping" includes the localizatio
 
 In order to save space, we have only recorded the lidar packets, and not the full scans. Thus, the lidar driver is required to re-compute the lidar point clouds in post-processing. Please follow the following steps:
 
-* Add the [Robosense lidar drivers](https://github.com/norlab-ulaval) in your catkin workspace;
+* Add the [Robosense lidar drivers](https://github.com/norlab-ulaval/ros_rslidar) in your catkin workspace;
 * Add our [Norlab Rosbag play package](https://github.com/norlab-ulaval/norlab_bag_player) to your catkin workspace;
+
+Then use the following command:
+
+```
+roslaunch norlab_bag_player warthog.launch bagfile:="<PATH_TO_BAG>"
+```
+
+You can also use the "rate" and "start" arguments to adjust playback rate and start time.
