@@ -2,4 +2,4 @@ This section is dedicated to regrouping all information on relevant datasets for
 
 # Homemade datasets:
 
-* [Kilometer-scale autonomous navigation in subarctic forests: challenges and lessons learned]()
+* [Kilometer-scale autonomous navigation in subarctic forests: challenges and lessons learned](https://github.com/norlab-ulaval/Norlab_wiki/wiki/kilometer-scale-autonomous-navigation-in-subarctic-forests:-challenges-and-lessons)
