@@ -1,5 +1,9 @@
 This page is dedicated to sharing our dataset for our paper entitled "Kilometer-scale autonomous navigation in subarctic forests: challenges and lessons learned", available [here](https://arxiv.org/abs/2111.13981). The dataset consists of a ".bag" file for every run documented in the paper.
 
+<p align="center">
+  <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Datasets/fr2021/warthog_fr2021.jpg" />
+</p>
+
 # Fetching the data
 
 You can start downloading the data by clicking on this [link](
