@@ -117,7 +117,7 @@ roscore
 rosparam set use_sim_time true
 roslaunch mapper_config_template mapper.launch
 rviz -d ~/demo/config.rviz
-rosbag play ~/demo/demo.bag --clock
+rosbag play ~/demo/demo.bag --clock --keep-alive
 ```
 
 <p align="center">
