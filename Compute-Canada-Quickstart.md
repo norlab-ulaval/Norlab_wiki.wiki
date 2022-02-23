@@ -110,6 +110,8 @@ ln -s path/to/your/dataset <dataset-name>  # TODO change path and dataset name
 
 # SLURM jobs
 
+For more information about SLURM: [Basic Configuration and Usage](https://slurm.schedmd.com/slurm_ug_2011/Basic_Configuration_Usage.pdf)
+
 We can now create jobs. To do so, create a .sh file and paste the following inside:
 
 ```bash
