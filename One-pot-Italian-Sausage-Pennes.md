@@ -21,6 +21,6 @@ Recipe from Jean-Michel Fortin
 2. Add the sausage meat and cook about 5 minutes.
 3. Pour in the broth and add the pasta. Bring to a boil, then reduce the heat to medium and simmer, half covered, until the pasta is al dente and the liquid has been almost completely absorbed, stirring occasionally, about 12 minutes (if the pasta absorb the liquid too quickly, add a little broth).
 4. When the pasta is almost cooked, add the spinach and the sundried tomatoes and cover until tender. Proceed in batches if necessary, as fresh spinach is bulky.
-5. Remove from the heat, stir in the Parmesan, salt and pepper and serve.
+5. Remove from the heat, stir in the parmesan, salt and pepper and serve.
 
 
