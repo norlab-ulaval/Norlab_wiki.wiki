@@ -5,10 +5,10 @@ Cooking Time : **30 minutes**
 Recipe from Jean-Michel Fortin
 
 ## Ingredients
-* 1 Pack of 400g penne
+* 1 [Pack of 400g penne](https://www.iga.net/fr/produit/pates-alimentairespenne-rigate/00000_000000007680801115)
 * 4 Italian sausages of your choosing, cut in small pieces
-* 1 Pack of 142g baby spinach
-* ½ a jar of Julienne Sundried Tomatoes
+* 1 [Pack of 142g baby spinach](https://www.iga.net/fr/produit/saladede-jeunes-epinards/00000_000000088804800004)
+* ½ a jar of [Julienne Sundried Tomatoes](https://www.iga.net/fr/produit/tomates-secheesau-soleil-tranchees/00000_000000005582301942)
 * 3 cups of chicken or vegetable broth
 * 2 cloves of garlic, chopped
 * 1 onion (yellow or red), chopped
