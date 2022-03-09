@@ -28,5 +28,5 @@ Simple as 1, 2, 3 and the best way to discover tofu! You can eat it with anythin
 7. Mix all the ingredients of your chosen sauce. Add a little bit of water if it's too thick.
 8. When the tofu is cooked, put it on a bed of rice and pour the sauce on top. Serve with vegetables and enjoy ! 
 
-Note : You can also eat this tofu with anything, for example in wraps or salads. I once tried it in a general tao sauté and it was delicious! I suggest this sauce.
+Note : You can also eat this tofu with anything, for example in wraps or salads. I once tried it in a general tao sauté and it was delicious! I suggest this [sauce](https://www.iga.net/fr/produit/saucegeneral-tao/00000_000000062845683089).
 
