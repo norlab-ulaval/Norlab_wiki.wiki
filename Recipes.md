@@ -5,5 +5,7 @@ Here is a list of recipes that are simples and often very quick to cook! Enjoy :
 * [Easy and hearty lasagna](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Easy-and-hearty-lasagna)
 * [Indian-Style Oven-Cooked Feta](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Indian-Style-Oven-Cooked-Feta)
 * [Israeli couscous](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Israeli-Couscous)
+* [Magic Tofu](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Magic-Tofu)
 * [Norlab quiche](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab-quiche)
+* [One pot Italian Sausage Pennes](https://github.com/norlab-ulaval/Norlab_wiki/wiki/One-pot-Italian-Sausage-Pennes)
 * [Vegetarian spaghetti sauce](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Vegetarian-spaghetti-sauce)
