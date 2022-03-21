@@ -21,3 +21,13 @@ It is necessary to do a clean installation to make sure you have the latest remm
 
 ## Connect to a desktop
 Lastly, you will want to follow [this procedure](https://ulavaldti.sharepoint.com/sites/FSGSTISP/SitePages/Laboratoire-%C3%A0-distance.aspx#connexion-avec-linux) and connect to a remote desktop, you now have access to a powerful Windows machine.
+
+## Extras : Newer version of Remmina using a APT PPA repository (for advanced users)
+
+As noted on [Remmina's website](https://remmina.org/how-to-install-remmina/#ubuntu), the Remmina PPA is looking for a maintainer, and it’s not actively updated, as of writing. Yet, the current version of Remmina on Ubuntu 18.04 is [`Remmina 1.2.0-rcgit-29`](https://packages.ubuntu.com/bionic/gnome/remmina). To have the latest Remmina version available with `aptitude` (version `1.4.23` as of writing), we can add the [Remmina Next PPA repository](https://launchpad.net/~remmina-ppa-team/+archive/ubuntu/remmina-next) to apt :
+
+```sh
+sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
+sudo apt update
+sudo apt install remmina remmina-plugin-rdp remmina-plugin-secret
+```
