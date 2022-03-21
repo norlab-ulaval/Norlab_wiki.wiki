@@ -3,3 +3,4 @@ This page contains a list of all the tutorials available on Norlab's Wiki! Here 
 * [Tutorial: Tikz](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Tikz)
 * [Tutorial: Time Synchronization](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-Time-Synchronization)
 * [Tutorial: Compute Canada Quickstart](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Compute-Canada-Quickstart)
+* [Tutorial: Remote Windows Desktop](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-How-to-connect-to-remote-a-remote-Windows-Desktop-on-campus-from-Ubuntu)
