@@ -5,6 +5,7 @@ Estimated cooking time: **20 minutes**
 Estimated resting time: **about 1 hour**
 
 Recipe by Damien LaRocque, Quantities for Olivier Gamache :wink: 
+
 ---
 
 ## Ingredients
