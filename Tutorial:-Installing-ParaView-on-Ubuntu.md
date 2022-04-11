@@ -70,7 +70,7 @@ There we go ! We now have `.vtk` files with a ParaView MIME type and with ParaVi
 
 ## Create Desktop Entry
 
-We now need to configure Ubuntu in order to include ParaView in the list of applications that can used to open `.vtk` files. For that, we must create a Desktop Entry that could be used to launch ParaView from the _Activities_ Menu. Luckily for us, there is a ParaView desktop file in `/opt/paraview/share/applications`. We can copy it in the appropriate directory
+We now need to configure Ubuntu in order to include ParaView in the list of applications that can used to open `.vtk` files. For that, we must create a Desktop Entry that could be used to launch ParaView from the _Activities_ Menu. Luckily for us, there is a ParaView desktop file in `/opt/paraview/share/applications`. We can copy it in the appropriate directory :
 
 ```sh
 cp /opt/paraview/share/applications/org.paraview.ParaView.desktop ~/.local/share/applications/paraview.desktop
