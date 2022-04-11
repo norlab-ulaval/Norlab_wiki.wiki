@@ -4,7 +4,7 @@ As lots of lab members may tell you, ParaView is very useful for analyzing point
 sudo apt install paraview
 ```
 
-Yet, the `apt` version of ParaView can easily be outdated compared to the latest releases on the official website : as of writing, `apt` only installs ParaView `5.4.1` on Ubuntu 18.04, while the [ParaView's website](https://www.paraview.org/download/) yields ParaView `5.10.1`.
+Yet, the `apt` version of ParaView can easily be outdated compared to the latest releases on the official website : as of writing, `apt` only installs ParaView `5.4.1` on Ubuntu 18.04, while [ParaView's website](https://www.paraview.org/download/) yields ParaView `5.10.1`.
 
 ## Download ParaView, untar it, add ParaView to path
 
