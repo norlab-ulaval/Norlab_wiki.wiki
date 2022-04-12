@@ -13,7 +13,7 @@ Copy the content from the Google Drive [link](https://drive.google.com/file/d/1_
 ```
 cd ~/
 mkdir repos && cd repos/
-git clone git://github.com/ethz-asl/libnabo.git
+git clone https://github.com/ethz-asl/libnabo.git
 cd libnabo/
 mkdir build && cd build/
 cmake -DCMAKE_BUILD_TYPE=Release ..
