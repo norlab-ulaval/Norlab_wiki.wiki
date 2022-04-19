@@ -43,6 +43,9 @@ roslaunch warthog_teleop_twist_joy teleop.launch
 ```
 2. Just reboot the whole computer by powering off the Warthog and reboot it.
 
+# Teach and Repeat:
+A tutorial on how to perform a basic teach-and-repeat session with the Warthog can be found [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-Warthog-Teach-and-Repeat).
+
 
 
 
