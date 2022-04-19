@@ -46,6 +46,11 @@ Reattach the screen where you launched the rosbag record and kill the process. A
 rosservice call /stop_recording
 ```
 
+It is recommended to smooth the trajectory at the end of the teach to make it easier for the controller to follow the path. This is done by calling:
+```
+rosservice call /smooth_trajectory
+```
+
 # Repeat Phase
 The repeat phase consists in following a given route in an autonomous way.
 
