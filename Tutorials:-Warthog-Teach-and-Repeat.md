@@ -11,7 +11,7 @@ Then, check that the PC is connected to the robot's Wifi network called warthog_
 You can connect your PC to the Warthog via SSH.
 
 ```
-ssh warthog-high-level
+ssh robot@robot-snow
 ```
 
 # Teach Phase
@@ -57,7 +57,7 @@ roslaunch wiln warthog.launch
 
 If you just recorded the trajectory, it should still be in the active memory of the robot. If it is not, load the ltr file of your trajectory.
 ```
-rosservice call /load_str <file_name>
+rosservice call /load_ltr <file_name>
 ```
 
 You can then start the repeat phase.
@@ -90,11 +90,11 @@ sudo umount SSD_mountPoint
 
 # Turning off
 
-If the SSH connection was not active anymore, start it again with ```ssh warthog-high-level``` and:
+If the SSH connection was not active anymore, start it again with ```ssh robot@robot-snow``` and:
 ```
 sudo poweroff
 exit
-ssh warthog-low-level
+ssh administrator@cpr-lav07
 sudo poweroff
 exit
 ```
