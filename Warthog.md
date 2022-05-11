@@ -2,7 +2,7 @@
 ---
 
 # Computer:
-* The computer model is AIV-Q170V1FL ([website link](https://www.landitec.com/products/in-vehicle-computer/aiv-q170v1fl-detail/))
+* The computer model is AIV-Q170V1FLS-OBD ([website link](https://www.landitec.com/products/in-vehicle-computer/aiv-q170v1fl-detail/))([manual link](https://www.acrosser.com/Download/Q170V1FL-S610-100-004-UsersManual.pdf))
 
 # Camera:
 * Model: Dalsa Genie Nanon C1920 ([website link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
