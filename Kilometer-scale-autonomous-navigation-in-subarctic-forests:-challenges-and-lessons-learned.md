@@ -6,9 +6,7 @@ This page is dedicated to sharing our dataset for our paper entitled "Kilometer-
 
 # Fetching the data
 
-You can start downloading the data by clicking on this [link](
-http://norlab.s3.valeria.science/fr2021_dataset/winter_dataset.zip/winter.zip?AWSAccessK[…]es=1674738102&Signature=FbrD3017RAJkhZrPnnYCPRb1%2F3Q%3D
-)
+You can start downloading the data by clicking on this [link](http://norlab.s3.valeria.science/fr2021_dataset/winter_dataset.zip/winter.zip?AWSAccessK[…]es=1674738102&Signature=FbrD3017RAJkhZrPnnYCPRb1%2F3Q%3D)
 The download size is 128GB and the uncompressed data is 245GB.
 
 Two versions of the dataset are present. "with_mapping" includes the localization mapping that was computed realtime and "no_mapping" includes the same data, with mapping filtered out.
