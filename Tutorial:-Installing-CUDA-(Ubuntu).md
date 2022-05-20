@@ -4,7 +4,9 @@ This post is here in case anyone ever has to deal with setting up CUDA, which ca
 
 <h2>First off</h2>
 
-I recommend using GPU driver **nvidia-driver-510** (not the server driver). To do this, open Additional Drivers in your Ubuntu apps. If you can't select the driver, run the following command, reboot, and try again afterwards: `sudo ubuntu-drivers install`
+I recommend using GPU driver **nvidia-driver-510** (not the server driver). To do this, open Additional Drivers in your Ubuntu apps. If you can't select the driver, run the following command, reboot, and try again afterwards:
+
+`sudo ubuntu-drivers install`
 
 <h2 id="with-anaconda">With PyTorch</h2>
 
