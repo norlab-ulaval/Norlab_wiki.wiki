@@ -18,7 +18,7 @@ MUNGEUSER=991
 
 Use [Slurm Configuration Tool](https://slurm.schedmd.com/configurator.easy.html) to generate configuration files. Here's the parameters we used:
 
-![Config used](configurator.png)
+![Config used](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Exx_Slurm_Setup/images/configurator.png)
 
 Put the generated configurations into /etc/slurm.
 
