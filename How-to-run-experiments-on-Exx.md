@@ -153,7 +153,7 @@ You can then see the queued jobs using:
 squeue
 ```
 
-`To cancel the job with id `<id>`, use:
+To cancel the job with id `<id>`, use:
 
 ```bash
 scancel <id>
