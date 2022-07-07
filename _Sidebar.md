@@ -8,3 +8,4 @@
 ## [Recipes](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Recipes)
 ## [Tips for Grants](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tips-for-Grants)
 ## [Tutorials](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials)
+## [Exx Server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-server)
