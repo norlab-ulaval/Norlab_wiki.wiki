@@ -1,6 +1,7 @@
 Here's some useful resources for the Exx server.
 
 - [How to setup Slurm for the Exx server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-Slurm-Setup)
+- [How to run jobs on the Exx server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/How-to-run-experiments-on-Exx)
 
 Specs:
 ```
