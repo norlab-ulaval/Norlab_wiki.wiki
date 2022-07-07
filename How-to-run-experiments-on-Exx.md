@@ -4,8 +4,10 @@ This guide's purpose is to be a quickstart guide to run jobs on the Exx server.
 
 ## SSH access
 
+The IP of the server is written on the server.
+
 ```bash
-ssh <username>@132.203.26.15
+ssh <username>@<ip>
 ```
 
 ## Transfer data to the server
@@ -13,7 +15,7 @@ ssh <username>@132.203.26.15
 Run `sftp` to enter the tool prompt:
 
 ```bash
-sftp <username>@132.203.26.15
+sftp <username>@<ip>
 ```
 
 Once inside `sftp`, run the following commands to transfer files
