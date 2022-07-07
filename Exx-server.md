@@ -1,6 +1,6 @@
 Here's some useful resources for the Exx server.
 
-TODO link to Slurm and quickstart pages
+- [How to setup Slurm for the Exx server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-Slurm-Setup)
 
 Specs:
 ```
