@@ -1,6 +1,8 @@
 # Add any interesting information about Marmotte 1 that could help others students!
 ---
 
+# Technical Report
+Here is document giving informations about Marmotte's motors, batteries and general specs: [Click here](https://github.com/norlab-ulaval/MarmotteTechnical)
 
 # Platform
 This is a platform ordered from superdroidrobots.com. An existing model was modified by the manufacturer to fit the specific needs of our equipment on board.
