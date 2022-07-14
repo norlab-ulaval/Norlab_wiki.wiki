@@ -99,6 +99,8 @@ services:
     stdin_open: true
     tty: true
     ipc: host
+    environment:
+      - CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES}
     # Add entries to volume to access data on the host computer
     volumes:
       - local/path:remote/path
