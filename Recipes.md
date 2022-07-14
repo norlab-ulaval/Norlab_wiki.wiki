@@ -10,3 +10,4 @@ Here is a list of recipes that are simples and often very quick to cook! Enjoy :
 * [Norlab quiche](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab-quiche)
 * [One pot Italian Sausage Pennes](https://github.com/norlab-ulaval/Norlab_wiki/wiki/One-pot-Italian-Sausage-Pennes)
 * [Vegetarian spaghetti sauce](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Vegetarian-spaghetti-sauce)
+* [Odometry](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Odometry-Stack)
