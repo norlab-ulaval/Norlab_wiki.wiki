@@ -73,7 +73,7 @@ sudo yum install nvidia-container-toolkit -y
 Verify that you can see GPUs from docker containers:
 
 ```bash
-docker run --rm --gpus all -e NVIDIA_VISIBLE_DEVICES=all nvidia/cuda:11.0-base nvidia-smi
+docker run --rm --gpus all -e NVIDIA_VISIBLE_DEVICES=all pytorch/pytorch:1.10.0-cuda11.3-cudnn8-devel nvidia-smi
 ```
 
 ## Running your projects in Docker
