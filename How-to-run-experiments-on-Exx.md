@@ -160,6 +160,13 @@ You can then see the queued jobs using:
 squeue
 ```
 
+See more information on running jobs:
+
+```bash
+export SQUEUE_FORMAT="%.18i %.9P %.8j %.8u %.2t %.10M %.6D %.20e %.10E %b"
+squeue
+```
+
 To cancel the job with id `<id>`, use:
 
 ```bash
