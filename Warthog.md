@@ -47,5 +47,14 @@ roslaunch warthog_teleop_twist_joy teleop.launch
 A tutorial on how to perform a basic teach-and-repeat session with the Warthog can be found [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Teach-and-Repeat).
 
 
+# Motors and Encoders specs
+
+## Dynoplot
+
+![Dynoplot](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/warthog/dynoplot.png)
+
+## Encoders
+
+![Encoders](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/encoder.png)
 
 
