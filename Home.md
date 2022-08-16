@@ -9,3 +9,9 @@ To add files like images, PDFs or others, you need to push them into the reposit
 <p align="center">
   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/autonomous_animalerie.png" />
 </p>
+
+Looking to edit the wiki locally ?
+
+```console
+$ git clone ssh://git@github.com/norlab-ulaval/Norlab_wiki.wiki.git
+```
