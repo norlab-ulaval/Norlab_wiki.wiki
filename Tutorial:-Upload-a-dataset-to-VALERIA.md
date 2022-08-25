@@ -8,4 +8,16 @@ The University provided access to cutting edge data storage and transfer solutio
 
 * Once your account is created, you need to ask for permission to access to the storage. For example, François has a /norlab repository.
 
-* You then need to configure your access to the storage. If you are on Ubuntu, the easiest client to configure is rclone. Follow the [steps shown on this page](https://doc.s3.valeria.science/fr/stockage/s3/clients/rclone.html) to configure it on your local computer.
+* You then need to configure your access to the storage. If you are on Ubuntu, the easiest client to configure is rclone. Follow the [steps shown on this page](https://doc.s3.valeria.science/fr/stockage/s3/clients/rclone.html) to configure it on your local computer. You will need to enter your access keys, which can be found on your [VALERIA dashboard](https://doc.s3.valeria.science/fr/stockage/s3/clients/rclone.html).
+
+* Once your rclone is configured to have access to VALERIA's S3 storage, you should see the following return when entering the `rclone config` command:
+
+```
+Current remotes:
+
+Name                 Type
+====                 ====
+VALERIAS3            s3
+```
+
+
