@@ -1,4 +1,4 @@
-This page is dedicated to sharing our dataset for our paper entitled ["Kilometer-scale autonomous navigation in subarctic forests: challenges and lessons learned"](https://arxiv.org/abs/2111.13981). 
+This page is dedicated to sharing our dataset for our paper entitled ["Kilometer-scale autonomous navigation in subarctic forests: challenges and lessons learned"](https://fieldrobotics.net/Field_Robotics/Volume_2_files/Vol2_50.pdf). 
 The dataset consists of a `.bag` file for every run documented in the paper.
 
 <p align="center">
@@ -9,7 +9,19 @@ The dataset consists of a `.bag` file for every run documented in the paper.
 
 :point_right: [Download data here](http://norlab.s3.valeria.science/fr2021_dataset/winter_dataset.zip/winter.zip?AWSAccessKeyId=5V3YMT506FUVIZE75QOB&Expires=1674738102&Signature=FbrD3017RAJkhZrPnnYCPRb1%2F3Q%3D) (zip file of 128 GB) 
 
-Two versions of the dataset are present. "with_mapping" includes the localization mapping that was computed in real time and "no_mapping" includes the same data, with mapping filtered out.
+Two versions of the dataset are present. "with_mapping" includes the localization mapping that was computed in real time and "no_mapping" includes the same data, with mapping filtered out. Table 2 in the Field Report paper documents all runs.
+
+We have also added the data for runs that have been conducted in the month of October. The following link can be used to access the data for these runs.
+
+:point_right: [Download october data here](http://norlab.s3.valeria.science/fr2021_dataset/october_dataset/october_nomap.zip?AWSAccessKeyId=5V3YMT506FUVIZE75QOB&Expires=1747772839&Signature=KfefaHiC62fCOJo25yX97JZeyUc%3D) (zip file of 22 GB) 
+
+The following table documents the runs for the latter october dataset
+
+| Run ID       | Path      | Start POI  | End POI    | Success    |
+|--------------|-----------|------------|------------|------------|
+| 1            | A         | Garage     | Cabin      |:heavy_check_mark:|
+| 2            | B         | Cabin      | Garage     |:X:|
+| 3            | C         | Garage     | Garage     |:heavy_check_mark:|
 
 # Running the data
 
