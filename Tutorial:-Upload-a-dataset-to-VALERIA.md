@@ -30,4 +30,14 @@ VALERIAS3            s3
 
 # Creating a link for anyone to download your dataset
 
-* 
+* Once your files are uploaded in the S3 storage, you might want to create a link for quick remote access to share your dataset with the community. To do so, you will need to use the [`s3cmd`](https://doc.s3.valeria.science/fr/stockage/s3/clients/s3cmd.html) client instead. You can access it through a terminal via the [JupyterHub server](https://jupyter.valeria.science/hub/spawn) on VALERIA.
+
+* Once on JupyterHub, open a terminal and enter the following command:
+
+```
+s3cmd signurl s3://norlab/fr2021_dataset/winter_dataset.zip/winter.zip $(echo "`date +%s` + 3600 * 24 * 1000" | bc)
+```
+
+This command returns a URL to download the dataset, which is valid for 1000 weeks. It is up to you to define the expiry date for your URL, but beware that an expired URL will prevent other people in the scientific community from accessing your dataset.
+
+* You can then create a page to share the link that allows you to access your dataset. We suggest your to use this Wiki to share your dataset. Here is the example for the [Kilometer-scale autonomous navigation in subarctic forests: challenges and lessons learned dataset](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Kilometer-scale-autonomous-navigation-in-subarctic-forests:-challenges-and-lessons-learned).
