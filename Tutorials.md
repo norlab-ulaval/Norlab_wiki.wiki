@@ -10,3 +10,4 @@ This page contains a list of all the tutorials available on Norlab's Wiki! Here 
 * [Tutorial: Warthog Teach and Repeat](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Teach-and-Repeat)
 * [Tutorial: Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
 * [Tutorial: Warthog Memory Management](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Memory-management)
+* [Tutorial: Upload a dataset to VALERIA](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Upload-a-dataset-to-VALERIA)
