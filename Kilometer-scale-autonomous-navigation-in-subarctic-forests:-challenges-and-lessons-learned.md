@@ -20,7 +20,7 @@ The following table documents the runs for the latter october dataset
 | Run ID       | Path      | Start POI  | End POI    | Success    |
 |--------------|-----------|------------|------------|------------|
 | 1            | A         | Garage     | Cabin      |:heavy_check_mark:|
-| 2            | B         | Cabin      | Garage     |:X:|
+| 2            | B         | Cabin      | Garage     |:x:|
 | 3            | C         | Garage     | Garage     |:heavy_check_mark:|
 
 # Running the data
