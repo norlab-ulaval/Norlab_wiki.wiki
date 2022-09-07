@@ -1,6 +1,6 @@
 # 2nd SSD moutingpoint
 
-As of writing, the 2nd SSD is mounted on the high level computer at mountpoint `/media/robot/ssh-2nd`
+As of writing, the 2nd SSD is mounted on the high level computer at mountpoint `/home/robot/storage`
 
 
 # Baobab
