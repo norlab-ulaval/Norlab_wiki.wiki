@@ -18,4 +18,4 @@ The hardware used to communicate from the computer and send commands directly to
 * Link to ([Roboclaw]( https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html))
 
 # Wifi
-There is a TP-Link Wifi Module installed on the robot. The SSID is **TP-Link_3A18**. The password is **17716253**. To access the admin panel of the module, connect to the Wifi and go to _http://tplinkwifi.net_. The username is **admin** and the password is **admin**. 
+There is a TP-Link Wifi Module installed on the robot. The SSID is **TP-Link_3A18**. The password is **17716253**. To access the admin panel of the module, connect to the Wifi and go to _http://tplinkwifi.net_. The username is **admin** and the password is **admin**. The Wifi device is configured to AP/Rng Ext/Client in order to create a Wifi Access Point to bridge the ethernet connection to Wifi clients. 
