@@ -17,7 +17,5 @@ Our robot uses two motors with encoders, and two without. The motors chosen are 
 The hardware used to communicate from the computer and send commands directly to the motors is the Roboclaw 2X30A Motor Controller from basic micro
 * Link to ([Roboclaw]( https://www.basicmicro.com/RoboClaw-2x30A-Motor-Controller_p_9.html))
 
-
-
 # Wifi
 There is a _TP-Link AC750 Wifi Travel Router_ Module installed on the robot. The SSID is **TP-Link_3A18**. The password is ** 17716253**. To access the admin panel of the module, connect to the Wifi and go to http://tplinkwifi.net (wait 10-20s even if there's a "Can't access' error page. The web page is slow to initialize). The username is admin and the password is admin. The Wifi device is configured to AP/Rng Ext/Client in order to create a Wifi Access Point to bridge the ethernet connection to Wifi clients.
