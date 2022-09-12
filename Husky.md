@@ -5,3 +5,7 @@
 The Husky has motors with the following parameters :
 
 ![Husky Motor](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/husky/husky-motors.png)
+
+# Wifi
+## TO CONFIRM
+There is a TP-Link Wifi Module installed on the robot. The SSID is **TP-Link_F34D**. The password is **00650687**. To access the admin panel of the module, connect to the Wifi and go to http://tplinkwifi.net. The username is admin and the password is admin. The Wifi device is configured to AP/Rng Ext/Client in order to create a Wifi Access Point to bridge the ethernet connection to Wifi clients.
