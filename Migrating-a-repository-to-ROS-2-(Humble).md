@@ -54,11 +54,7 @@ Then, click on the "Rename branch" button (to the right of `master`)
 <p align="center">
    <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/ros2_migration/images/rename.png" alt=""/>
 </p>  
-and change the name of the branch to `melodic`. Then, you will need to set the `humble` branch as default. To do this, in the same menu as before, click on the "Switch to another branch" button (to the right of `melodic`)
-<p align="center">
-   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/ros2_migration/images/switch.png" alt=""/>
-</p>  
-and select the `humble` branch. Finally, if you go back to the "Code" tab (top left of the page)
+and change the name of the branch to `melodic`. Now, if you go back to the "Code" tab (top left of the page)
 <p align="center">
    <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/ros2_migration/images/code.png" alt=""/>
 </p>,  
@@ -66,4 +62,8 @@ you should receive a notification that looks like this:
 <p align="center">
    <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/ros2_migration/images/notification.png" alt=""/>
 </p>.  
-Follow the instructions and you will be done with the migration of your repository!
+Follow the instructions to make sure the renaming of the branch is also done on your local version of the repository. Finally, you will need to set the `humble` branch as default. To do this, go back to the "Branches" settings, click on the "Switch to another branch" button (to the right of `melodic`)
+<p align="center">
+   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/ros2_migration/images/switch.png" alt=""/>
+</p>  
+and select the `humble` branch.
