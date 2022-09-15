@@ -66,4 +66,4 @@ Follow the instructions to make sure the renaming of the branch is also done on 
 <p align="center">
    <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/ros2_migration/images/switch.png" alt=""/>
 </p>  
-and select the `humble` branch.
+and select the `humble` branch. You are now done with the migration of your package to ROS 2, good job!
