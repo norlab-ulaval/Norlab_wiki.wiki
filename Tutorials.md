@@ -13,5 +13,3 @@ This page contains a list of all the tutorials available on Norlab's Wiki! Here 
 * [Tutorial: Warthog Memory Management](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Memory-management)
 * [Tutorial: Upload a dataset to VALERIA](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Upload-a-dataset-to-VALERIA)
 * [Tutorial: Migrating to ROS 2 (Humble)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Migrating-a-repository-to-ROS-2-(Humble))
-
-https://github.com/norlab-ulaval/Norlab_wiki/wiki/Migrating-a-repository-to-ROS-2-(Humble)
