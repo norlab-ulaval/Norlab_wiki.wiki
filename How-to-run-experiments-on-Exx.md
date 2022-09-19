@@ -57,7 +57,7 @@ sudo systemctl enable containerd.service
 Consider adding the following line to your `.bashrc` for faster docker image builds:
 
 ```bash
-DOCKER_BUILDKIT=1
+export DOCKER_BUILDKIT=1
 ```
 
 #### nvidia-container-toolkit
