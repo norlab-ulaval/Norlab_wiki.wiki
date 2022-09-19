@@ -54,6 +54,12 @@ sudo systemctl enable docker.service
 sudo systemctl enable containerd.service
 ```
 
+Consider adding the following line to your `.bashrc` for faster docker image builds:
+
+```bash
+DOCKER_BUILDKIT=1
+```
+
 #### nvidia-container-toolkit
 
 Then, to be able to access NVIDIA GPUs from inside docker containers, install nvidia-container-toolkit. For Ubuntu-based OS, follow [this installation guide from NVIDIA](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html).
@@ -112,7 +118,7 @@ services:
               capabilities: [gpu]
 ```
 
-This file allows to easily manage volumes, that is shared folder between your computer and the docker container.
+This file allows to easily manage volumes, that is shared folder between your computer and the docker container. Be sure to have the correct permissions on your volumes! Check them on your system with `ls -l`.
 
 Then, you can start it with:
 
