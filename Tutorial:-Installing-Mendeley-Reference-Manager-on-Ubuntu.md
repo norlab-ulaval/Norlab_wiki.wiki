@@ -39,6 +39,9 @@ mendeley --appimage-extract mendeley-reference-manager.*
 
 # Move files inside an appropriate path, like `/opt/mendeley`
 sudo mv $PWD/squashfs-root/mendeley-reference-manager.* /opt/mendeley/
+
+# Delete squashfs-root
+rmdir $PWD/squashfs-root
 ```
 
 ## Add icons to system
