@@ -35,7 +35,10 @@ The icon of `mendeley` is included in the `AppImage`. `AppImages` are some kind 
 
 ```sh
 # Extract files from the AppImage
-mendeley --appimage-extract mendeley-reference-manager.*
+mendeley --appimage-extract mendeley-reference-manager.desktop
+mendeley --appimage-extract **/**/**/**/512*/**/*.png
+find squashfs-root/usr/ -type f -print0 | xargs -0 mv -t squashfs-root/
+rm -rf squashfs-root/usr
 
 # Move files inside an appropriate path, like `/opt/mendeley`
 sudo mv $PWD/squashfs-root/mendeley-reference-manager.* /opt/mendeley/
@@ -49,6 +52,9 @@ rmdir $PWD/squashfs-root
 Mendeley's icon can be found in the files we copeid from the AppImage. We will copy them inside `~/.local/share/icons/`.
 
 ```sh
+# Create the directory
+mkdir ~/.local/share/icons
+
 # Copy the mendeley icon inside our program icons
 cp /opt/mendeley/mendeley-reference-manager.png ~/.local/share/icons/
 
