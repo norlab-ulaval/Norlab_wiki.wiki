@@ -4,6 +4,13 @@ As lots of lab members may tell you, Mendeley Reference Manager is very useful f
 
 ## Download Mendeley, make it executable, add Mendeley to path
 
+**UBUNTU 22.04** : `libfuse2` is needed to run AppImages. Ubuntu 22.04 doesn't have `libfuse2` by default :
+
+```sh
+# ON UBUNTU 22.04
+sudo apt install libfuse2
+```
+
 The `/opt` directory is a great place for installing Mendeley. Download the `.AppImage` available on [Mendeley's website](https://www.mendeley.com/download-reference-manager/linux). Once the download is complete, open a terminal from where you downloaded Mendeley Reference manager.
 
 ```sh
@@ -22,9 +29,15 @@ sudo chmod +x /opt/mendeley/mendeley.AppImage
 ln -s /opt/mendeley/mendeley.AppImage ~/.local/bin/mendeley
 ```
 
+## Extract files from the contents of the AppImage
+
+The icon of `mendeley` is included in the `AppImage`. `AppImages` are some kind of bundled software, where running an `AppImage` mounts a folder with the content of the software.
+
+### Ubuntu 18.04 - Getting files from a mounted AppImage
+
 ## Add mendeley icon inside the user icons
 
-The icon of `mendeley` is included in the `AppImage`. `AppImages` are some kind of bundled software, where running an `AppImage` mounts a folder with the content of the software. Mendeley's icon can be found inside the folder and we will copy them inside `~/.local/share/icons/`.
+### Ubuntu 18.04 - Getting files from the contents of the AppImage
 
 But first, to locate the files, we must run `mendeley` and view mounted directories in a new terminal :
 
@@ -48,14 +61,26 @@ The path `/tmp/.mount_mendel...` is the path of the directory that was mounted w
 ```sh
 # Copy files from the mounted directory
 sudo cp /tmp/.mount_mendel..../mendeley-reference-manager.* /opt/mendeley/
-
 # You can now close `mendeley`
+```
+
+### Ubuntu 22.04 -
+
+We don't need to run
+
+
+### Copy icon in the right place
+
+Mendeley's icon can be found in the files we copeid from the AppImage. We will copy them inside `~/.local/share/icons/`.
+
+```sh
 # Copy the mendeley icon inside our program icons
 cp /opt/mendeley/mendeley-reference-manager.png ~/.local/share/icons/
 
 # Update the icon cache
 sudo update-icon-caches ~/.local/share/icons/*
 ```
+
 
 ## Create Desktop Entry
 
