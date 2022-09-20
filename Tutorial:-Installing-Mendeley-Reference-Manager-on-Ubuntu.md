@@ -31,45 +31,17 @@ ln -s /opt/mendeley/mendeley.AppImage ~/.local/bin/mendeley
 
 ## Extract files from the contents of the AppImage
 
-The icon of `mendeley` is included in the `AppImage`. `AppImages` are some kind of bundled software, where running an `AppImage` mounts a folder with the content of the software.
-
-### Ubuntu 18.04 - Getting files from a mounted AppImage
-
-## Add mendeley icon inside the user icons
-
-### Ubuntu 18.04 - Getting files from the contents of the AppImage
-
-But first, to locate the files, we must run `mendeley` and view mounted directories in a new terminal :
+The icon of `mendeley` is included in the `AppImage`. `AppImages` are some kind of bundled software, where running an `AppImage` mounts a folder with the content of the software. We can extract files from an `AppImage` with a pattern to get specific files (`mendeley-reference-manager.desktop` and `mendeley-reference-manager.png`, in our example). These files are extracted in `$PWD/squashfs-root` :
 
 ```sh
-# Run Mendeley from the terminal
-mendeley
+# Extract files from the AppImage
+mendeley --appimage-extract mendeley-reference-manager.*
 
-# Open a new terminal
-# Find the mounted folder
-mount | grep AppImage
+# Move files inside an appropriate path, like `/opt/mendeley`
+sudo mv $PWD/squashfs-root/mendeley-reference-manager.* /opt/mendeley/
 ```
 
-You should see an output like this :
-
-```
-mendeley.AppImage on /tmp/.mount_mendel.... type fuse.mendeley.AppImage
-```
-
-The path `/tmp/.mount_mendel...` is the path of the directory that was mounted when running `mendeley`. Without closing `mendeley`, we want to copy some files from the mounted directory :
-
-```sh
-# Copy files from the mounted directory
-sudo cp /tmp/.mount_mendel..../mendeley-reference-manager.* /opt/mendeley/
-# You can now close `mendeley`
-```
-
-### Ubuntu 22.04 -
-
-We don't need to run
-
-
-### Copy icon in the right place
+## Add icons to system
 
 Mendeley's icon can be found in the files we copeid from the AppImage. We will copy them inside `~/.local/share/icons/`.
 
