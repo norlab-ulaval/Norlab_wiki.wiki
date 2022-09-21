@@ -34,4 +34,4 @@ Recipe by Damien LaRocque, Quantities for Olivier Gamache :wink:
 9. Let rest
 10. Mix with a hand mixer until it has the consistence of an apple sauce
 
-This :flag_be: recipe is perfect for eating with sausages. It can be frozen and thawed when there is a need for more vegetables in a meal.
+This :belgium: recipe is perfect for eating with sausages. It can be frozen and thawed when there is a need for more vegetables in a meal.
