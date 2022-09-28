@@ -2,6 +2,8 @@ The University provided access to cutting edge data storage and transfer solutio
 
 *This guide was written by Dominic Baril, 2022*
 
+*Update, Maxime Vaidis September 2022*
+
 # Getting access to the storage
 
 * You will first need to [create a VALERIA account](https://valeria.science/inscription), and ask for your supervisor to give you access to the platform. 
@@ -22,7 +24,7 @@ VALERIAS3            s3
 
 You can then use rclone commands to interact with the S3 storage. Refer to the [rclone documentation](https://rclone.org/docs/) for details on all possible commands. Here are some simple useful ones:
 
-* [`rclone ls VALERIAS3:path`](https://rclone.org/commands/rclone_ls/): List all directories / files in the "path" folder of your VALERIAS3 remote storage.
+* [`rclone ls VALERIAS3:path`](https://rclone.org/commands/rclone_ls/): List all directories / files in the "path" folder of your VALERIAS3 remote storage. Here, "path" is the name of the repository on the VALERIAS3 storage (example: "VALERIAS3:/norlab")
 
 * [`rclone copy sourcepath VALERIAS3:destpath`](https://rclone.org/commands/rclone_copy/): Copy the local directory / file "sourcepath" into "destpath" on the S3 storage.
 
@@ -32,11 +34,11 @@ You can then use rclone commands to interact with the S3 storage. Refer to the [
 
 * Once your files are uploaded in the S3 storage, you might want to create a link for quick remote access to share your dataset with the community. To do so, you will need to use the [`s3cmd`](https://doc.s3.valeria.science/fr/stockage/s3/clients/s3cmd.html) client instead. You can access it through a terminal via the [JupyterHub server](https://jupyter.valeria.science/hub/spawn) on VALERIA.
 
-* Once on JupyterHub, you will first need to configure the S3 command-line tool. Open a terminal and create a `.s3cmd` file:
+* Once on JupyterHub, you will first need to configure the S3 command-line tool. Open a terminal and create a `.s3cfg` file:
 ```
-touch .s3cmd
+touch .s3cfg
 ```  
-* Then, using your favorite command-line text editor, paste the following lines in the `.s3cmd` file and adjust the values of the `access_key` and `secret_key` parameters:
+* Then, using your favorite command-line text editor, paste the following lines in the `.s3cfg` file and adjust the values of the `access_key` and `secret_key` parameters:
 ```
 [default]
 # VOTRE IDUL
