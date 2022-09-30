@@ -12,6 +12,6 @@ This page contains a list of all the tutorials available on Norlab's Wiki! Here 
 * [Tutorial: Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
 * [Tutorial: Warthog Memory Management](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Memory-management)
 * [Tutorial: Upload a dataset to VALERIA](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Upload-a-dataset-to-VALERIA)
-* [Tutorial: ROS2 and rosbags](https://github.com/norlab-ulaval/Norlab_wiki/wiki/ROS2-and-rosbags)
+* [Tutorial: ROS2 and rosbags](ROS2-and-rosbags)
 * [Tutorial: Migrating to ROS 2 (Humble)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Migrating-a-repository-to-ROS-2-(Humble))
 * [ROS2 Troubleshooting](ROS2-Troubleshooting)
