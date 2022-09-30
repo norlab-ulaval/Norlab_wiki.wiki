@@ -14,4 +14,4 @@ This page contains a list of all the tutorials available on Norlab's Wiki! Here 
 * [Tutorial: Upload a dataset to VALERIA](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Upload-a-dataset-to-VALERIA)
 * [Tutorial: ROS2 and rosbags](https://github.com/norlab-ulaval/Norlab_wiki/wiki/ROS2-and-rosbags)
 * [Tutorial: Migrating to ROS 2 (Humble)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Migrating-a-repository-to-ROS-2-(Humble))
-* [ROS2 Troubleshooting](https://github.com/norlab-ulaval/Norlab_wiki/wiki/ROS2-Troubleshooting.md)
+* [ROS2 Troubleshooting](/ROS2-Troubleshooting)
