@@ -1,4 +1,4 @@
-***Description of the RTS 2022 Dataset***
+# Description of the RTS 2022 Dataset
 
 <p align="center">
   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Datasets/RTS-2022-Dataset/20220314/IMG_20220314_113829_min.jpg" width="600"/>
@@ -6,7 +6,7 @@
 
 This page gives a description about the RTS 2022 Dataset. The following table describes the deployment done with some characteristics which are the prism data distance collected, the type of calibration evaluated, the robotic platform used and the environmnent where the experiments were done.
 
-***Table of the deployments done***
+## Table of the deployments done
 
 |Deployment|Number of experiments|Distance [km]|Two-points resection|Number of static GCPs|Dynamic GCPs calibration|Inter-prism calibration|Robot|Environment|
 |--------------|-----------|------------|------------|------------|------------|------------|------------|------------|
@@ -28,15 +28,15 @@ This page gives a description about the RTS 2022 Dataset. The following table de
 | 17/07/2022 |5|   |:x:|15|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|
 | 10/09/2022 |9|   |:x:|85|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|
 
-***Pictures***
+## Pictures
 
 Pictures of the different deployment are available :point_right: [here](https://github.com/norlab-ulaval/Norlab_wiki/tree/main/Datasets/RTS-2022-Dataset)
 
-***Download dataset***
+## Download dataset
 
 The dataset can be downloaded :point_right: [here](http://norlab.s3.valeria.science/Vaidis2022_dataset/Vaidis2022_dataset.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2269184931&Signature=JfN9%2F19LYGzulyhdmlT%2F%2B1jjw5I%3D) (zip file of 37.9GB)
 
-***Rosbag data***
+## Rosbag data
 
 ## Topics
 |    Name   |                     Description                     |
