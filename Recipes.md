@@ -11,4 +11,3 @@ Here is a list of recipes that are simples and often very quick to cook! Enjoy :
 * [One pot Italian Sausage Pennes](https://github.com/norlab-ulaval/Norlab_wiki/wiki/One-pot-Italian-Sausage-Pennes)
 * [Red Cabbage with Apples](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Red-Cabbage-with-Apples)
 * [Vegetarian spaghetti sauce](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Vegetarian-spaghetti-sauce)
-* [Odometry](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Odometry-Stack)
