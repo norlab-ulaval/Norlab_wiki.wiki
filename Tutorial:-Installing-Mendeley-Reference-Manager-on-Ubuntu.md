@@ -1,6 +1,8 @@
 > When life gives you AppImages, you learn how to install software
 
-As lots of lab members may tell you, Mendeley Reference Manager is very useful for reading, annotating and managing articles. But Mendeley is only available as an AppImage
+As lots of lab members may tell you, Mendeley Reference Manager is very useful for reading, annotating and managing articles. But the newest version of Mendeley is only available as an AppImage.
+
+_If you don't mind using an older version, you can download the debian file from the NAS at `NetBackup/norlab_documents/Old_version_mendeley/mendeleydesktop_1.19.8_for_ubuntu_22.04.deb`_
 
 ## Download Mendeley, make it executable, add Mendeley to path
 
