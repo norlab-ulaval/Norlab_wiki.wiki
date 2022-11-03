@@ -78,7 +78,7 @@ sudo yum install nvidia-container-toolkit -y
 
 You'll also need `nvidia-container-runtime`, to install it on Ubuntu-based OS, follow [this installation guide](https://github.com/NVIDIA/nvidia-container-runtime/).
 
-#### nvidia default runtim
+#### nvidia default runtime
 
 Edit/create the `/etc/docker/daemon.json` with the below content:
 
