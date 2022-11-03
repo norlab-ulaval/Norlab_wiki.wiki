@@ -74,6 +74,34 @@ sudo yum clean expire-cache
 sudo yum install nvidia-container-toolkit -y
 ```
 
+#### nvidia-container-runtime
+
+You'll also need `nvidia-container-runtime`, to install it on Ubuntu-based OS, follow [this installation guide](https://github.com/NVIDIA/nvidia-container-runtime/).
+
+#### nvidia default runtim
+
+Edit/create the `/etc/docker/daemon.json` with the below content:
+
+```json
+{
+    "runtimes": {
+        "nvidia": {
+            "path": "nvidia-container-runtime",
+            "runtimeArgs": []
+        }
+    },
+    "default-runtime": "nvidia"
+}
+```
+
+For more information, see [this issue](https://github.com/NVIDIA/nvidia-docker/issues/595#issuecomment-519714769).
+
+To make the change effective, restart the daemon with:
+
+```bash
+sudo systemctl restart docker.service
+```
+
 #### Verify installation
 
 Verify that you can see GPUs from docker containers:
