@@ -96,11 +96,7 @@ Edit/create the `/etc/docker/daemon.json` with the below content:
 
 For more information, see [this issue](https://github.com/NVIDIA/nvidia-docker/issues/595#issuecomment-519714769).
 
-To make the change effective, restart the daemon with:
-
-```bash
-sudo systemctl restart docker.service
-```
+A reboot will be necessary.
 
 #### Verify installation
 
