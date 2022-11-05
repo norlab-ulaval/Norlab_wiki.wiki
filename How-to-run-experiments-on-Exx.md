@@ -193,9 +193,11 @@ squeue
 See more information on running jobs:
 
 ```bash
-export SQUEUE_FORMAT="%.18i %.9P %.25j %.8u %.2t %.10M %.6D %.20e %b"
+export SQUEUE_FORMAT="%.18i %.9P %.25j %.8u %.2t %.10M %.6D %.20e %b %.8c"
 squeue
 ```
+
+More information on the format using `man squeue`.
 
 To cancel the job with id `<id>`, use:
 
