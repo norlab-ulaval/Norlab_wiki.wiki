@@ -1,6 +1,7 @@
 This page contains a list of all the tutorials available on Norlab's Wiki! Here is the list:
 * [Tutorial: 3D Mapping](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping)
 * [Tutorial: GPS Processing](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-GPS-Processing)
+* [Tutorial: How to create a Digi Key quote](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-How-to-create-a-Digi-Key-quote)
 * [Tutorial: Installing CUDA (Ubuntu)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Installing-CUDA-(Ubuntu))
 * [Tutorial: Installing ParaView on Ubuntu](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Installing-ParaView-on-Ubuntu)
 * [Tutorial: Installing Mendeley Reference Manager on Ubuntu](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Installing-Mendeley-Reference-Manager-on-Ubuntu)
