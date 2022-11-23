@@ -26,7 +26,7 @@ You can then use rclone commands to interact with the S3 storage. Refer to the [
 
 * [`rclone ls VALERIAS3:path`](https://rclone.org/commands/rclone_ls/): List all directories / files in the "path" folder of your VALERIAS3 remote storage. Here, "path" is the name of the repository on the VALERIAS3 storage (example: "VALERIAS3:/norlab")
 
-* [`rclone copy sourcepath VALERIAS3:destpath`](https://rclone.org/commands/rclone_copy/): Copy the local directory / file "sourcepath" into "destpath" on the S3 storage.
+* [`rclone copy sourcepath VALERIAS3:destpath --progress`](https://rclone.org/commands/rclone_copy/): Copy the local directory / file "sourcepath" into "destpath" on the S3 storage.
 
 * [`rclone move VALERIAS3:sourcepath VALERIAS3:destpath`](https://rclone.org/commands/rclone_move/): Move contents of a directory to another on the S3 storage.
 
