@@ -4,7 +4,9 @@ If you are looking to access a remote Windows desktop to using a software that i
 
 ## Setting up your VPN
 
-First, you need to set up your local VPN to connect to the campus network from home. This is not necessary if you are connected on Eduroam or via Ethernet on campus. The procedure to set up your VPN is quite simple and well documented [HERE](https://www.dti.ulaval.ca/page-guide-openconnect-linux). 
+First, you need to set up your local VPN to connect to the campus network from home. This is not necessary if you are connected on Eduroam or via Ethernet on campus. The procedure to set up your VPN is quite simple and well documented [HERE](https://www.dti.ulaval.ca/page-guide-openconnect-linux).
+
+The command specified on the website was outdated as of January 2023, use `sudo openconnect https://vpn2.ulaval.ca/` instead.
 
 Note that the VPN is different for [Windows](https://www.dti.ulaval.ca/page-guide-anyconnect-windows) and [Mac](https://www.dti.ulaval.ca/page-guide-anyconnect-macos) so be sure to follow the right one! **Also note that if you are late on enlisting to your semester lectures, the VPN will be locked for you!**
 
