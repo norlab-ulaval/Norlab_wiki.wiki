@@ -17,3 +17,4 @@ This page contains a list of all the tutorials available on Norlab's Wiki! Here 
 * [Tutorial: Warthog Memory Management](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Memory-management)
 * [ROS2 Troubleshooting](ROS2-Troubleshooting)
 * [Citing Norlab articles in LaTeX](Citing-Norlab-articles)
+* [Tutorial: Using `rosboard`](Using-rosboard)
