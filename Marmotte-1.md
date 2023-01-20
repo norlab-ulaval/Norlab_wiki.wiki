@@ -1,6 +1,12 @@
 # Add any interesting information about Marmotte 1 that could help others students!
 ---
 
+# SSH information
+* **Wifi name:** norlab_hot_5G
+* **Username:** robot
+* **Hostname dell:** marmotte-dell
+* **Hostname xavier:** marmotte-xavier
+
 # Technical Report
 Here is document giving informations about Marmotte's motors, batteries and general specs: [Click here](https://github.com/norlab-ulaval/MarmotteTechnical)
 
