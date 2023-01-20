@@ -3,9 +3,12 @@
 
 # SSH information
 * **Wifi name:** norlab_hot_5G
-* **Username:** robot
+* **Username dell:** robot
 * **Hostname dell:** marmotte-dell
+* **IP address dell:** 192.168.55.77
+* **Username xavier:** robot
 * **Hostname xavier:** marmotte-xavier
+* **IP address xavier:** 192.168.55.159
 
 # Technical Report
 Here is document giving informations about Marmotte's motors, batteries and general specs: [Click here](https://github.com/norlab-ulaval/MarmotteTechnical)
