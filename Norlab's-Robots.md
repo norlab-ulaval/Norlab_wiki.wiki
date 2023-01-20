@@ -10,7 +10,3 @@ In those pages, you will find interesting information about each Norlab's robot:
 ## ROS
 
 * [ROS Data topics](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab-Robot-Data-Topics)
-
-## Odometry
-
-* [Odometry stack](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Odometry-Stack)
