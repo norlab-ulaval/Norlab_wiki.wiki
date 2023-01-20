@@ -3,6 +3,7 @@
 ## [Documents](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Documents)
 ## [Field Robotics](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Field-Robotics)
 ## [Important deadlines](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Important-deadlines)
+## [Mapping](Mapping)
 ## [New Students](https://github.com/norlab-ulaval/Norlab_wiki/wiki/New-Students)
 ## [Norlab's Robots](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab's-Robots)
 ## [Recipes](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Recipes)
