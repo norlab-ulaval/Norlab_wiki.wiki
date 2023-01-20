@@ -2,7 +2,10 @@
 ---
 
 # SSH information
-* **Wifi name:** backpack
-* **IP address xavier:** 10.42.0.1
-* **Username:** robot
-* **Hostname xavier:** backpack-xavier
+**Wifi name:** backpack
+### Xavier
+```
+Username xavier: robot
+Hostname xavier: backpack-xavier
+IP address xavier: 10.42.0.1
+```
