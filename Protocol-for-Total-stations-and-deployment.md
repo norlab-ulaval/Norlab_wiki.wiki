@@ -1,4 +1,5 @@
 # Protocol day before deployment
+Edit by Maxime Vaidis, 30/01/2023
 
 ## Check equipment
 * Charge batteries of total stations
@@ -24,21 +25,21 @@
 * Place the reference GPS antenna in a static position and open it
 * Open the computer of the Warthog and its router
 * Prepare the field to set the total stations. Dig snow if possible, or find a hard ground like concrete
-* Place the tripods of total station well fixed in the ground, and levelled them enough
+* Place the tripods of total station well fixed in the ground, and levelled them enough by eye
 * Open the GPS place on Warthog
 * Place the total stations on their tripods
 * Level the total stations by eye with the bubble level
 * Open the total stations
-* Power each Raspberry Pi client and place them near their assigned total station
-* Power the Raspberry Pi master and place it on the warthog
-* Level the total stations with the software
+* Power each Raspberry Pi client and place them near their assigned total station. Do not connect the USB yet !
+* Power the Raspberry Pi master and place it on the warthog with some tape or screw
+* Level the total stations with the software first, then calibrate the compensator with the software. Finally, level again with the software
 * Close the total stations and open them again without using the software
 * Once the total stations are opened again and the Raspberry Pi are power for 2-3min, connect the Raspberry Pi client to the total station by USB
-* Check if the total stations can follow their assigned prism
-* Check if the GPS are receiving the corrections from the reference antenna (connect to each of them independently)
-  Wifi depends on the GPS (back, front and middle)
+* Check if the total stations can follow their assigned prism (number on Raspberry indicates the ID of the prism)
+* Check if the GPS are receiving the corrections from the reference antenna (connect to each of them independently by WiFi)
+  Wifi depends on the GPS (back, front, middle and reference)
   Ip adress for each GPS: 192.168.42.1/
-* Connect to the master Raspberry Pi by ssh (ssh pi@192.168.0.241 , pwd: macaroni)
+* Connect to the master Raspberry Pi by ssh through the Warthog or Marmotte network (ssh pi@192.168.0.241 , pwd: macaroni)
 * Check if the master can obtain the data coming from the clients (use: roslaunch theodolite_node theodolite_master.launch)
 * Setup done :) 
 
@@ -49,16 +50,19 @@
 * Answer questions given by the script
 * Move the Warthog to many positions and for each position, let the warthog to be static the time of the measurements
 * Take measurements all around the setup if possible, and at a range between 3m to 60m
-* When the measurements are done, close the node by doing Ctrl+D !!
+* When the measurements are done, close the node by doing Ctrl+D !!!
 * After the resection, verify if the data are saved in /home/pi/.ros/theodolite_prism_calibration.txt
 * Create a folder in /home/pi/Documents and copy the file here so it will not be deleted by accident
 * Resection done :)
 
 ## Taking data with total stations
 
+* Connect to the master Raspberry Pi by ssh
+* Launch the command: roslaunch theodolite_node theodolite_master.launch
 * Check if the data are collected with the topic 'theodolite_data'
 * If a status 4 appear, it means one total station doesn't see the prism. Check which one is it and point it to the prism assigned
-* Don't forget to record the data
+* If a status 1 appear, it means one total station isn't properly levelled. Need to level it again by eye with the bubble
+* Don't forget to record the data with a rosbag commandline. Data will be on the Raspberry Pi master in rosbags !!
 
 # After the deployment
 
@@ -67,7 +71,7 @@
 * Once the data are collected, close the total stations
 * Close the Raspberry Pi client and master
 * Unmount the total stations and pack them into their boxes
-* DON'T REMOVE THE PRISMS
+* DON'T REMOVE THE PRISMS !!!!
 * Close the Warthog computer
 * Go back to the workshop/garage with the equipment
 * Note relevant comments about the experiments done
