@@ -49,6 +49,8 @@ A tutorial on how to perform a basic teach-and-repeat session with the Warthog c
 
 # Motors and Encoders specs
 
+Motor Reference : [Motenergy ME1117](http://www.motenergy.com/me1117.html)
+
 ## Dynoplot
 
 ![Dynoplot](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/warthog/dynoplot.png)
