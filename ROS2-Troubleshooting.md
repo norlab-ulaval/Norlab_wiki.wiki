@@ -17,3 +17,7 @@ In the package's `CMakeLists.txt`, comment the following line:
 find_package(rosidl_default_generators REQUIRED)
 # find_package(rosidl_default_generators REQUIRED)
 ```
+
+## More about rosbags
+
+There is an article about rosbags in ROS2 [here](tutorial-ROS2-and-rosbags.md)

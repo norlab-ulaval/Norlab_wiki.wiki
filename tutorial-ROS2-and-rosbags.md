@@ -50,12 +50,16 @@ Commands in SQLITE3 :
 ```
 
 Use `grep` to extract the relevant transactions and load the content back into a new database:
+
 ```sh
 cat bag/dump_all.sql | grep -v TRANSACTION | grep -v ROLLBACK | grep -v COMMIT > bag/dump_all_notrans.sql
 sqlite3 bag/bag.db3 ".read bag/dump_all_notrans.sql"
+# OR
+cat dump_all_notrans.sql | sqlite3 database.db
 ```
 
 You should now be able to reindex the bag
+
 ```sh
 ros2 bag reindex bag/
 ```
