@@ -20,4 +20,4 @@ find_package(rosidl_default_generators REQUIRED)
 
 ## More about rosbags
 
-There is an article about rosbags in ROS2 [here](tutorial-ROS2-and-rosbags.md)
+There is an article about rosbags in ROS2 [here](ROS2-and-rosbags)
