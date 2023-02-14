@@ -1,4 +1,5 @@
 This tutorial was created by [Simon-Pierre Deschênes](https://norlab.ulaval.ca/people/sp_deschenes/) (Thanks :tada:).
+Note that a newer, ROS 2 version of this tutorial exists. You can find it [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping-(ros2)).
 
 # Preparation
 
@@ -53,21 +54,21 @@ sudo make install
 ```
 cd ~/
 mkdir -p catkin_ws/src && cd catkin_ws/src/
-git clone https://github.com/norlab-ulaval/libpointmatcher_ros.git
+git clone -b melodic https://github.com/norlab-ulaval/libpointmatcher_ros.git
 ```
 
 ## Fetching norlab_icp_mapper_ros
 
 ```
 cd ~/catkin_ws/src/
-git clone https://github.com/norlab-ulaval/norlab_icp_mapper_ros.git
+git clone -b melodic https://github.com/norlab-ulaval/norlab_icp_mapper_ros.git
 ```
 
 ## Fetching mapper_config_template
 
 ```
 cd ~/catkin_ws/src/
-git clone https://github.com/norlab-ulaval/mapper_config_template.git
+git clone -b melodic https://github.com/norlab-ulaval/mapper_config_template.git
 ```
 
 ## Compiling the catkin workspace
