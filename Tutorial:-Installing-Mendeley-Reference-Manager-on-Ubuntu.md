@@ -27,6 +27,11 @@ sudo cp mendeley-reference-manager-<version>-x86_64.AppImage /opt/mendeley/mende
 # Make it executable
 sudo chmod +x /opt/mendeley/mendeley.AppImage
 
+# We will install the symlink in ~/.local/bin.
+# This folder may be non-existent
+mkdir -p ~/.local/bin
+. ~/.profile
+
 # Symlink to run Mendeley from the terminal
 ln -s /opt/mendeley/mendeley.AppImage ~/.local/bin/mendeley
 ```
@@ -64,7 +69,6 @@ cp /opt/mendeley/mendeley-reference-manager.png ~/.local/share/icons/
 sudo update-icon-caches ~/.local/share/icons/*
 ```
 
-
 ## Create Desktop Entry
 
 We now need to create a Desktop Entry in order to include Mendeley in the list of applications that can be launched from the _Activities_ Menu. Luckily for us, there is a Mendeley desktop file that we already copied from the AppImage. This desktop file can be found in `/opt/mendeley/mendeley-reference-manager.desktop` We can copy it in the appropriate directory :
@@ -86,6 +90,3 @@ sudo update-desktop-database ~/.local/share/applications
 ```
 
 Done ! We can now run Mendeley Reference Manager directly from the _Activities_ menu !
-
-
-
