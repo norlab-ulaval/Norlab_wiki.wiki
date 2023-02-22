@@ -1,6 +1,3 @@
-# Add any interesting information about the Backpack that could help others students!
----
-
 # SSH information
 **Wifi name:** backpack
 ### Xavier
