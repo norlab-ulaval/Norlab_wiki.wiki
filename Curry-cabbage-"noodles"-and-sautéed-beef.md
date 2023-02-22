@@ -16,7 +16,7 @@ Cut the cabbage in half then slice thinly across the longest side to have "noodl
 * 1 onion chopped
 * 2 bell peppers diced
 * 1 tbsp of olive oil
-* dill for topping
+* dill for topping (optional)
 
 # Steps:
 ### Cabbage Noodles:
