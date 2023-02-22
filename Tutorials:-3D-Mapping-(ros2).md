@@ -69,7 +69,7 @@ cd ~/ros2_ws/src/
 git clone https://github.com/norlab-ulaval/mapper_config_template.git
 ```
 
-## Compiling the catkin workspace
+## Compiling ros workspace
 
 ```
 cd ~/ros2_ws/
@@ -109,7 +109,7 @@ density, map update conditions, etc.)
 ```
 ros2 launch mapper_config_template mapper.launch
 rviz2 -d ~/demo/config.rviz
-ros2 bag play ~/demo/demo.bag --clock
+ros2 bag play ~/demo/demo --clock
 ```
 
 <p align="center">
@@ -128,7 +128,7 @@ the following parameter:
 
 Open the file `~/ros2_ws/src/mapper_config_template/launch/mapper.launch` and change the following parameters:
 * `map_update_condition` : `overlap` -> `distance`
-* `map_update_distance` : `0.5` -> `5`
+* `map_update_distance` : `0.5` -> `5.0`
 
 ## Removing Warthog points
 
