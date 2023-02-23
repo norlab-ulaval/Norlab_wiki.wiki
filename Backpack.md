@@ -22,7 +22,7 @@ The static IP was set following [this site](https://community.ui.com/questions/H
 > 1. You should see the switch under "Unifi Devices". It can be managed from there. 
 
 ## VLANs and ports
-The switch has 2 VLANs configured to optimize the network flow between each camera and its network card on the Xavier. It was configured following [this guide](https://community.ui.com/questions/Vlans-through-UniFi-Switch-Lite-8-POE/024c1205-2dd9-4dc0-b056-becaa3e4f173).
+The switch has 2 VLANs configured to optimize the network flow between each camera and its network card on the Xavier. It was configured following [this guide](https://lazyadmin.nl/home-network/unifi-vlan-configuration/).
   - VLAN 1 : eth1 (Port 8), Camera 1 (Port 1) and Lidar (Port 5) 
   - VLAN 2 : eth0 (Port 7) and Camera 2 (Port 2)
 
