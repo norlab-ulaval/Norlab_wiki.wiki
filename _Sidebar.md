@@ -8,7 +8,7 @@
 ## [Field Robotics](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Field-Robotics)
 ## [Important deadlines](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Important-deadlines)
 ## [Mapping](Mapping)
-* [Tutorial: 3D Mapping (ros1)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping)
+* [Tutorial: 3D Mapping (ros1)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping-(ros1))
 * [Tutorial: 3D Mapping (ros2)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping-(ros2))
 * [Odometry Stack](Odometry-Stack)
 ## [New Students](https://github.com/norlab-ulaval/Norlab_wiki/wiki/New-Students)
