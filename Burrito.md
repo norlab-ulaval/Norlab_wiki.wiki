@@ -20,7 +20,7 @@ Recipe from Olivier Gamache
 * [500 ml Sour cream (14%)](https://www.iga.net/fr/produit/creme-sure14--m-g-/00000_000000006442000627)
 * Salsa
 * 1 tomato (chopped)
-* [https://www.iga.net/fr/produit/coriandre/00000_000000000000004889](Coriander)
+* [Coriander](https://www.iga.net/fr/produit/coriandre/00000_000000000000004889)
 * Shredded cheese
 * Bag of 8 to 10 tortillas (I would go for the big ones, but smaller are also good)
 
