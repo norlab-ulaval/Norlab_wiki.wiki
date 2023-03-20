@@ -12,7 +12,7 @@
 * [Tutorial: 3D Mapping (ros2)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping-(ros2))
 * [Odometry Stack](Odometry-Stack)
 ## [New Students](https://github.com/norlab-ulaval/Norlab_wiki/wiki/New-Students)
-## [Norlab's Robots](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab's Robots)
+## [Norlab's Robots](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab's%20Robots)
 * [Backpack](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Backpack)
 * [Husky](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Husky)
 * [Marmotte 1](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Marmotte-1)
