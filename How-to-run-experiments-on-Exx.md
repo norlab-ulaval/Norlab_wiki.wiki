@@ -45,7 +45,7 @@ The following steps should be executed on your computer, **not on the server**. 
 
 #### Docker
 
-Install Docker Engine and follow the post-installation steps for Linux to allow non-sudo users to use docker.
+[Install](https://docs.docker.com/engine/install/ubuntu/) Docker Engine and follow the [post-installation](https://docs.docker.com/engine/install/linux-postinstall/) steps for Linux to allow non-sudo users to use docker.
 
 Start docker on boot:
 
