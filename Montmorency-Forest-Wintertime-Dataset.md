@@ -7,7 +7,7 @@ The dataset consists of a `.bag` file for every run documented in the paper.
 
 # Fetching the data
 
-:point_right: [Download data here](http://norlab.s3.valeria.science/fr2021_dataset/winter_dataset.zip/winter.zip?AWSAccessKeyId=5V3YMT506FUVIZE75QOB&Expires=1674738102&Signature=FbrD3017RAJkhZrPnnYCPRb1%2F3Q%3D) (zip file of 128 GB) 
+:point_right: [Download data here](http://norlab.s3.valeria.science/fr2021_dataset/winter_dataset.zip/winter.zip?AWSAccessKeyId=5V3YMT506FUVIZE75QOB&Expires=2284487825&Signature=2dK7%2Fxexz1ntul%2BQ6OADFQ96G6o%3D) (zip file of 128 GB) 
 
 Two versions of the dataset are present. "with_mapping" includes the localization mapping that was computed in real time and "no_mapping" includes the same data, with mapping filtered out. Table 2 in the Field Report paper documents all runs.
 
