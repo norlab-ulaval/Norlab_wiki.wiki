@@ -21,10 +21,7 @@ make
 sudo make install
 ```
 
-N.B.: By default, parallel compilation is disabled. You can add the -j option
-followed by a number to set the maximum number of parallel jobs after the make
-command to allow a faster compilation. If you put nothing after -j , there will be no
-limit to the number of jobs.
+N.B.: By default, parallel compilation is disabled. You can add the `-j` option followed by a number after the `make` command to set the maximum number of parallel jobs and to allow a faster compilation. If you put nothing after `-j` , there will be no limit to the number of jobs.
 
 ## Installing libpointmatcher
 
