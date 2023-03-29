@@ -10,14 +10,32 @@
 
 Start by signing in using your IDUL at [Créer un compte VALERIA](https://valeria.science/inscription).
 
-## Download datasets
+You might need to email Valeria for collaborator status if you get errors.
 
-Make a Globus account: [Create account](https://www.globusid.org/create).
+## Upload data using rclone
 
-Instal Globus on your computer: [Instructions](https://docs.globus.org/how-to/globus-connect-personal-linux/).
+Install `rclone`, then add the following to `.config/rclone/rclone.conf` 
 
-Run `globus login` and link your account to Université Laval.
+```
+[valeria]
+type = s3
+provider = Ceph
+env_auth = false
+access_key_id = <access key from valeria>
+secret_access_key = <secret key from valeria>
+endpoint = s3.valeria.science
+acl = private
+```
 
-Go to [Mes outils](https://valeria.science/portail/mes-outils), start Globus, and link your account to Université Laval again.
+Validate it can access Valeria using `rclone size valeria:`
 
-From the File Manager tab, enter Valeria into the Collection search box, and add "ulaval#UNIVERSITE-LAVAL-VALERIA"... ERROR for now
+bash:
+```Usage
+# Single file 
+rclone copy my/local/file valeria:my/remote/folder
+# Complete folder
+rclone sync my/local/dataset valeria:my/remote/dataset
+```
+
+SSH to Valerian `ssh <user>@login.valeria.science`, run `val-generate-s3-config`, and use rclone to move the data to the data storage most adapted to your use case, see [Résumé des caractéristiques du stockage Lustre et Objet (s3) de VALERIA](https://doc.s3.valeria.science/fr/stockage/general.html#resume-des-caracteristiques-du-stockage-lustre-et-objet-s3-de-valeria).
+
