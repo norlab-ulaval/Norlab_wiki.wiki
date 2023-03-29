@@ -1,7 +1,8 @@
 This tutorial is an update of a [3D Mapping tutorial](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping), created by [Simon-Pierre Deschênes](https://norlab.ulaval.ca/people/sp_deschenes/) (Thanks :tada:).
 
 # Preparation
-This guide assumes that you have basic knowledge of ROS 2. If it is not the case, or you don't have ROS 2 installed, please visit the official ROS 2 tutorials first: https://docs.ros.org/en/humble/index.html
+
+This guide assumes that you have basic knowledge of ROS 2. If it is not the case, or you don't have ROS 2 installed, please visit the official ROS 2 tutorials first: <https://docs.ros.org/en/humble/index.html>
 
 ## Copying the demonstration data
 
@@ -9,7 +10,7 @@ Copy the content from the Google Drive [link](https://drive.google.com/file/d/1f
 
 ## Installing libnabo
 
-```
+```sh
 cd ~/
 mkdir repos && cd repos/
 git clone https://github.com/ethz-asl/libnabo.git
@@ -19,6 +20,7 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 sudo make install
 ```
+
 N.B.: By default, parallel compilation is disabled. You can add the -j option
 followed by a number to set the maximum number of parallel jobs after the make
 command to allow a faster compilation. If you put nothing after -j , there will be no
@@ -26,7 +28,7 @@ limit to the number of jobs.
 
 ## Installing libpointmatcher
 
-```
+```sh
 cd ~/repos/
 git clone https://github.com/ethz-asl/libpointmatcher.git
 cd libpointmatcher/
@@ -35,9 +37,10 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 sudo make install
 ```
+
 ## Installing norlab_icp_mapper
 
-```
+```sh
 cd ~/repos/
 git clone https://github.com/norlab-ulaval/norlab_icp_mapper.git
 cd norlab_icp_mapper/
@@ -49,7 +52,7 @@ sudo make install
 
 ## Fetching libpointmatcher_ros
 
-```
+```sh
 cd ~/
 mkdir -p ros2_ws/src && cd ros2_ws/src/
 git clone https://github.com/norlab-ulaval/libpointmatcher_ros.git
@@ -57,21 +60,21 @@ git clone https://github.com/norlab-ulaval/libpointmatcher_ros.git
 
 ## Fetching norlab_icp_mapper_ros
 
-```
+```sh
 cd ~/ros2_ws/src/
 git clone https://github.com/norlab-ulaval/norlab_icp_mapper_ros.git
 ```
 
 ## Fetching mapper_config_template
 
-```
+```sh
 cd ~/ros2_ws/src/
 git clone https://github.com/norlab-ulaval/mapper_config_template.git
 ```
 
 ## Compiling ros workspace
 
-```
+```sh
 cd ~/ros2_ws/
 colcon build --symlink-install
 source ~/ros2_ws/install/setup.bash
@@ -100,13 +103,14 @@ are applied to the new point clouds before being processed.
 which are applied to the map after adding the new point cloud.
 * launch/mapper.launch : This file contains general mapping parameters (e.g. map
 density, map update conditions, etc.)
+
 <p align="center">
    <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/3D_mapping/images/mapper_flowchart.png" alt="drawing" width="900" height="700"/>
 </p>
 
 ## Running the demo
 
-```
+```sh
 ros2 launch mapper_config_template mapper.launch
 rviz2 -d ~/demo/config.rviz
 ros2 bag play ~/demo/demo --clock
@@ -127,13 +131,15 @@ the following parameter:
 ## Changing the map update condition
 
 Open the file `~/ros2_ws/src/mapper_config_template/launch/mapper.launch` and change the following parameters:
+
 * `map_update_condition` : `overlap` -> `distance`
 * `map_update_distance` : `0.5` -> `5.0`
 
 ## Removing Warthog points
 
 Open the file `~/ros2_ws/src/mapper_config_template/params/input_filters_config.yaml` and add the following lines:
-```
+
+```yaml
 - BoundingBoxDataPointsFilter:
     xMin: -1.5
     xMax: 0.5
@@ -148,7 +154,7 @@ Open the file `~/ros2_ws/src/mapper_config_template/params/input_filters_config.
 
 Open the file `~/ros2_ws/src/mapper_config_template/params/map_post_filters_config.yaml` and add the following lines:
 
-```
+```yaml
 - SurfaceNormalDataPointsFilter:
     knn: 15
 
@@ -157,13 +163,14 @@ Open the file `~/ros2_ws/src/mapper_config_template/params/map_post_filters_conf
     useLargerThan: 1
     threshold: 0.8
 ```
+
 Open the file `~/ros2_ws/src/mapper_config_template/launch/mapper.launch` and change the following parameter:
 
 `compute_prob_dynamic` : `false` -> `true`
 
 ## Saving the map
 
-```
+```sh
 ros2 service call /save_map norlab_icp_mapper_ros/srv/SaveMap "{map_file_name: {data: '$HOME/demo/demo.vtk'}}"
 ```
 
@@ -173,14 +180,6 @@ ros2 service call /save_map norlab_icp_mapper_ros/srv/SaveMap "{map_file_name: {
    <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/3D_mapping/images/result.png" alt="drawing" width="600" height="400"/>
 </p>
 
-
 ## Further information
 
 A detailed tutorial about the YAML configuration file of libpointmatcher is available [here](https://github.com/ethz-asl/libpointmatcher/blob/master/doc/Configuration.md). Finally, a full list of the mapper parameters and their description can be found [here](https://github.com/norlab-ulaval/norlab_icp_mapper/blob/master/README.md).
-
-
-
-
-
-
-
