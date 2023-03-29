@@ -4,4 +4,4 @@ If you use Clion, you can import the lab's [code style](https://github.com/norla
 
 # Creating a repository
 
-Here are [some guidelines](Repository-Guidelines.md) on repository management.
+Here are [some guidelines](Repository-Guidelines) on repository management.
