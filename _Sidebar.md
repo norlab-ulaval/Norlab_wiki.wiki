@@ -62,3 +62,5 @@
 * [Tutorial: 3D Mapping (ros1)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping)
 
 ## [Exx Server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-server)
+
+## [Valeria](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Valeria)
