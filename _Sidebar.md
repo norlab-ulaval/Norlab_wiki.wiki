@@ -64,3 +64,5 @@
 ## [Exx Server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-server)
 
 ## [Valeria](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Valeria)
+
+## [DDS (work in progress)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DDS-(WIP))
