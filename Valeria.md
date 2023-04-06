@@ -14,16 +14,17 @@ You might need to email Valeria for collaborator status if you get errors.
 
 **SSH**: `ssh <user>@login.valeria.science`
 
-# Upload data
+## Upload data
 
+Read [Résumé des caractéristiques du stockage Lustre et Objet (s3) de VALERIA](https://doc.s3.valeria.science/fr/stockage/general.html#resume-des-caracteristiques-du-stockage-lustre-et-objet-s3-de-valeria) to find what storage is the most adapted for your use case.
 
-## Upload data using Globus
+### Upload data using Globus
 
 Clone [willGuimont/docker-globus](https://github.com/willGuimont/docker-globus) and follow the instructions to run Globus in a Docker container, be sure to modify the volume to point to what you want to transfer.
 
 Go to [Mes outils](https://valeria.science/portail/mes-outils), and start the Globus web client. You can then follow Valeria's documentation: [Procédure pour transférer vos fichiers avec Globus](https://doc.s3.valeria.science/fr/globus/transfert-donnees.html)
 
-## Upload data using rclone to S3 storage
+### Upload data using rclone to S3 storage
 
 Install `rclone`, then add the following to `.config/rclone/rclone.conf` 
 
