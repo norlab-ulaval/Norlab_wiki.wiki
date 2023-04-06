@@ -50,3 +50,14 @@ rclone sync my/local/dataset valeria:my/remote/dataset
 
 SSH to Valerian `ssh <user>@login.valeria.science`, run `val-generate-s3-config`, to have access to `rclone` from Valeria.
 
+## Running
+
+### Compute Canada
+
+See [Compute Canada Quickstart](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Compute-Canada-Quickstart).
+
+### With a Docker container
+
+[Practical Singularity](https://www.youtube.com/watch?v=3C7OQSvsLq4)
+
+
