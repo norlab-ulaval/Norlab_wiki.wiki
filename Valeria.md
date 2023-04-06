@@ -8,6 +8,8 @@
 
 [JupyterHub](https://jupyter.valeria.science/hub/home)
 
+See `public/exemples` for examples.
+
 ## Setup
 
 Start by signing in using your IDUL at [Créer un compte VALERIA](https://valeria.science/inscription).
