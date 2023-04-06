@@ -12,7 +12,18 @@ Start by signing in using your IDUL at [Créer un compte VALERIA](https://valeri
 
 You might need to email Valeria for collaborator status if you get errors.
 
-## Upload data using rclone
+**SSH**: `ssh <user>@login.valeria.science`
+
+# Upload data
+
+
+## Upload data using Globus
+
+Clone [willGuimont/docker-globus](https://github.com/willGuimont/docker-globus) and follow the instructions to run Globus in a Docker container, be sure to modify the volume to point to what you want to transfer.
+
+Go to [Mes outils](https://valeria.science/portail/mes-outils), and start the Globus web client. You can then follow Valeria's documentation: [Procédure pour transférer vos fichiers avec Globus](https://doc.s3.valeria.science/fr/globus/transfert-donnees.html)
+
+## Upload data using rclone to S3 storage
 
 Install `rclone`, then add the following to `.config/rclone/rclone.conf` 
 
@@ -29,13 +40,12 @@ acl = private
 
 Validate it can access Valeria using `rclone size valeria:`
 
-bash:
-```Usage
+```bash
 # Single file 
 rclone copy my/local/file valeria:my/remote/folder
 # Complete folder
 rclone sync my/local/dataset valeria:my/remote/dataset
 ```
 
-SSH to Valerian `ssh <user>@login.valeria.science`, run `val-generate-s3-config`, and use rclone to move the data to the data storage most adapted to your use case, see [Résumé des caractéristiques du stockage Lustre et Objet (s3) de VALERIA](https://doc.s3.valeria.science/fr/stockage/general.html#resume-des-caracteristiques-du-stockage-lustre-et-objet-s3-de-valeria).
+SSH to Valerian `ssh <user>@login.valeria.science`, run `val-generate-s3-config`, to have access to `rclone` from Valeria.
 
