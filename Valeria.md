@@ -8,7 +8,7 @@
 
 [JupyterHub](https://jupyter.valeria.science/hub/home)
 
-See `public/exemples` for examples.
+See `public/exemples` on Valeria for examples.
 
 ## Setup
 
