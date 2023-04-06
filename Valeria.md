@@ -6,6 +6,8 @@
 
 [Documentation](https://doc.s3.valeria.science/fr/index.html)
 
+[JupyterHub](https://jupyter.valeria.science/hub/home)
+
 ## Setup
 
 Start by signing in using your IDUL at [Créer un compte VALERIA](https://valeria.science/inscription).
