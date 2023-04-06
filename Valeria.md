@@ -12,7 +12,7 @@ Start by signing in using your IDUL at [Créer un compte VALERIA](https://valeri
 
 You might need to email Valeria for collaborator status if you get errors.
 
-**SSH**: `ssh <user>@login.valeria.science`
+**SSH accessible via ULaval's VPN**: `ssh <user>@login.valeria.science`
 
 ## Upload data
 
