@@ -1,28 +1,37 @@
-### Add any interesting information about the Warthog that could help other students!
+### Add any interesting information about the Warthog that could help other students
+
 ---
 
-# Computer:
+# Computer
+
 * The computer model is AIV-Q170V1FLS-OBD ([website link](https://www.landitec.com/products/in-vehicle-computer/aiv-q170v1fl-detail/))([manual link](https://www.acrosser.com/Download/Q170V1FL-S610-100-004-UsersManual.pdf))
 
-# Camera:
+# Camera
+
 * Model: Dalsa Genie Nanon C1920 ([website link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
 * To tranfer the images from the camera to the Warthog computer, the ethernet card called **enp4s0** on linux _(need to verify if it is the complete name, but is the port LAN4 of the computer)_ now take Jumbo Packets. Regular ethernet connection supports 1500 bytes packet, but by enabling Jumbo Packets, we can send packets as large as 9000 bytes. It allows the camera to increase its number of Frame Per Second (FPS). The command to change the size of the packet is done in the **rc.local** each time the computer boots.
 
 # Warthog's speed (from controller)
+
 To modify the speed sends by the controller, follow these steps:
 
 * Connect to the low-level computer with SSH and go in this config folder
+
 ```
 roscd warthog_teleop_twist_joy/config
 ```
+
 * Enter the file
+
 ```
 vim hri.config.yaml
 ```
+
 * To change the linear speed, comment the line with the `scale_linear` value and create your own `scale_linear` value. The speed value is calculated like this:
+
 ```
 We know from experiements that a value of 0.0015 is approximately 1.5 m/s with the wheels.
-We need to apply a speed factor related to type of wheels mount on the Warthog. 
+We need to apply a speed factor related to type of wheels mount on the Warthog.
 For the wheels, the factor is F = 1. For the tracks, the factor is F = 0.6632.
 So, if by example you want a speed of v = 0.25 m/s with the tracks, you will do the following:
 
@@ -32,24 +41,49 @@ speed_value = 0.000395 m/s
 ```
 
 * When the speed is changed, save the file. You now need to kill the node and restart it to apply the changes. There are two methods:
-1. Manually kill and restart the node from the terminal. 
+
+1. Manually kill and restart the node from the terminal.
+
 * First, kill the node
+
 ```
 rosnode kill /hri_teleop_twist_joy
 ```
+
 * Then, **in a screen**, restart it
+
 ```
 roslaunch warthog_teleop_twist_joy teleop.launch
 ```
+
 2. Just reboot the whole computer by powering off the Warthog and reboot it.
 
-# Teach and Repeat:
-A tutorial on how to perform a basic teach-and-repeat session with the Warthog can be found [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Teach-and-Repeat).
+# Teach and Repeat
 
+A tutorial on how to perform a basic teach-and-repeat session with the Warthog can be found [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Teach-and-Repeat).
 
 # Motors and Encoders specs
 
-Motor Reference : [Motenergy ME1117](http://www.motenergy.com/me1117.html)
+[MotorRef]: (http://www.motenergy.com/me1117.html)
+
+## Motor Reference
+
+| Param | Value |
+| - | - |
+| Name | [ME1117][MotorRef]|
+| Company | Motenergy |
+| I_continuous | 120 A |
+| N° poles | 8 poles / 4 pairs |
+| $R_{p-p}$ | $0.013\ \Omega$ |
+| $\omega_{max}$ | 5000 RPM |
+| V | 0-72 VDC |
+| Torque constant | 0.13 Nm/A |
+| $L_{p-p}$ | 0.10 mH |
+| Armature inertia | 52 $kg*cm^{2}$ |
+| I_{continuous} | 80 A AC |
+| I_{peak} | 220 A AC (1 min) |
+| Weight | 23 lbs |
+| Peak stall torque | 38 Nm |
 
 ## Dynoplot
 
@@ -59,10 +93,9 @@ Motor Reference : [Motenergy ME1117](http://www.motenergy.com/me1117.html)
 
 ![Encoders](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/encoder.png)
 
-## List of topics publish on the Warthog
+## List of topics published on the Warthog
 
 Note : This list of topics may vary depending on when the data was/is taken
-
 
 | Data              | Topic                                           | Frequency (Hz) | Notes                  |
 | ----------------- | ----------------------------------------------- | -------------- | ---------------------- |
@@ -114,6 +147,3 @@ graph LR
     elecmot --> ampR([Current - R<pre>/right_drive/status/battery_current</pre>])
 
 ```
-
-
-
