@@ -72,6 +72,7 @@ A tutorial on how to perform a basic teach-and-repeat session with the Warthog c
 | - | - |
 | Name | [ME1117][MotorRef]|
 | Company | Motenergy |
+| Type | BLDC |
 | I_continuous | 120 A |
 | N° poles | 8 poles / 4 pairs |
 | $R_{p-p}$ | $0.013\ \Omega$ |
