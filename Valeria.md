@@ -10,6 +10,8 @@
 
 See `public/exemples` on Valeria for examples.
 
+Interactive session: `salloc --account=ul-val-prj-def-phgig4 --cpus-per-task=8 --time=1:00:00 --gres=gpu:a100:1 --partition=gpu`
+
 ## Setup
 
 Start by signing in using your IDUL at [Créer un compte VALERIA](https://valeria.science/inscription).
