@@ -20,6 +20,8 @@ You might need to email Valeria for collaborator status if you get errors.
 
 **SSH accessible via ULaval's VPN**: `ssh <user>@login.valeria.science`
 
+To add ssh keys, you must contact Valeria's support.
+
 ## Upload data
 
 Read [Résumé des caractéristiques du stockage Lustre et Objet (s3) de VALERIA](https://doc.s3.valeria.science/fr/stockage/general.html#resume-des-caracteristiques-du-stockage-lustre-et-objet-s3-de-valeria) to find what storage is the most adapted for your use case.
