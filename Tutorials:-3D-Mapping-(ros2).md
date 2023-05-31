@@ -7,6 +7,14 @@ This guide assumes that you have basic knowledge of ROS 2. If it is not the case
 ## Copying the demonstration data
 
 Copy the content from the Google Drive [link](https://drive.google.com/file/d/1fUM0UA_ebmoAjiMG042i71cXWhKkQnfA/view?usp=sharing) in a folder named demo/ in your home folder.
+Or download using:
+
+```sh
+cd ~/
+wget -O demo.zip "http://norlab.s3.valeria.science/demo.zip?AWSAccessKeyId=XMBLP3A0338XN5LASKV2&Expires=2290342833&Signature=NXn1f%2BeJ7NptrzUkNzHtEvdicjc%3D"
+unzip demo.zip
+rm demo.zip
+```
 
 ## Installing libnabo
 
