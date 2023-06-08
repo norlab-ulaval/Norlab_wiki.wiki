@@ -118,7 +118,7 @@ First of all, create a new file called `.dockerignore` and ignore everything you
 
 Then, create your docker file. Here's a small guide that should get you started with Docker: [Sample application](https://docs.docker.com/get-started/02_our_app/). Also, you can check if the libraries you use provide Dockerfile's; they can provide a good starting point for your own Dockerfile. Ex. [detectron2's Dockerfile](https://github.com/facebookresearch/detectron2/blob/main/docker/Dockerfile).
 
-### Managing volumes with docker-compose.yml
+### Managing volumes with docker-compose.yml (**NOT RECOMMENDED**)
 
 Then, create a file named `docker-compose.yml`, and adapt the following code:
 
@@ -211,3 +211,6 @@ To run an interactive job, useful to test stuff and do one-off things, use:
 salloc --gres=gpu:1 --cpus-per-task=4 --time=5:00:00
 ```
 
+## Singularity
+
+https://researchcomputing.princeton.edu/support/knowledge-base/singularity
