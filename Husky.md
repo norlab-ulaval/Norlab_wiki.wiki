@@ -4,9 +4,13 @@
 
 ## Motors
 
-The Husky has motors with the following parameters :
+The Husky has [MMP S22-346F-24V GP52-079](https://midwestmotion.com/products/brgp/24v/50-59rpm/200-265inlb/MMP%20S22-346F-24V%20GP52-079.pdf) motors with the following parameters :
 
 ![Husky Motor](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/husky/husky-motors.png)
+
+## Encoders
+
+The motors are sharing a shaft with [these encoders](https://midwestmotion.com/encoders.html).
 
 ## Drivers
 
