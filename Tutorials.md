@@ -22,6 +22,7 @@ This page contains a list of all the tutorials available on Norlab's Wiki! Here 
 * [Citing Norlab articles in LaTeX](Citing-Norlab-articles)
 * [Tutorial: Troubleshooting Foxglove Studio](Troubleshooting-Foxglove-Studio)
 * [Tutorial: Using `rosboard`](Using-rosboard)
+* [Tutorial: Installing MT-Manager (Ubuntu 22.04)](Installing-MT-Manager-(Ubuntu-22.04))
 
 ### Outdated
 
