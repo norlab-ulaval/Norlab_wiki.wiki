@@ -34,3 +34,8 @@ The hardware used to communicate from the computer and send commands directly to
 
 # Wifi
 There is a _TP-Link AC750 Wifi Travel Router_ Module installed on the robot. The SSID is **TP-Link_3A18**. The password is **17716253**. To access the admin panel of the module, connect to the Wifi and go to http://tplinkwifi.net (wait 10-20s even if there's a "Can't access' error page. The web page is slow to initialize). The username is admin and the password is admin. The Wifi device is configured to AP/Rng Ext/Client in order to create a Wifi Access Point to bridge the ethernet connection to Wifi clients.
+
+# Track repair
+Mechanical wear will eventually lead to marmotte's chains breaking. This section is a tutorial on how to disassemble marmotte's sides, clean and lubricate the powertrain. The first step is to remove the set screws holding the sprocket tensionners.
+
+![Set screws](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_1.jpg)
