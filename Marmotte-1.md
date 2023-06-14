@@ -67,12 +67,12 @@ Mechanical wear will eventually lead to marmotte's chains breaking. This section
 
 ![Rubber](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_8.jpg)
 
-8- If you need to replace the chain, you need a #35 chain with 36 links (excluding the master link). Here is a picture of the disassembled chain:
+8- If you need to replace the chain, you need a #35 chain with 56 links (excluding the master link). Here is a picture of the disassembled chain:
 
 ![Chain](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_9.jpg)
 
-9- To add the chain, pass the chain through the motor and wheel sprockets and add the master link. **The holding part should be located towards marmotte's body**. You will need to work with pliers to snap it in place. Don't forget to lubricate the chain with bike wet lubricant  (we should have some in the yellow locker otherwise it can be purchased at [Coop Roue Libre on campus](https://duckduckgo.com/?q=coop+roue+libre&t=newext&atb=v344-1&ia=web)).
+9- To add the chain, pass the chain through the motor and wheel sprockets and add the master link. **The holding part should be located towards marmotte's body**. You will need to work with pliers to snap it in place. Don't forget to lubricate the chain with bike wet lubricant  (we should have some in the yellow locker, otherwise it can be purchased at [Coop Roue Libre on campus](https://cooprouelibre.com/)).
 
 ![Master link](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_10.jpg)
 
-10- Reassembling the powertrain is done by following the previous steps backwards. Note that you will need to pull hard on the sides of the tracks to extend and put the plate back in (step 5), it helps to be 3 to 4 people for this step. Also, **do not overtighten the metal screws as it will break the threading inside marmotte's metal parts**.
+10- Reassembling the powertrain is done by following the previous steps backwards. Note that you will need to pull hard on the sides of the tracks to extend and put the plate back in (step 5), it helps to be 3 to 4 people for this step. Also, **do not overtighten the metal screws as it will break the threading inside marmotte's metal parts (step 2). Same for the bolts holding the rubber wheels to minimize friction in the powertrain (step 3)**.
