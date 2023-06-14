@@ -36,8 +36,43 @@ The hardware used to communicate from the computer and send commands directly to
 There is a _TP-Link AC750 Wifi Travel Router_ Module installed on the robot. The SSID is **TP-Link_3A18**. The password is **17716253**. To access the admin panel of the module, connect to the Wifi and go to http://tplinkwifi.net (wait 10-20s even if there's a "Can't access' error page. The web page is slow to initialize). The username is admin and the password is admin. The Wifi device is configured to AP/Rng Ext/Client in order to create a Wifi Access Point to bridge the ethernet connection to Wifi clients.
 
 # Track repair
-Mechanical wear will eventually lead to marmotte's chains breaking. This section is a tutorial on how to disassemble marmotte's sides, clean and lubricate the powertrain. 
+Mechanical wear will eventually lead to marmotte's chains breaking. This section is a tutorial on how to disassemble marmotte's sides, clean and lubricate the powertrain. **This job can be done with 2 people, for 4 hours**.
 
-1- The first step is to remove the set screws holding the sprocket tensionners.
+1- The first step is to remove the set screws holding the sprocket tensioners.
 
 ![Set screws](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_1.jpg)
+
+2- Remove the metal screws holding the plate.
+
+![Metal screws](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_2.jpg)
+
+3- Remove the bolts holding the plate.
+
+![Bolts top](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_3.jpg)
+![Bolts bottom](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_4.jpg)
+
+4- Loosen the tightening screws, you can do this by only loosening the inner nut and pulling with your finger.
+
+![tensioning screws](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_5.jpg)
+
+5- Pull on the plate to remove, you should use a flat screwdriver to help you pull on both sides evenly.
+
+![Plate](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_6.jpg)
+
+6- You can clean the interior of marmotte's powertrain.
+
+![Clean](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_7.jpg)
+
+7- Remove, clean and lubricate the rotating rubber wheels.
+
+![Rubber](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_8.jpg)
+
+8- If you need to replace the chain, you need a #35 chain with 36 links (excluding the master link). Here is a picture of the disassembled chain:
+
+![Chain](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_9.jpg)
+
+9- To add the chain, pass the chain through the motor and wheel sprockets and add the master link. **The holding part should be located towards marmotte's body**. You will need to work with pliers to snap it in place. Don't forget to lubricate the chain with bike wet lubricant  (we should have some in the yellow locker otherwise it can be purchased at [Coop Roue Libre on campus](https://duckduckgo.com/?q=coop+roue+libre&t=newext&atb=v344-1&ia=web)).
+
+![Master link](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_10.jpg)
+
+10- Reassembling the powertrain is done by following the previous steps backwards. Note that you will need to pull hard on the sides of the tracks to extend and put the plate back in (step 5), it helps to be 3 to 4 people for this step. Also, **do not overtighten the metal screws as it will break the threading inside marmotte's metal parts**.
