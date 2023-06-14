@@ -38,4 +38,4 @@ There is a _TP-Link AC750 Wifi Travel Router_ Module installed on the robot. The
 # Track repair
 Mechanical wear will eventually lead to marmotte's chains breaking. This section is a tutorial on how to disassemble marmotte's sides, clean and lubricate the powertrain. The first step is to remove the set screws holding the sprocket tensionners.
 
-![Set screws](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_1.jpg)
+![Set screws](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/marmotte/chain_repair_procedure/chain_repair_1.jpg)
