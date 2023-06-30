@@ -11,6 +11,7 @@ The Husky has [MMP S22-346F-24V GP52-079](https://midwestmotion.com/products/brg
 ## Encoders
 
 The motors are sharing a shaft with [these encoders](https://midwestmotion.com/encoders.html).
+These encoders have the reference [US Digital E2-1024-375-IE-D-G-B](https://www.usdigital.com/products/encoders/incremental/kit/e2/?q=E2-1024-375-IE-D-G-B)
 
 ## Drivers
 
