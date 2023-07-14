@@ -118,6 +118,10 @@ First of all, create a new file called `.dockerignore` and ignore everything you
 
 Then, create your docker file. Here's a small guide that should get you started with Docker: [Sample application](https://docs.docker.com/get-started/02_our_app/). Also, you can check if the libraries you use provide Dockerfile's; they can provide a good starting point for your own Dockerfile. Ex. [detectron2's Dockerfile](https://github.com/facebookresearch/detectron2/blob/main/docker/Dockerfile).
 
+### Managing volumes for training
+
+See [norlab-ulaval/mask_bev/blob/main/docs/TRAINING.md](https://github.com/norlab-ulaval/mask_bev/blob/main/docs/TRAINING.md).
+
 ### Managing volumes with docker-compose.yml (**NOT RECOMMENDED**)
 
 Then, create a file named `docker-compose.yml`, and adapt the following code:
