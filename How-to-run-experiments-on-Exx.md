@@ -160,6 +160,8 @@ To manage jobs on the Exx server, we use [Slurm Workload Manager](https://slurm.
 
 Consult [norlab-ulaval/Norlab_wiki/wiki/Compute-Canada-Quickstart](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Compute-Canada-Quickstart) to get a quick start on how to use Slurm to schedule jobs.
 
+Job example: [norlab-ulaval/mask_bev/blob/main/slurm_train.sh](https://github.com/norlab-ulaval/mask_bev/blob/main/slurm_train.sh)
+
 Quickly, a job script must follow to following format:
 
 ```
