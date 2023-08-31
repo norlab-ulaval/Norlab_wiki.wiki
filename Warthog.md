@@ -152,3 +152,7 @@ graph LR
     elecmot --> ampR([Current - R<pre>/right_drive/status/battery_current</pre>])
 
 ```
+
+# Issues/Repairs
+
+- The screws attaching the external ethernet ports of the Pelican case have dried out o-rings which could enable water to get in (low risk).
