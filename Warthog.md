@@ -5,6 +5,8 @@
 # Computer
 
 * The computer model is AIV-Q170V1FLS-OBD ([website link](https://www.landitec.com/products/in-vehicle-computer/aiv-q170v1fl-detail/))([manual link](https://www.acrosser.com/Download/Q170V1FL-S610-100-004-UsersManual.pdf))
+* Ethernet port connected to the router: enp1s0f1 (Lowest port on the COM port side)
+* Ethernet port connected to the lidar: enp1s0f3 (2nd lowest port on the COM port side)
 
 # Camera
 
