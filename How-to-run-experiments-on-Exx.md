@@ -217,6 +217,15 @@ To run an interactive job, useful to test stuff and do one-off things, use:
 salloc --gres=gpu:1 --cpus-per-task=4 --time=5:00:00
 ```
 
+## NUMA
+
+If you encounter this error:
+```
+set_mempolicy: Operation not permitted
+```
+
+Run Docker with `--privileged`.
+
 ## Singularity
 
 https://researchcomputing.princeton.edu/support/knowledge-base/singularity
