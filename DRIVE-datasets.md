@@ -5,9 +5,9 @@ The datasets for each experiment are available both in raw [ROS 2 bag](https://d
   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Datasets/DRIVE/DRIVE_thumbnail.jpg" />
 </p>
 
-:point_right: Husky Snow [Rosbag]() and [Dataframe]() \\
-:point_right: Husky Tile [Rosbag]() and [Dataframe]()
-:point_right: HD2 Snow [Rosbag]() and [Dataframe]()
-:point_right: HD2 Tile [Rosbag]() and [Dataframe]()
-:point_right: Warthog Gravel [Rosbag]() and [Dataframe]()
-:point_right: Warthog Iravel [Rosbag]() and [Dataframe]()
+* Husky Snow [Rosbag]() and [Dataframe]() \\
+* Husky Tile [Rosbag]() and [Dataframe]()
+* HD2 Snow [Rosbag]() and [Dataframe]()
+* HD2 Tile [Rosbag]() and [Dataframe]()
+* Warthog Gravel [Rosbag]() and [Dataframe]()
+* Warthog Iravel [Rosbag]() and [Dataframe]()
