@@ -9,6 +9,7 @@
 * [Deschenes2021 Dataset](https://norlab.s3.valeria.science/deschenes2021_dataset/dataset.zip?AWSAccessKeyId=FOSIRHLLSYU1ZZU5GKBS&Expires=2267380611&Signature=Z4d8OQyuMaf2KdpUbg1B%2BuxnBBI%3D)
 * [Tumbling-Induced Gyroscope Saturation (TIGS) Dataset](https://github.com/norlab-ulaval/Norlab_wiki/wiki/TIGS-Dataset)
 * [DRIVE: Data-driven Robot Input Vector Exploration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DRIVE-datasets)
+* [BorealHDR](https://github.com/norlab-ulaval/BorealHDR)
 
 ## [Development](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Development)
 
