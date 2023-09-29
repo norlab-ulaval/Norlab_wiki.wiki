@@ -1,5 +1,6 @@
 This page is dedicated to sharing our datasets for our paper entitled ["DRIVE: Data-driven Robot Input Vector Exploration"](https://doi.org/10.48550/arXiv.2309.10718). 
 The datasets for each experiment are available in post-processed [Pandas](https://pandas.pydata.org/) data frames. 
+The protocol code used to automate dataset gathering [is available open-source](https://github.com/norlab-ulaval/DRIVE).
 
 <p align="center">
   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Datasets/DRIVE/DRIVE_thumbnail.jpg" />
