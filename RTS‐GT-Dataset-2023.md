@@ -1,4 +1,5 @@
-# Description of the RTS-GT Dataset 2023 (**Note: all data will be uploaded before October 15th**)
+# Description of the RTS-GT Dataset 2023 
+## Note: still in progress and all data will be uploaded before October 15th
 
 <p align="center">
   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Datasets/RTS-2022-Dataset/20220314/IMG_20220314_113829_min.jpg" width="600"/>
@@ -10,25 +11,35 @@ This page gives a description about the RTS-GT Dataset. The following table desc
 
 ### Table of deployments
 
-|Deployment|Number of experiments|Distance [km]|Two-points resection|Number of static GCPs|Dynamic GCPs calibration|Inter-prism calibration|Robot|Environment|GNSS|
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 24/02/2022 |1| 1.58|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 07/03/2022 |1|0.98|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 12/03/2022 |1|2.06|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 14/03/2022 |1|1.98|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 16/03/2022 |1|1.24|:x:|20|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 31/03/2022 |2|1.18|:x:|10|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 24/04/2022 |2|1.97|:x:|12-20|:x:|:heavy_check_mark:|Warthog|Forest|:heavy_check_mark:|
-| 05/05/2022 |2|0.56|:x:|12|:x:|:heavy_check_mark:|HD2|Tunnel|:x:|
-| 13/05/2022 |6|8.63|:x:|12-15|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:x:|
-| 23/05/2022 |4|0.99|:x:|12|:x:|:heavy_check_mark:|HD2|Tunnel|:x:|
-| 25/05/2022 |2|5.78|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 22/06/2022 |2|1.75|:x:|10|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 30/06/2022 |2|1.67|:heavy_check_mark:|38|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|
-| 11/07/2022 |2|1.37|:heavy_check_mark:|40|:heavy_check_mark:|:heavy_check_mark:|Warthog |Outdoor campus|:heavy_check_mark:|
-| 15/07/2022 |4|0.28|:heavy_check_mark:|10|:heavy_check_mark:|:x:|Warthog |Outdoor campus|:heavy_check_mark:|
-| 17/07/2022 |5|1.58|:x:|15|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|:x:|
-| 10/09/2022 |9|0.86|:x:|85|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|:x:|
+|Deployment|Number of experiments|Distance [km]|Two-points resection|Number of static GCPs|Dynamic GCPs calibration|Inter-prism calibration|Robot|Environment|GNSS|Lidar scan|
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 24/02/2022 |1| 1.58|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 07/03/2022 |1|0.98|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 12/03/2022 |1|2.06|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
+| 14/03/2022 |1|1.98|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 16/03/2022 |1|1.24|:x:|20|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 31/03/2022 |2|1.18|:x:|10|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 24/04/2022 |2|1.97|:x:|12-20|:x:|:heavy_check_mark:|Warthog|Forest|:heavy_check_mark:|:x:|
+| 05/05/2022 |2|0.56|:x:|12|:x:|:heavy_check_mark:|HD2|Tunnel|:x:|:x:|
+| 13/05/2022 |6|8.63|:x:|12-15|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:x:|:x:|
+| 23/05/2022 |4|0.99|:x:|12|:x:|:heavy_check_mark:|HD2|Tunnel|:x:|:x:|
+| 25/05/2022 |2|5.78|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 22/06/2022 |2|1.75|:x:|10|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 30/06/2022 |2|1.67|:heavy_check_mark:|38|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 11/07/2022 |2|1.37|:heavy_check_mark:|40|:heavy_check_mark:|:heavy_check_mark:|Warthog |Outdoor campus|:heavy_check_mark:|:x:|
+| 15/07/2022 |4|0.28|:heavy_check_mark:|10|:heavy_check_mark:|:x:|Warthog |Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
+| 17/07/2022 |5|1.58|:x:|15|:heavy_check_mark:|:heavy_check_mark:|HD2|Tunnel|:x:|:heavy_check_mark:|
+| 10/09/2022 |9|0.86|:x:|85|:x:|:heavy_check_mark:|HD2|Tunnel|:x:|:x:|
+| 03/11/2022 |3|0.43|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 09/11/2022 |3|1.58|:x:|12|:x:|:heavy_check_mark:|Warthog|Forest|:heavy_check_mark:|:heavy_check_mark:|
+| 10/11/2022 |1|1.58|:x:|12|:x:|:heavy_check_mark:|Warthog|Forest|:heavy_check_mark:|:heavy_check_mark:|
+| 16/11/2022 |3|0.87|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
+| 23/11/2022 |1|0.48|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
+| 24/11/2022 |2|0.67|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
+| 29/11/2022 |5|1.46|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
+| 05/12/2022 |3|1.4|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
+| 07/12/2022 |1|0.7|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
+| 25/07/2023 |3|2|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
 
 ### Notes about deployments
 
@@ -54,7 +65,9 @@ Pictures of the different deployment are available :point_right: [here](https://
 
 ## Download dataset
 
-The dataset can be downloaded :point_right: [here](http://norlab.s3.valeria.science/Vaidis2022_dataset/Vaidis2022_dataset.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2269184931&Signature=JfN9%2F19LYGzulyhdmlT%2F%2B1jjw5I%3D) (zip file of 37.9GB)
+**RTS-GT dataset will be uploaded soon !**
+
+The dataset of ICRA 2023 paper can be downloaded :point_right: [here](http://norlab.s3.valeria.science/Vaidis2022_dataset/Vaidis2022_dataset.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2269184931&Signature=JfN9%2F19LYGzulyhdmlT%2F%2B1jjw5I%3D) (zip file of 37.9GB)
 
 ## GNSS data processing
 
@@ -62,11 +75,11 @@ GNSS data were gathered when possible during experiments done outdoor. Three GPS
 GNSS data were also post-processed by the RTKlib library available :point_right: [here](https://www.rtklib.com/)
 
 The GNSS raw file data given by each GPS are available in the dataset.
-The four GPS used are 4 [Emlid Reach RS+](https://emlid.com/reachrs/).
+The four GPS used are 4 [Emlid Reach RS+](https://emlid.com/reachrs/), or 4 [Trimble R10-2](https://geomaticslandsurveying.com/product/trimble-r10/)
 
 ## Rosbag data
 
-The dataset was recorded with Melodic on ROS 1. Important topics are displays in the following tables for both robotic platform: 
+The dataset was recorded with Melodic on ROS 1 for the RTS data. Rosbags recorded with the robots are done with Humble on ROS 2. Important topics are displays in the following tables for both robotic platform: 
 
 ### Relevant topics Warthog
 
