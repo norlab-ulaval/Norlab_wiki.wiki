@@ -1,10 +1,10 @@
-# Description of the RTS 2022 Dataset
+# Description of the RTS-GT Dataset 2023 (**Note: all data will be uploaded before October 15th**)
 
 <p align="center">
   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Datasets/RTS-2022-Dataset/20220314/IMG_20220314_113829_min.jpg" width="600"/>
 </p>
 
-This page gives a description about the RTS 2022 Dataset. The following table describes the deployment done with some characteristics which are the prism data distance collected, the type of calibration evaluated, the robotic platform used and the environmnent where the experiments were done.
+This page gives a description about the RTS-GT Dataset. The following table describes the deployment done with some characteristics which are the prism data distance collected, the type of calibration evaluated, the robotic platform used and the environment where the experiments were done.
 
 ## Deployments done
 
