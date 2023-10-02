@@ -70,6 +70,7 @@
 * [Tutorial: Troubleshooting Foxglove Studio](Troubleshooting-Foxglove-Studio)
 * [Tutorial: 3D Mapping (ros1)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping)
 * [Tutorial: Installing MT-Manager (Ubuntu 22.04)](Installing-MT-Manager-(Ubuntu-22.04))
+* [Tutorial: Raspberry Pi](Raspberry-Pi)
 
 ## [Exx Server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-server)
 

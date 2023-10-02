@@ -24,6 +24,7 @@ This page contains a list of all the tutorials available on Norlab's Wiki! Here 
 * [Tutorial: Troubleshooting Foxglove Studio](Troubleshooting-Foxglove-Studio)
 * [Tutorial: Using `rosboard`](Using-rosboard)
 * [Tutorial: Installing MT-Manager (Ubuntu 22.04)](Installing-MT-Manager-(Ubuntu-22.04))
+* [Tutorial: Raspberry Pi](Raspberry-Pi)
 
 ### Outdated
 
