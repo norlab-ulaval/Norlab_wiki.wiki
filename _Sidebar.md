@@ -17,6 +17,7 @@
 
 * [Fast track Master → PhD](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Fast-track-Master-%E2%86%92-PhD)
 * [Ulaval PhD grants](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Support-grant-from-Ulaval-(for-PhD-students))
+* [[Intellectual Property]]
 
 ## [Field Robotics](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Field-Robotics)
 
