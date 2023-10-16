@@ -38,7 +38,7 @@ This page gives a description about the RTS-GT Dataset. The following table desc
 | 24/11/2022 |2|0.67|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
 | 29/11/2022 |5|1.46|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
 | 05/12/2022 |3|1.4|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
-| 07/12/2022 |1|0.7|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
+| 07/12/2022 |2|0.7|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
 | 25/07/2023 |3|2|:x:|12|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
 
 ### Notes about deployments
