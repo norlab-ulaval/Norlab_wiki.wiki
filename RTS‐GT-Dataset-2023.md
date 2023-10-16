@@ -1,5 +1,5 @@
 # Description of the RTS-GT Dataset 2023 
-## Note: still in progress and all data will be uploaded before October 15th
+## Note: still in progress and all data will be uploaded before October 17th
 
 <p align="center">
   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Datasets/RTS-2022-Dataset/20220314/IMG_20220314_113829_min.jpg" width="600"/>
