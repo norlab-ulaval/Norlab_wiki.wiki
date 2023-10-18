@@ -25,6 +25,7 @@ This page contains a list of all the tutorials available on Norlab's Wiki! Here 
 * [Tutorial: Using `rosboard`](Using-rosboard)
 * [Tutorial: Installing MT-Manager (Ubuntu 22.04)](Installing-MT-Manager-(Ubuntu-22.04))
 * [Tutorial: Raspberry Pi](Raspberry-Pi)
+* [Tutorial: ROS2 in VSCode](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Run-ROS2-inside-of-VSCode's-remote-development)
 
 ### Outdated
 
