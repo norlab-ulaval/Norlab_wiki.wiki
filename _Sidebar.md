@@ -72,9 +72,11 @@
 * [Tutorial: 3D Mapping (ros1)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping)
 * [Tutorial: Installing MT-Manager (Ubuntu 22.04)](Installing-MT-Manager-(Ubuntu-22.04))
 * [Tutorial: Raspberry Pi](Raspberry-Pi)
+* [Tutorial: ROS2 in VSCode](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Run-ROS2-inside-of-VSCode's-remote-development)
 
-## [Exx Server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-server)
-
-## [Valeria](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Valeria)
+## [GPU Server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-server)
+* [How to run experiments on Exx](https://github.com/norlab-ulaval/Norlab_wiki/wiki/How-to-run-experiments-on-Exx)
+* [Exx Slurm Setup](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-Slurm-Setup)
+* [Valeria](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Valeria)
 
 ## [DDS (work in progress)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DDS-(WIP))
