@@ -68,7 +68,11 @@ Pictures of the different deployment are available :point_right: [here](https://
 **RTS-GT dataset will be uploaded soon !**
 The dataset is divided into four part:
 * GNSS data can be downloaded :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/GNSS.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2302437047&Signature=7uRK0vW3Y1F8gXnfTydfIGi%2FqQY%3D) (zip file of 1.6GB)
-* ROS1 rosbags (available soon)
+* ROS1 rosbags (total of four zip files of 107.3GB):
+  1. Eight deployments (January 2022 to May 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS1_1.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2302444240&Signature=kRxHtA8j4dKd9UFOWuobeBGVz3c%3D) (zip file of 7.6GB)
+  2. One deployment (May 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS1_2.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2302444313&Signature=AagKBJRXa%2BbQPn2yh1dFFhIlnXM%3D) (zip file of 67.6GB)
+  3. Six deployments (May 2022 to July 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS1_3.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2302444331&Signature=2lq2JOrYt0074vFqvsCggQVSXrQ%3D) (zip file of 21.2GB)
+  4. Eleven deployments (July 2022 to December 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS1_4.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2302444347&Signature=17wU2vOb8ag4lXLuQLGUPcV0u3s%3D) (zip file of 10.9GB)
 * ROS2 rosbags (available soon)
 * Calibration information (available soon)
 
