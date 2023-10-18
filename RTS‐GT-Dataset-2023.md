@@ -66,6 +66,11 @@ Pictures of the different deployment are available :point_right: [here](https://
 ## Download dataset
 
 **RTS-GT dataset will be uploaded soon !**
+The dataset is divided into four part:
+* GNSS data can be downloaded :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/GNSS.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2302437047&Signature=7uRK0vW3Y1F8gXnfTydfIGi%2FqQY%3D) (zip file of 1.6GB)
+* ROS1 rosbags (available soon)
+* ROS2 rosbags (available soon)
+* Calibration information (available soon)
 
 The dataset of ICRA 2023 paper can be downloaded :point_right: [here](http://norlab.s3.valeria.science/Vaidis2022_dataset/Vaidis2022_dataset.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2269184931&Signature=JfN9%2F19LYGzulyhdmlT%2F%2B1jjw5I%3D) (zip file of 37.9GB)
 
