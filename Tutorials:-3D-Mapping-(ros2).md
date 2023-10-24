@@ -110,7 +110,7 @@ which are applied to the map after adding the new point cloud.
 density, map update conditions, etc.)
 
 <p align="center">
-   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/3D_mapping/images/mapper_flowchart.png" alt="drawing" height="550"/>
+   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/3D_mapping/images/mapper_flowchart.png" alt="drawing" height="450"/>
 </p>
 
 ## Running the demo
