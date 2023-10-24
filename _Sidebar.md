@@ -10,6 +10,7 @@
 * [Tumbling-Induced Gyroscope Saturation (TIGS) Dataset](https://github.com/norlab-ulaval/Norlab_wiki/wiki/TIGS-Dataset)
 * [DRIVE: Data-driven Robot Input Vector Exploration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DRIVE-datasets)
 * [BorealHDR](https://github.com/norlab-ulaval/BorealHDR)
+* [TimberSeg 1.0](https://github.com/norlab-ulaval/logpiles_segmentation)
 
 ## [Development](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Development)
 
