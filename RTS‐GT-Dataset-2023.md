@@ -73,7 +73,12 @@ The dataset is divided into four part:
   2. One deployment (May 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS1_2.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2302444313&Signature=AagKBJRXa%2BbQPn2yh1dFFhIlnXM%3D) (zip file of 67.6GB)
   3. Six deployments (May 2022 to July 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS1_3.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2302444331&Signature=2lq2JOrYt0074vFqvsCggQVSXrQ%3D) (zip file of 21.2GB)
   4. Eleven deployments (July 2022 to December 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS1_4.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2302444347&Signature=17wU2vOb8ag4lXLuQLGUPcV0u3s%3D) (zip file of 10.9GB)
-* ROS2 rosbags (available soon)
+* ROS2 rosbags (total of five zip files of 130.5GB)
+  1. Eight deployments (January 2022 to May 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS2_1.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2303133229&Signature=DRoAbjoORh0lR3WLn89b6%2FmtK%2Fk%3D) (zip file of 7.0GB)
+  2. One deployment (May 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS2_2.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2303133267&Signature=EjpPigRLpaVMEyqDNZ1k0XINPq8%3D) (zip file of 67.8GB)
+  3. Six deployments (May 2022 to July 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS2_3.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2303133288&Signature=wD9nWG0IHI3J2F4ucRHp2Gi8IcE%3D) (zip file of 23.2GB)
+  4. Four deployments (July 2022 to November 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS2_4.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2303133307&Signature=VqBNrFfF0XbJ1T%2FeZEAII%2FqukK0%3D) (zip file of 19.2GB)
+  5. Seven deployments (November 2022 to December 2022) :point_right: [here](http://norlab.s3.valeria.science/RTS-GT_dataset/ROS2_5.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2303133344&Signature=8E2u%2FTxXllqiTVSIRynJZJyS5og%3D) (zip file of 13.3GB)
 * Calibration information (available soon)
 
 The dataset of ICRA 2023 paper can be downloaded :point_right: [here](http://norlab.s3.valeria.science/Vaidis2022_dataset/Vaidis2022_dataset.zip?AWSAccessKeyId=H3XB5NQ8TRQ0XCHFG8CB&Expires=2269184931&Signature=JfN9%2F19LYGzulyhdmlT%2F%2B1jjw5I%3D) (zip file of 37.9GB)
