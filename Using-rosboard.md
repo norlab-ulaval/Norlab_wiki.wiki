@@ -1,6 +1,6 @@
 # Using `rosboard` for live Web visualization
 
-## ROS1 package
+## ROS 1 package
 
 ```sh
 # Create catkin workspace
@@ -15,7 +15,7 @@ rosdep install --from-paths src --ignore-src -r -y
 rosrun rosboard rosboard_node
 ```
 
-## ROS2 package
+## ROS 2 package
 
 ```sh
 # Create colcon workspace

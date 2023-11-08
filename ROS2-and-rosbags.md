@@ -1,6 +1,6 @@
-Now that we installed ROS2, it can be complicated to process ROS1 bags
+Now that we installed ROS 2, it can be complicated to process ROS1 bags
 
-## Convert to ROS2 bags
+## Convert to ROS 2 bags
 
 ```sh
 pip3.10 install rosbags
@@ -20,9 +20,9 @@ $ docker run -v /path/to/data/directory:/mnt/mydata -it ros:melodic
 
 Your data will be inside `/mnt/mydata` in the container
 
-## Malformed ROS2 bags database files
+## Malformed ROS 2 bags database files
 
-You can have the following error message when using common commands with malformed ROS2 rosbags
+You can have the following error message when using common commands with malformed ROS 2 rosbags
 
 ```
 Error: database disk image is malformed
