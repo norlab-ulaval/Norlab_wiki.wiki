@@ -18,9 +18,15 @@ find_package(rosidl_default_generators REQUIRED)
 # find_package(rosidl_default_generators REQUIRED)
 ```
 
+## Python dependencies in ROS 2 packages
+
+Here is a list of Python dependencies that are understood by `rosdep`
+
+https://github.com/ros/rosdistro/blob/master/rosdep/python.yaml
+
 ## More about rosbags
 
-There is an article about rosbags in ROS2 [here](ROS2-and-rosbags)
+There is an article about rosbags in ROS 2 [here](ROS2-and-rosbags)
 
 ## Coloured ROS 2 logging
 To enable coloured ROS 2 logs in your terminal, set `export RCUTILS_COLORIZED_OUTPUT=1` (or put it in your .bashrc to get it each time you boot!)
