@@ -1,8 +1,6 @@
-# Robot Operating System Cheatsheet
+# Create a package
 
-## Create a package
-
-### ROS2
+## ROS2
 
 ```sh
 ros2 pkg create --build-type ament_cmake <package_name>
@@ -28,7 +26,7 @@ MIT
 MIT-0
 ```
 
-## rosdep
+# rosdep
 
 ROS1:
 
