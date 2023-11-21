@@ -9,6 +9,10 @@
 * Ethernet port connected to the lidar: enp1s0f3 IP address: 192.168.1.102 (2nd lowest port on the COM ports side)
 * Ethernet port connected to the radar: enp1s0f0 IP address: 192.168.4.10 (2nd highest port on the COM ports side)
 
+# CAN bus
+
+A [page](CAN-bus) of the Wiki is dedicated to infos on CAN bus.
+
 # Camera
 
 * Model: Dalsa Genie Nanon C1920 ([website link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
@@ -71,25 +75,25 @@ A tutorial on how to perform a basic teach-and-repeat session with the Warthog c
 
 ## Motor Reference
 
-| Param | Value |
-| - | - |
-| Name | [ME1117][MotorRef]|
-| Company | Motenergy |
-| Type | BLDC |
-| I_continuous | 120 A |
-| N° poles | 8 poles / 4 pairs |
-| $R_{p-p}$ | $0.013\ \Omega$ |
-| $R_{phase}$ | $0.0048\ \Omega$ |
-| $L_{phase}$(100 Hz) | 0.088 mH |
-| $L_{p-p}$ | 0.10 mH |
-| $\omega_{max}$ | 5000 RPM |
-| V | 0-72 VDC |
-| Torque constant | 0.13 Nm/A |
-| Armature inertia | 52 $kg*cm^{2}$ |
-| I_{continuous} | 80 A AC |
-| I_{peak} | 220 A AC (1 min) |
-| Weight | 23 lbs |
-| Peak stall torque | 38 Nm |
+| Param               | Value              |
+| ------------------- | ------------------ |
+| Name                | [ME1117][MotorRef] |
+| Company             | Motenergy          |
+| Type                | BLDC               |
+| I_continuous        | 120 A              |
+| N° poles            | 8 poles / 4 pairs  |
+| $R_{p-p}$           | $0.013\ \Omega$    |
+| $R_{phase}$         | $0.0048\ \Omega$   |
+| $L_{phase}$(100 Hz) | 0.088 mH           |
+| $L_{p-p}$           | 0.10 mH            |
+| $\omega_{max}$      | 5000 RPM           |
+| V                   | 0-72 VDC           |
+| Torque constant     | 0.13 Nm/A          |
+| Armature inertia    | 52 $kg*cm^{2}$     |
+| I_{continuous}      | 80 A AC            |
+| I_{peak}            | 220 A AC (1 min)   |
+| Weight              | 23 lbs             |
+| Peak stall torque   | 38 Nm              |
 
 ## Dynoplot
 
