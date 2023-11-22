@@ -77,6 +77,7 @@
 * [Tutorial: Installing MT-Manager (Ubuntu 22.04)](Installing-MT-Manager-(Ubuntu-22.04))
 * [Tutorial: Raspberry Pi](Raspberry-Pi)
 * [Tutorial: ROS2 in VSCode](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Run-ROS2-inside-of-VSCode's-remote-development)
+* [[Tutorial: Using a USB Microphone with ROS2]]
 
 ## [GPU Server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-server)
 * [How to run experiments on Exx](https://github.com/norlab-ulaval/Norlab_wiki/wiki/How-to-run-experiments-on-Exx)
