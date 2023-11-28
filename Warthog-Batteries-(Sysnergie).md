@@ -4,12 +4,17 @@ The original Warthog batteries were replaced by the company Sysnergie (based in 
 
 ## Documentation
 
-A preliminary User Guide (only in french) was provided by Sysnergie and is available here : 
+A preliminary User Guide (only in French) was provided by Sysnergie and is available here : [User Guide](https://ulavaldti-my.sharepoint.com/:b:/g/personal/jmfor48_ulaval_ca/EfCFFrqiQrNIkdPws4PP3NcB3X5YStDt4_TAL8Tc22-WIA?e=OO6HbK) 
+
+> Note: If the link is not working, ask Jean-Michel Fortin.
 
 ## Overview 
 
 * The Warthog contains 16 battery modules of 48V all connected in parallel
-* Each module contains 48 cells : 12 S 4 P
-* The modules are daisy-chained
+* Each module contains 48 cells : 12S 4P
+* The modules are daisy-chained for communication
 * Each module contains a NXP transformer that communicates with other modules through a transformer physical layer ([TPL](https://community.nxp.com/t5/Power-Management/What-does-TPL-stand-for/m-p/1025504))
 * For V1.0, the cables between each module are connected with Neutric connectors
+* A CAN bus (ethernet cable) is accessible to debug the state of the batteries inside the left rocker
+* The charging port is also accessible inside the left rocker
+* **Always power off the robot before charging, because the batteries will shut down upon connection with the charger**
