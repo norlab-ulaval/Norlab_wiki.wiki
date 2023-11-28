@@ -51,10 +51,16 @@ sudo ip link set can0 up type can bitrate 250000
 ```
 
 ## ROS Driver 
-
+We use the ros-canopen driver on the Warthog low-level. Documentation can be found [here](https://wiki.ros.org/socketcan_interface). Install with the following command:
 ```
 sudo apt install ros-kinetic-ros-canopen
 ```
+
+Test that everything is configured properly with:
+```
+rosrun socketcan_interface socketcan_dump can0
+```
+
 
 ## Debugging
 
