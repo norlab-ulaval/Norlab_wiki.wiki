@@ -9,10 +9,6 @@
 * Ethernet port connected to the lidar: enp1s0f3 IP address: 192.168.1.102 (2nd lowest port on the COM ports side)
 * Ethernet port connected to the radar: enp1s0f0 IP address: 192.168.4.10 (2nd highest port on the COM ports side)
 
-# CAN bus
-
-A [wiki page](CAN-bus) is dedicated to infos on CAN bus.
-
 # Batteries
 
 A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries. 
