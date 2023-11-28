@@ -19,9 +19,11 @@ A preliminary User Guide (only in French) was provided by Sysnergie and is avail
 * The charging port is also accessible inside the left rocker
 * **Always power off the robot before charging, because the batteries will shut down upon connection with the charger**
 
-## Configuration
+## CAN-Bus Configuration
 
-To communicate with the Battery Management System (BMS), we use a [PEAK PCAN-USB adapter](https://www.peak-system.com/PCAN-USB.199.0.html?&L=1). The initial driver setup on the Warthog low-level was made following [this guide](https://www.peak-system.com/fileadmin/media/linux/files/PCAN-Driver-Linux_UserMan_eng.pdf). In a nutshell, setup is done using the following commands: 
+To communicate with the Battery Management System (BMS), we use a [PEAK PCAN-USB adapter](https://www.peak-system.com/PCAN-USB.199.0.html?&L=1). The initial driver setup on the Warthog low-level was made following [this guide](https://www.peak-system.com/fileadmin/media/linux/files/PCAN-Driver-Linux_UserMan_eng.pdf). 
+
+In a nutshell, setup was done using the following commands: 
 
 ```
 tar -xzf peak-linux-driver-8.16.0.tar.gz
@@ -31,6 +33,10 @@ make clean
 make
 sudo make install
 sudo modprobe pcan
+```
+
+Validate installation with:
+```
 cat /proc/pcan
 ```
 
