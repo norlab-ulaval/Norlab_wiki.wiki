@@ -43,6 +43,11 @@ Validate installation with:
 cat /proc/pcan
 ```
 
+List PCAN devices with:
+```
+lspcan -i -t -T
+```
+
 ## Debugging
 
 We use the same PEAK PCAN-USB adapter for debugging. An ethernet cable is available in the left-side rocker of the robot. We suggest using [BusMaster](https://rbei-etas.github.io/busmaster/) on Windows to view CAN frames. 
