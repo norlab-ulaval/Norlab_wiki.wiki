@@ -11,7 +11,11 @@
 
 # CAN bus
 
-A [page](CAN-bus) of the Wiki is dedicated to infos on CAN bus.
+A [wiki page](CAN-bus) is dedicated to infos on CAN bus.
+
+# Batteries
+
+A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries. 
 
 # Camera
 
