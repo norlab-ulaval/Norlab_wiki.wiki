@@ -35,6 +35,7 @@ make clean
 make
 sudo make install
 sudo modprobe pcan
+cd ~/
 rm -rf PCAN-Linux-Driver peak-linux-driver-*
 ```
 
