@@ -50,6 +50,12 @@ sudo ip link set down can0
 sudo ip link set can0 up type can bitrate 250000
 ```
 
+## ROS Driver 
+
+```
+sudo apt install ros-kinetic-ros-canopen
+```
+
 ## Debugging
 
 We use the same PEAK PCAN-USB adapter for debugging. An ethernet cable is available in the left-side rocker of the robot. We suggest using [BusMaster](https://rbei-etas.github.io/busmaster/) on Windows to view CAN frames. 
