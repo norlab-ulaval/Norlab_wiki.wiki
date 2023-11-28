@@ -44,9 +44,10 @@ Validate installation with:
 cat /proc/pcan
 ```
 
-List PCAN devices with:
+Bring-up CAN NIC:
 ```
-lspcan -i -t -T
+sudo ip link set down can0
+sudo ip link set can0 up type can bitrate 250000
 ```
 
 ## Debugging
