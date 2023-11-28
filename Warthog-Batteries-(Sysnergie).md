@@ -18,3 +18,9 @@ A preliminary User Guide (only in French) was provided by Sysnergie and is avail
 * A CAN bus (ethernet cable) is accessible to debug the state of the batteries inside the left rocker
 * The charging port is also accessible inside the left rocker
 * **Always power off the robot before charging, because the batteries will shut down upon connection with the charger**
+
+## Communication
+
+To communicate with the Battery Management System (BMS), we use a [PEAK PCAN-USB adapter](https://www.peak-system.com/PCAN-USB.199.0.html?&L=1). The initial driver setup on the Warthog low-level was made following [this guide](https://www.peak-system.com/fileadmin/media/linux/files/PCAN-Driver-Linux_UserMan_eng.pdf).
+
+We use the same adapter for debugging and we suggest using [BusMaster](https://rbei-etas.github.io/busmaster/) on Windows. 
