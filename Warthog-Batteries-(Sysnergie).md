@@ -32,7 +32,7 @@ wget https://www.peak-system.com/quick/PCAN-Linux-Driver
 tar -xzf PCAN-Linux-Driver
 cd peak-linux-driver-*
 make clean
-make
+make NET=NETDEV_SUPPORT
 sudo make install
 sudo modprobe pcan
 cd ~/
