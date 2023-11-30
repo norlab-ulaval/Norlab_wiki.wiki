@@ -51,15 +51,9 @@ sudo ip link set can0 up type can bitrate 250000
 ```
 
 ## ROS Driver 
-We use the ros-canopen driver on the Warthog low-level. Documentation can be found [here](https://wiki.ros.org/socketcan_interface). Install with the following command:
-```
-sudo apt install ros-kinetic-ros-canopen
-```
+We defined a custom ROS driver to monitor the state of the batteries, called `sysnergie_batteries_ros`. The source code is available here: [https://github.com/norlab-ulaval/sysnergie_batteries_ros](https://github.com/norlab-ulaval/sysnergie_batteries_ros).
 
-Test that everything is configured properly with:
-```
-rosrun socketcan_interface socketcan_dump can0
-```
+It depends on the [cantools](https://github.com/cantools/cantools/tree/master) and [python-can](https://python-can.readthedocs.io/en/master/index.html) libraries.
 
 
 ## Debugging
