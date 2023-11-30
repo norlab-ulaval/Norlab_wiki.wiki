@@ -58,6 +58,7 @@ We defined a custom ROS driver to monitor the state of the batteries, called `sy
 
 It depends on the [cantools](https://github.com/cantools/cantools/tree/master) and [python-can](https://python-can.readthedocs.io/en/master/index.html) libraries.
 
+From the SysNergie module, we receive current and voltage measurements for the whole battery pack at a frequency of 10 Hz. We also receive other measurements and health signals at a frequency of 1 Hz. For simplicity, we combine everything in a custom message called `BatteryLog`, which published on the `/battery_logs` topic every time a new message is received on the CAN Bus. 
 
 ## Debugging
 
