@@ -70,6 +70,6 @@ sudo apt install can-utils
 
 To check that the driver is working properly, you can print raw CAN messages in the terminal using:
 ```
-candump -x can0
+candump -x can0 | grep RX
 ```
 > Note: Replace `can0` with the appropriate CAN port for your setup.
