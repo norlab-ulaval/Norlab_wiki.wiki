@@ -73,3 +73,8 @@ To check that the driver is working properly, you can print raw CAN messages in 
 candump -x can0 | grep RX
 ```
 > Note: Replace `can0` with the appropriate CAN port for your setup.
+
+With `python-can` installed, you can display the CANBus messages using the following command:
+```
+can_viewer -c "can0" -i "socketcan"
+```
