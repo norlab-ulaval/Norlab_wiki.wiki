@@ -50,6 +50,9 @@ sudo ip link set down can0
 sudo ip link set can0 up type can bitrate 250000
 ```
 
+You should now see new CAN links with `ifconfig`.
+
+
 ## ROS Driver 
 We defined a custom ROS driver to monitor the state of the batteries, called `sysnergie_batteries_ros`. The source code is available here: [https://github.com/norlab-ulaval/sysnergie_batteries_ros](https://github.com/norlab-ulaval/sysnergie_batteries_ros).
 
@@ -59,3 +62,14 @@ It depends on the [cantools](https://github.com/cantools/cantools/tree/master) a
 ## Debugging
 
 We use the same PEAK PCAN-USB adapter for debugging. An ethernet cable is available in the left-side rocker of the robot. We suggest using [BusMaster](https://rbei-etas.github.io/busmaster/) on Windows to view CAN frames. 
+
+In Linux, you can use can-utils to debug the CAN-Bus. Install it with:
+```
+sudo apt install can-utils
+```
+
+To check that the driver is working properly, you can print raw CAN messages in the terminal using:
+```
+candump -x can0
+```
+> Note: Replace `can0` with the appropriate CAN port for your setup.
