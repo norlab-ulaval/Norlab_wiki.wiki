@@ -38,23 +38,16 @@ sudo modprobe pcan
 cd ~/
 rm -rf PCAN-Linux-Driver peak-linux-driver-*
 ```
-
-Validate installation with:
+Since there was already a PCAN-PCI device inside the Warthog to communicate with the motor controllers, we had to configure the PCAN driver so that the USB adapter would not be given the `can0` port. To achieve this, we modified the end of the file `/etc/modprobe.d/pcan.conf`:
+```
+options pcan assign=peak    # <-- ADDED LINE
+install pcan modprobe --ignore-install pcan
+```
+This way, the PCI adapter takes the `can0` slot while the USB one is given the `can32`. This can be validated using the following command: 
 ```
 cat /proc/pcan
 ```
-You should see at least one USB CAN device, probably with the `ndev=can0`. Unfortunately, it collides with the PCI-CAN adapter that is used to communicate with the motor drivers, which also used the `can0` port. To fix this, we will configure the PCAN driver to use device IDs instead of assigning incremental numbers to each CAN interface. We do this by modifying (as root) the end of the file `/etc/modprobe.d/pcan.conf`:
-```
-options pcan assign=peak    # <-- LINE TO ADD
-install pcan modprobe --ignore-install pcan
-```
-
-Bring-up CAN NIC:
-```
-sudo ip link set can32 up type can bitrate 250000
-```
-
-You should now see new CAN links with `ifconfig`.
+Finally, to make sure that the port is opened at startup and with the right bitrate (250000), we created a systemd service at `/etc/systemd/system/socketcan.service`. This service simply executes a script located at `/home/administrator/scripts/setup_socketcan.sh`. 
 
 
 ## ROS Driver 
@@ -75,11 +68,11 @@ sudo apt install can-utils
 
 To check that the driver is working properly, you can print raw CAN messages in the terminal using:
 ```
-candump -x can0 | grep RX
+candump -x can32 | grep RX
 ```
-> Note: Replace `can0` with the appropriate CAN port for your setup.
+> Note: Replace `can32` with the appropriate CAN port for your setup.
 
 With `python-can` installed, you can display the CANBus messages using the following command:
 ```
-can_viewer -c "can0" -i "socketcan"
+can_viewer -c "can32" -i "socketcan"
 ```
