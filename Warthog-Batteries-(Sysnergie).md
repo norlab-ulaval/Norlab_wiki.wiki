@@ -43,11 +43,15 @@ Validate installation with:
 ```
 cat /proc/pcan
 ```
+You should see at least one USB CAN device, probably with the `ndev = can0`. Unfortunately, it collides with the PCI-CAN adapter that is used to communicate with the motor drivers, which also used the `can0` port. To fix this, we will configure the PCAN driver to use device IDs instead of assigning incremental numbers to each CAN interface. We do this by modifying (as root) the end of the file `/etc/modprobe.d/pcan.conf`:
+```
+options pcan assign=peak    # <-- LINE TO ADD
+install pcan modprobe --ignore-install pcan
+```
 
 Bring-up CAN NIC:
 ```
-sudo ip link set down can0
-sudo ip link set can0 up type can bitrate 250000
+sudo ip link set can32 up type can bitrate 250000
 ```
 
 You should now see new CAN links with `ifconfig`.
