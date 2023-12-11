@@ -35,3 +35,7 @@ install(FILES ros_bridge_mapping.yaml
 find_ros1_package(warthog_msgs REQUIRED)
 ```
 - `colcon build --cmake-force-configure` in /home/ubuntu/bridge_ws/
+
+### Known issues
+
+Parameter_bridge will not work if the ROS1 and ROS2 packages do not have the same name, although it will work with the dynamic bridge: [https://github.com/ros2/ros1_bridge/issues/327](https://github.com/ros2/ros1_bridge/issues/327)
