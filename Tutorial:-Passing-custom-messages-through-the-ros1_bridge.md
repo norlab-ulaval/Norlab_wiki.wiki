@@ -39,3 +39,7 @@ find_ros1_package(warthog_msgs REQUIRED)
 ### Known issues
 
 Parameter_bridge will not work if the ROS1 and ROS2 packages do not have the same name, although it will work with the dynamic bridge: [https://github.com/ros2/ros1_bridge/issues/327](https://github.com/ros2/ros1_bridge/issues/327)
+
+### Resources
+
+A good document explaining how the bridge works is available here: [https://github.com/ros2/ros1_bridge/blob/master/doc/index.rst](https://github.com/ros2/ros1_bridge/blob/master/doc/index.rst)
