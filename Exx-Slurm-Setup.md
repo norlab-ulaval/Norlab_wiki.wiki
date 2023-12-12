@@ -104,3 +104,15 @@ Add the user to account manager:
 sacctmgr add user <username> Account=norlab
 ```
 
+Add an example job `example_job.sh`:
+
+```bash
+#!/bin/bash
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=8
+#SBATCH --time=4-00:00
+#SBATCH --job-name=ExampleJob
+#SBATCH --output=%x-%j.out
+
+docker run --rm bash -c "echo 'working from slurm'"
+```
