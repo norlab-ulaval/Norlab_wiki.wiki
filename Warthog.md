@@ -12,7 +12,7 @@
 # Jetson
 
 * There is a [Jetson Orin AGX](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) inside the Warthog.
-* For now, it is used for the ROS1 bridge and the ZED stereo camera. 
+* For now, it is used for the ROS1 bridge and the [ZED X](https://store.stereolabs.com/en-ca/products/zed-x-stereo-camera) stereo camera. 
 * The installation was made following these [setup scripts](https://github.com/norlab-ulaval/warthog_orin_setup_scripts).
 
 # Batteries
