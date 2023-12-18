@@ -9,6 +9,12 @@
 * Ethernet port connected to the lidar: enp1s0f3 IP address: 192.168.1.102 (2nd lowest port on the COM ports side)
 * Ethernet port connected to the radar: enp1s0f0 IP address: 192.168.4.10 (2nd highest port on the COM ports side)
 
+# Jetson
+
+* There is a [Jetson Orin AGX](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) inside the Warthog.
+* For now, it is used for the ROS1 bridge and the ZED stereo camera. 
+* The installation was made following these [setup scripts](https://github.com/norlab-ulaval/warthog_orin_setup_scripts).
+
 # Batteries
 
 A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries. 
