@@ -28,7 +28,7 @@ A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batterie
 
 There are two cameras installed on the Warthog. 
 
-* The **front** one is a [ZED X Stereo camera](https://www.stereolabs.com/products/zed-x)), which is oriented 15 degrees downward and connected via a GMSL2 link to the Jetson Orin AGX. 
+* The **front** one is a [ZED X Stereo camera](https://www.stereolabs.com/products/zed-x), which is oriented 15 degrees downward and connected via a GMSL2 link to the Jetson Orin AGX. 
 
 * The **rear** one is a [Basler A2a1920-51gcpro](https://www.baslerweb.com/en/shop/a2a1920-51gcpro/) with a [Theia Technologies MY125M lens](https://www.theiatech.com/lenses/ultra-wide-low-distortion-sy125my125/?lens=SY125M&gad_source=1&gclid=Cj0KCQiAtaOtBhCwARIsAN_x-3J6hF2iVK_2gtSMiaTWtKpykVlFGm2z3gXRb_8EyE1mJyhds9ftnfQaAmkrEALw_wcB), also angled 15 degrees downward and connected through an ethernet cable to the high-level computer. Jumbo packets should be enabled to increase the FPS capabilities. 
 
