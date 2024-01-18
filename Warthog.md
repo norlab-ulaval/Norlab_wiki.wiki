@@ -4,10 +4,14 @@
 
 # Computer
 
-* The computer model is AIV-Q170V1FLS-OBD ([website link](https://www.landitec.com/products/in-vehicle-computer/aiv-q170v1fl-detail/))([manual link](https://www.acrosser.com/Download/Q170V1FL-S610-100-004-UsersManual.pdf))
+The high-level computer is a Neousys NUVO-9006DE-POE ([Link](https://www.neousys-tech.com/en/product/processor/intel-ipc/intel-12th-gen-core/nuvo-9000-intel-12th-gen-rugged-embedded-computer))([User Guide](https://www.neousys-tech.com/en/support-service/resources/category/448-nuvo-9000-manual?download=1795:manual)).
 * Ethernet port connected to the router: enp1s0f1 IP address: 192.168.0.3 (Lowest port on the COM ports side)
 * Ethernet port connected to the lidar: enp1s0f3 IP address: 192.168.1.102 (2nd lowest port on the COM ports side)
 * Ethernet port connected to the radar: enp1s0f0 IP address: 192.168.4.10 (2nd highest port on the COM ports side)
+
+
+> The old computer model was AIV-Q170V1FLS-OBD ([Link](https://www.landitec.com/products/in-vehicle-computer/aiv-q170v1fl-detail/))([User Guide](https://www.acrosser.com/Download/Q170V1FL-S610-100-004-UsersManual.pdf))
+
 
 # Jetson
 
