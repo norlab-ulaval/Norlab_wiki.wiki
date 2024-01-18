@@ -27,7 +27,7 @@ There are two cameras installed on the Warthog.
 
 * The **rear** one is a Basler A2a1920-51gcpro ([Link](https://www.baslerweb.com/en/shop/a2a1920-51gcpro/)) with a Theia Technologies MY125M lens ([Link](https://www.theiatech.com/lenses/ultra-wide-low-distortion-sy125my125/?lens=SY125M&gad_source=1&gclid=Cj0KCQiAtaOtBhCwARIsAN_x-3J6hF2iVK_2gtSMiaTWtKpykVlFGm2z3gXRb_8EyE1mJyhds9ftnfQaAmkrEALw_wcB)), also angled 15 degrees downward and connected through an ethernet cable to the high-level computer. Jumbo packets should be enabled to increase the FPS capabilities. 
 
-> Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/)
+> Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
 
 
 # Warthog's speed (from controller)
