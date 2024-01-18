@@ -19,10 +19,16 @@
 
 A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries. 
 
-# Camera
+# Cameras
 
-* Model: Dalsa Genie Nanon C1920 ([website link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
-* To tranfer the images from the camera to the Warthog computer, the ethernet card called **enp4s0** on linux _(need to verify if it is the complete name, but is the port LAN4 of the computer)_ now take Jumbo Packets. Regular ethernet connection supports 1500 bytes packet, but by enabling Jumbo Packets, we can send packets as large as 9000 bytes. It allows the camera to increase its number of Frame Per Second (FPS). The command to change the size of the packet is done in the **rc.local** each time the computer boots.
+There are two cameras installed on the Warthog. 
+
+* The **front** one is a ZED X Stereo camera ([Link](https://www.stereolabs.com/products/zed-x)), which is oriented 15 degrees downward and connected via a GMSL2 link to the Jetson Orin AGX. 
+
+* The **rear** one is a Basler A2a1920-51gcpro ([Link](https://www.baslerweb.com/en/shop/a2a1920-51gcpro/)) with a Theia Technologies MY125M lens ([Link](https://www.theiatech.com/lenses/ultra-wide-low-distortion-sy125my125/?lens=SY125M&gad_source=1&gclid=Cj0KCQiAtaOtBhCwARIsAN_x-3J6hF2iVK_2gtSMiaTWtKpykVlFGm2z3gXRb_8EyE1mJyhds9ftnfQaAmkrEALw_wcB)), also angled 15 degrees downward and connected through an ethernet cable to the high-level computer. Jumbo packets should be enabled to increase the FPS capabilities. 
+
+> Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/)
+
 
 # Warthog's speed (from controller)
 
