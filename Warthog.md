@@ -8,6 +8,7 @@ The high-level computer is a Neousys NUVO-9006DE-POE ([Link](https://www.neousys
 * Ethernet port connected to the router: enp1s0f1 IP address: 192.168.0.3 (Lowest port on the COM ports side)
 * Ethernet port connected to the lidar: enp1s0f3 IP address: 192.168.1.102 (2nd lowest port on the COM ports side)
 * Ethernet port connected to the radar: enp1s0f0 IP address: 192.168.4.10 (2nd highest port on the COM ports side)
+* Ethernet port connected to the rear camera: enp7s0 IP address: 192.168.7.2 (3rd highest port on the USB ports side)
 
 
 > The old computer model was AIV-Q170V1FLS-OBD ([Link](https://www.landitec.com/products/in-vehicle-computer/aiv-q170v1fl-detail/))([User Guide](https://www.acrosser.com/Download/Q170V1FL-S610-100-004-UsersManual.pdf))
