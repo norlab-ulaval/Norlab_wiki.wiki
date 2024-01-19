@@ -17,7 +17,7 @@ The high-level computer is a Neousys NUVO-9006DE-POE ([Link](https://www.neousys
 # Jetson
 
 * There is a [Jetson Orin AGX](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) inside the Warthog, its IP address is 192.168.0.5.
-* For now, it is used for the ROS1 bridge and the [ZED X](https://store.stereolabs.com/en-ca/products/zed-x-stereo-camera) stereo camera. 
+* For now, it is used for the [ROS1 Bridge](https://github.com/norlab-ulaval/ros1_bridge/tree/warthog) and the [ZED X](https://store.stereolabs.com/en-ca/products/zed-x-stereo-camera) stereo camera. 
 * The installation was made following these [setup scripts](https://github.com/norlab-ulaval/warthog_orin_setup_scripts).
 
 # Batteries
