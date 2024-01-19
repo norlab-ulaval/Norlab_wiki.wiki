@@ -1,3 +1,9 @@
+# NAS
+
+- [Update SSL certificates on Norlab NAS](Update-HTTPS-on-the-Norlab-NAS)
+
+# Exx GPU Cluster
+
 Here's some useful resources for the Exx server.
 
 - [How to setup Slurm for the Exx server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-Slurm-Setup)
