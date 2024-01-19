@@ -13,6 +13,7 @@ A preliminary User Guide (only in French) was provided by Sysnergie and is avail
 * The Warthog contains 16 battery modules of 48V all connected in parallel
 * Each module contains 48 cells : 12S 4P
 * The modules are daisy-chained for communication
+* When fully charged, the ``remaining_capacity`` is around 9400 Coulombs
 * Each module contains a NXP transformer that communicates with other modules through a transformer physical layer ([TPL](https://community.nxp.com/t5/Power-Management/What-does-TPL-stand-for/m-p/1025504))
 * For V1.0, the cables between each module are connected with Neutric connectors
 * A CAN bus (ethernet cable) is accessible to debug the state of the batteries inside the left rocker
