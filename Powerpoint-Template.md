@@ -1,0 +1,1 @@
+A general Powerpoint template is available here: [PowerPoint Template](https://ulavaldti.sharepoint.com/:p:/s/NorLabPartage/EWBqU9dUzh9Nk8jS4rIfEoIBgvYvZvLuHpdqjRNRWziWgQ?e=n1lqqr)
