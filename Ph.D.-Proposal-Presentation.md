@@ -1,3 +1,5 @@
+A Powerpoint template is available here: [[Powerpoint Template]]
+
 The presentations from past students are available in the [SharePoint](https://ulavaldti.sharepoint.com/:f:/r/sites/NorLabPartage/Documents%20partages/Ressources/PhD%20Proposal%20Presentations?csf=1&web=1&e=iPFElB)
 
 # General guidelines
