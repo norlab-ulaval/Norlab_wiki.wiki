@@ -1,5 +1,11 @@
 # Valeria
 
+Ressources:
+- `8xA100 80 Gb`
+- `1xA100 40 Gb`
+
+When you need exclusive access to these ressources, you can reserve them for a predetermined time slot by asking `info@valeria.science`.
+
 ## Useful links
 
 [Home page](https://valeria.science/accueil)
