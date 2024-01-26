@@ -71,7 +71,7 @@ The slurm script should contain :
     * Thus, volumes should be used to ensure IO data is external to the container
     * `trap` and `docker wait` commands can be used to wait until the end of the container's life, to subsequently transfer the output data back to the server node
 
-## Example slurm script :
+## Example slurm script
 
 ```
 #!/bin/bash
@@ -106,10 +106,12 @@ trap transfer_outputs EXIT
 docker wait $container_id
 ```
 
+# Deploying work with Slurm
+
 To specify which GPU you need with slurm, specify a list of nodes lacking the resources you need
 * `--include` will not work, as it implies that every node should be used
 
-## Example slurm deployment :
+## Example slurm deployment
 
 ```
 sbatch --exclude=node1,node3 my-script.sh
