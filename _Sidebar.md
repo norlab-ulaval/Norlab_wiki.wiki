@@ -27,6 +27,8 @@
 * [[Intellectual Property]]
 
 ## [Field Robotics](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Field-Robotics)
+
+## [Protocol](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol)
 * [Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
 
 ## [Important deadlines](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Important-deadlines)
