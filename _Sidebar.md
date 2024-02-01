@@ -27,6 +27,7 @@
 * [[Intellectual Property]]
 
 ## [Field Robotics](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Field-Robotics)
+* [Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
 
 ## [Important deadlines](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Important-deadlines)
 
@@ -67,7 +68,6 @@
 * [Tutorial: Compute Canada Quickstart](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Compute-Canada-Quickstart)
 * [Tutorial: Remote Windows Desktop](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-How-to-connect-to-remote-a-remote-Windows-Desktop-on-campus-from-Ubuntu)
 * [Tutorial: Warthog Teach and Repeat](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Teach-and-Repeat)
-* [Tutorial: Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
 * [Tutorial: Upload a dataset to VALERIA](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Upload-a-dataset-to-VALERIA)
 * [Tutorial: ROS 2 and rosbags](ROS2-and-rosbags)
 * [Tutorial: Migrating to ROS 2 (Humble)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Migrating-a-repository-to-ROS-2-(Humble))
