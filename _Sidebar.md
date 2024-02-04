@@ -1,8 +1,8 @@
-### [Home](https://github.com/norlab-ulaval/Norlab_wiki/wiki)
+## [Home](Home)
 
-### [[New Students]]
+## [[New Students]]
 
-### [[Norlab's Robots]]
+## [[Norlab's Robots]]
 
 * [[Backpack]]
 * [Husky](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Husky)
@@ -11,10 +11,10 @@
 * [Warthog](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog)
 * [UR10E Robotic Arm](https://github.com/norlab-ulaval/Norlab_wiki/wiki/UR10E-Robotic-Arm)
 
-### [Protocols](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocols)
+## [Protocols](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocols)
 * [Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
 
-### [Ressources](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Ressources)
+## [Ressources](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Ressources)
 
 * [Fast track Master → PhD](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Fast-track-Master-%E2%86%92-PhD)
 * [Ulaval PhD grants](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Support-grant-from-Ulaval-(for-PhD-students))
@@ -27,7 +27,7 @@
 * [ROS Cheatsheet](ROS-cheatsheet)
 * [MCAP Cheatsheet](MCAP-cheatsheet)
 
-### [[Datasets]]
+## [[Datasets]]
 
 * [[Montmorency-Forest-Wintertime-Dataset]]
 * [[RTS-GT Dataset 2023]](https://github.com/norlab-ulaval/Norlab_wiki/wiki/RTS%E2%80%90GT-Dataset-2023)
@@ -37,14 +37,14 @@
 * [BorealHDR](https://github.com/norlab-ulaval/BorealHDR)
 * [TimberSeg 1.0](https://github.com/norlab-ulaval/logpiles_segmentation)
 
-### [[Mapping]]
+## [[Mapping]]
 
 * [Tutorial: 3D Mapping (ros 1)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping-(ros1))
 * [Tutorial: 3D Mapping (ros 2)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping-(ros2))
 * [[Odometry Stack]]
 
 
-### [[Tutorials]]
+## [[Tutorials]]
 
 <!-- TODO: Sort Tutorials -->
 
@@ -82,8 +82,8 @@
 * [Adding a worker node to the Slurm cluster](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Adding-a-worker-node-to-the-Slurm-cluster)
 * [Valeria](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Valeria)
 
-### [DDS (work in progress)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DDS-(WIP))
+## [DDS (work in progress)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DDS-(WIP))
 
-### [[Recipes]]
+## [[Norlab's Recipes |Recipes]]
 
 <!--## [[Important deadlines]]-->
