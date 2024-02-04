@@ -1,1 +1,0 @@
-# Add any interesting information about Marmotte 2 that could help others students!
