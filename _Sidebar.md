@@ -28,6 +28,7 @@
 * [[Ph.D. Proposal Presentation]]
 * [Fast track Master → PhD](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Fast-track-Master-%E2%86%92-PhD)
 * [[Intellectual Property]]
+* [[Repository Guidelines]]
 
 ## Grants
 
