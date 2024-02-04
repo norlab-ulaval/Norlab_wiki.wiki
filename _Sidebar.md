@@ -4,13 +4,12 @@
 
 ## Norlab's Robots
 
-* [[SSH Config]]
+* [[Warthog]]
+* [[Marmotte]]
+* [[Husky]]
 * [[Backpack]]
-* [Husky](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Husky)
-* [Marmotte 1](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Marmotte-1)
-* [Marmotte 2](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Marmotte-2)
-* [Warthog](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog)
-* [UR10E Robotic Arm](https://github.com/norlab-ulaval/Norlab_wiki/wiki/UR10E-Robotic-Arm)
+* [[UR10E Robotic Arm]]
+* [[SSH Config]]
 
 ## Protocols
 
@@ -23,10 +22,10 @@
 ## Resources
 
 * [[Lessons Learned]]
-* [[Robots' 3D Models | CAD]]
+* [[Robots' 3D Models]]
+* [[Order Management]]
 * [[Powerpoint Template]]
 * [[Ph.D. Proposal Presentation]]
-* [[Order Management]]
 * [Fast track Master → PhD](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Fast-track-Master-%E2%86%92-PhD)
 * [[Intellectual Property]]
 
@@ -38,7 +37,7 @@
 
 ## Datasets
 
-* [[Montmorency-Forest-Wintertime-Dataset]]
+* [[Montmorency Forest Wintertime Dataset]]
 * [RTS-GT Dataset 2023](https://github.com/norlab-ulaval/Norlab_wiki/wiki/RTS%E2%80%90GT-Dataset-2023)
 * [Deschenes2021 Dataset](https://norlab.s3.valeria.science/deschenes2021_dataset/dataset.zip?AWSAccessKeyId=FOSIRHLLSYU1ZZU5GKBS&Expires=2267380611&Signature=Z4d8OQyuMaf2KdpUbg1B%2BuxnBBI%3D)
 * [[TIGS Dataset]]
