@@ -4,6 +4,7 @@
 
 ## Norlab's Robots
 
+* [[SSH Config]]
 * [[Backpack]]
 * [Husky](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Husky)
 * [Marmotte 1](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Marmotte-1)
