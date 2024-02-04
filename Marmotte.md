@@ -1,5 +1,4 @@
-# Add any interesting information about Marmotte 1 that could help others students!
----
+### Add any interesting information about Marmotte that could help others students!
 
 # SSH information
 **Wifi name:** norlab_hot_5G
