@@ -1,6 +1,6 @@
-# README and Markdown
+## README and Markdown
 
-## Fenced code blocks
+### Fenced code blocks
 
 It is a good practice to enable syntax highlighting to fenced code blocks, so that one can see in which language a code block is written into.
 
@@ -34,7 +34,7 @@ Here are the indicators of the main languages that are used in the lab
 | `sh`      | Shell          |
 | `console` | Shell session  |
 
-# Python
+## Python
 
 It is a good practice to use virtual environments to develop Python projects. Such virtual environments require a `requirements.txt` at the root of the repo. This file lists all the `pip` dependencies of your project, like in this example :
 
