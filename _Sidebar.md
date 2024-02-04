@@ -62,7 +62,7 @@
 * [[Migrating a repository to ROS2 (Humble)]]
 * [[ROS2 in VSCode | Run-ROS2-inside-of-VSCode's-remote-development]]
 * [[Using a USB Microphone with ROS2]]
-* [[Passing custom messages through the ros1_bridge]]
+* [[ROS1 Bridge]]
 * [[DDS (work in progress) | DDS-(WIP)]]
 * [[ROS2 Troubleshooting]]
 * [[Using rosboard]]
