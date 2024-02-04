@@ -58,16 +58,14 @@
 
 ## ROS
 
-* [[ROS2 and rosbags]]
-* [[Migrating a repository to ROS2 (Humble)]]
-* [[ROS2 in VSCode | Run-ROS2-inside-of-VSCode's-remote-development]]
-* [[Using a USB Microphone with ROS2]]
 * [[ROS1 Bridge]]
-* [[DDS (work in progress) | DDS-(WIP)]]
+* [[Migrating a repository to ROS2 (Humble)]]
+* [[ROS2 and rosbags]]
+* [[DDS Configuration (work in progress) | DDS-(WIP)]]
+* [[Using a USB Microphone with ROS2]]
+* [[ROS2 in VSCode | Run-ROS2-inside-of-VSCode's-remote-development]]
+* [[MCAP rosbags]]
 * [[ROS2 Troubleshooting]]
-* [[Using rosboard]]
-* [[ROS Cheatsheet]]
-* [[MCAP Cheatsheet]]
 
 ## Ubuntu
 
@@ -95,3 +93,5 @@
 <!--[Tutorial: Networking](Networking)-->
 <!--* [[Development]]-->
 <!--* [[Tutorial: Warthog Memory Management]]-->
+<!--* [[Using rosboard]]-->
+<!--* [[ROS Cheatsheet]]-->
