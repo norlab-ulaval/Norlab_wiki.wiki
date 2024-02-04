@@ -21,18 +21,18 @@ Others that we know of:
 To simplify the job of the department, we usually provide official quotes before ordering. To get these, you sometimes need to chat with representatives on some websites or find a "get a quote" link somewhere. The quotes should include the right billing and shipping addresses: 
 
 Billing address: 
-> Université Laval
-> Service des finances
-> 2345 allée des Bibliothèques
-> Québec (QC), Canada
+> Université Laval <br>
+> Service des finances <br>
+> 2345 allée des Bibliothèques <br>
+> Québec (QC), Canada <br>
 > G1V 0A6 
 
 Shipping address:
-> François Pomerleau
-> 1065 Av de la Médecine
-> Pavillon Adrien-Pouliot, porte 18, Local 0902
-> 2345 allée des Bibliothèques
-> Québec (QC), Canada
+> François Pomerleau <br>
+> 1065 Av de la Médecine <br>
+> Pavillon Adrien-Pouliot, porte 18, Local 0902 <br>
+> 2345 allée des Bibliothèques <br>
+> Québec (QC), Canada <br>
 > G1V 0A6 
 
 Specific procedure for DigiKey:
