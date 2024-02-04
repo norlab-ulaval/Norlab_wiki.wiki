@@ -11,10 +11,10 @@
 * [Warthog](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog)
 * [UR10E Robotic Arm](https://github.com/norlab-ulaval/Norlab_wiki/wiki/UR10E-Robotic-Arm)
 
-### [[Protocols]]
-* [Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment
+### [Protocols](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocols)
+* [Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
 
-### [[Documents]]
+### [Ressources](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Ressources)
 
 * [Fast track Master → PhD](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Fast-track-Master-%E2%86%92-PhD)
 * [Ulaval PhD grants](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Support-grant-from-Ulaval-(for-PhD-students))
@@ -24,6 +24,8 @@
 * [[Tips for Grants]]
 * [[CAD]]
 * [[Lessons Learned]]
+* [ROS Cheatsheet](ROS-cheatsheet)
+* [MCAP Cheatsheet](MCAP-cheatsheet)
 
 ### [[Datasets]]
 
@@ -40,12 +42,6 @@
 * [Tutorial: 3D Mapping (ros 1)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping-(ros1))
 * [Tutorial: 3D Mapping (ros 2)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping-(ros2))
 * [[Odometry Stack]]
-
-### [Development](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Development)
-
-* [ROS Cheatsheet](ROS-cheatsheet)
-* [MCAP Cheatsheet](MCAP-cheatsheet)
-
 
 
 ### [[Tutorials]]
@@ -78,6 +74,7 @@
 * [Tutorial: ROS2 in VSCode](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Run-ROS2-inside-of-VSCode's-remote-development)
 * [[Tutorial: Using a USB Microphone with ROS2]]
 * [[Tutorial: Passing custom messages through the ros1_bridge]]
+* [[Development]]
 
 ### [GPU Server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-server)
 * [How to run experiments on Exx](https://github.com/norlab-ulaval/Norlab_wiki/wiki/How-to-run-experiments-on-Exx)
