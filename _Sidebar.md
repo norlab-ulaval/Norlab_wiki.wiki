@@ -25,6 +25,7 @@
 * [[Robots' 3D Models]]
 * [[Order Management]]
 * [[Powerpoint Template]]
+* [Ph.D. Proposal Template](https://github.com/norlab-ulaval/template_phdProposal)
 * [[Ph.D. Proposal Presentation]]
 * [Fast track Master → PhD](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Fast-track-Master-%E2%86%92-PhD)
 * [[Intellectual Property]]
