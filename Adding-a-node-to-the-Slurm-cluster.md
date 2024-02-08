@@ -2,6 +2,8 @@
 
 ## Services
 
+***If slurm and munge are already installed, you might need to remove the users, groups and packages before moving forward (see [here](http://web.archive.org/web/20221207035745/https://www.slothparadise.com/how-to-install-slurm-on-centos-7-cluster/))***
+
 Setup Munge and Slurm users and groups :
 
 ```
@@ -19,22 +21,27 @@ Install Munge and Slurm :
 sudo apt install slurm-wlm slurm-client munge
 ```
 
-Add new node info to `slurm.conf`
+Add new node info to server's `slurm.conf`
 
 ## SSH connection
 
 Connect server to worker through SSH
 
-Create (optional) and share the ssh key for norlab purposes (***without a passphrase***) :
+(Optional) Create a ***passphrase-less*** ssh key for Norlab purposes :
 
 ```
 ssh-keygen -q -t rsa -b 4096 -N '' -f ~/.ssh/norlab
+```
+
+Share a ***passphrase-less*** ssh key :
+
+```
 ssh-copy-id -i ~/.ssh/norlab.pub user@ip
 ```
 
 ## Config files
 
-From server :
+From server to worker :
 * Copy `/etc/munge/munge.key`
 * Copy `~/.slurm.conf` and `cgroup.conf` files from `/etc/slurm-llnl`
 
