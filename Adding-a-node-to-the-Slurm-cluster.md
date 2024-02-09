@@ -62,6 +62,26 @@ Restart `slurmctld` service on server :
 sudo systemctl restart slurmctld
 ```
 
+# Slurm node state
+
+To enable a node for computing on the cluster (kills jobs that are running) :
+
+```
+sudo scontrol update nodename=<nodename> state=idle
+```
+
+To re-enable a node for computing on the cluster (keeps jobs running) :
+
+```
+sudo scontrol update nodename=<nodename> state=resume
+```
+
+To disable access to a node on the cluster (lets jobs finish) :
+
+```
+sudo scontrol update nodename=<nodename> state=drain reason=<reason>
+```
+
 # Slurm script setup
 
 All IO data should be situated on the server
