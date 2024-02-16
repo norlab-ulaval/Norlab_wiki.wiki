@@ -3,6 +3,8 @@ Here are the first things you need to know to start your Master / PhD on the rig
 
 **The most up to date version of this page is [here](https://docs.google.com/document/d/1fk0P_4wIKaP1giUD0rtbpCtxzj3YYm797RQKklQjpuk/edit?usp=sharing).**
 
+There is also this page to read: https://norlab.ulaval.ca/research/new-students/
+
 ## General advice
 
 * Be physically present in the lab during business hours. Unless you have a course.
