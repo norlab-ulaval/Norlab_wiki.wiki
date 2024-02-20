@@ -19,14 +19,17 @@
 * [Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
 * [[GPS Processing | Tutorial: GPS Processing]]
 
+## Templates
+
+* [[Powerpoint Template]]
+* [Ph.D. Proposal Template](https://github.com/norlab-ulaval/template_phdProposal)
+* [[Ph.D. Proposal Presentation]]
+
 ## Resources
 
 * [[Lessons Learned]]
 * [[Robots' 3D Models]]
 * [[Order Management]]
-* [[Powerpoint Template]]
-* [Ph.D. Proposal Template](https://github.com/norlab-ulaval/template_phdProposal)
-* [[Ph.D. Proposal Presentation]]
 * [Fast track Master → PhD](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Fast-track-Master-%E2%86%92-PhD)
 * [[Intellectual Property]]
 * [[Repository Guidelines]]
