@@ -25,7 +25,7 @@ Recipe from Jean-Michel Fortin
 * Basmati rice
 
 ## Preparation
-1. Preheat the oven to 400°F.
+1. Preheat the oven to 400°F or 200°C.
 2. Put the rice to cook. 
 3. In a large pan that goes in the oven, cook the onion, garlic and ginger in butter until tender. 
 4. Add the spices, salt, tomato paste and chickpeas and cook 1-2 minutes. 
