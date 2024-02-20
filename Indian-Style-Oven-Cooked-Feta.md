@@ -15,14 +15,16 @@ Recipe from Jean-Michel Fortin
 * 1 chopped onion
 * 2 tbsp of chopped ginger
 * 1 tbsp butter
+* Salt
+* 4 naan breads
+* Basmati rice
+
+### Spices
 * 3 tbsp of tomato paste
 * 1 tbsp of garam masala
 * 2 tsp of cumin
 * 1/2 tsp of cinnamon
 * 1/4 tbsp of chili powder
-* Salt
-* 4 naan breads
-* Basmati rice
 
 ## Preparation
 1. Preheat the oven to 400°F or 200°C.
