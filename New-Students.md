@@ -105,6 +105,7 @@ We use the package for abreviations  `\usepackage{acronym}`
 * Workshop papers can be good for exposure (you can have more people in a workshop track than a paper track) and to bounce ideas. And to force you in writing something, that will eventually become a conference paper.
 * Figures are very important. Well-polished figures will help your paper get accepted. For some guidelines regarding figures, see [this cheatsheet](https://drive.google.com/file/d/1mteAT-clCJ7PDZbpQKn5FWdzQj7A98MW/view?usp=sharing)
 (Thanks Johann Laconte).
+* Here is [a list of IROS keywords](https://gist.github.com/IamPhytan/4ff937ed2d705ae7b575138348071258), in order to think about it before submitting your paper
 
 ***
 
