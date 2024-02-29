@@ -21,6 +21,8 @@ Here is document giving informations about Marmotte's motors, batteries and gene
 # Platform
 This is a platform ordered from superdroidrobots.com. An existing model was modified by the manufacturer to fit the specific needs of our equipment on board.
 * HD2 Treaded Tank Robot Platform from ([superdroidrobots.com](https://www.superdroidrobots.com/shop/item.aspx/hd2-treaded-atr-tank-robot-platform/789/))
+* Baseline: 0.5927 m
+* Wheel radius: 0.116 m
 
 # Motors
 Our robot uses two motors with encoders, and two without. It is equipped with IG52-04 24VDC 285 RPM gearmotors
