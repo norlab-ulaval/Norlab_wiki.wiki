@@ -43,8 +43,8 @@ There are two cameras installed on the Warthog.
 
 Warthog's CAD is available in OnShape.
 
-Baseline (on tracks) : 1.1652 m
-Wheel radius (on tracks) : 0.3 m
+* Baseline (on tracks) : 1.1652 m
+* Wheel radius (on tracks) : 0.3 m
 
 
 # Warthog's speed (from controller)
