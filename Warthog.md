@@ -39,6 +39,14 @@ There are two cameras installed on the Warthog.
 > Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
 
 
+# Mechanical Details 
+
+Warthog's CAD is available in OnShape.
+
+Baseline (on tracks) : 1.1652 m
+Wheel radius (on tracks) : 0.3 m
+
+
 # Warthog's speed (from controller)
 
 To modify the speed sends by the controller, follow these steps:
