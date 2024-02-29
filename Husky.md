@@ -20,3 +20,8 @@ The Husky has two [MDL-BDC24](https://www.digikey.ca/en/products/detail/texas-in
 # Wifi
 
 There is a _TP-Link AC750 Wifi Travel Router_ Module installed on the robot. The SSID is **TP-Link_F34D**. The password is **00650687**. To access the admin panel of the module, connect to the Wifi and go to http://tplinkwifi.net (wait 10-20s even if there's a "Can't access' error page. The web page is slow to initialize). The username is admin and the password is admin. The Wifi device is configured to AP/Rng Ext/Client in order to create a Wifi Access Point to bridge the ethernet connection to Wifi clients.
+
+# Mechanical Details 
+
+* Baseline: 0.55 m
+* Wheel radius: 0.165 m
