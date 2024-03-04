@@ -1,18 +1,18 @@
 ### Add any interesting information about Marmotte that could help others students!
 
 # SSH information
-**Wifi name:** norlab_hot_5G
+**Wifi name:** norlab_marmotte
 ### Dell
 ```
 Username dell: robot
 Hostname dell: marmotte-dell
-IP address dell: 192.168.55.77
+IP address dell: 192.168.5.100
 ```
 ### Xavier
 ```
 Username xavier: robot
 Hostname xavier: marmotte-xavier
-IP address xavier: 192.168.55.159
+IP address xavier: 192.168.5.101
 ```
 
 # Technical Report
