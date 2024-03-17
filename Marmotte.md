@@ -36,7 +36,7 @@ The hardware used to communicate from the computer and send commands directly to
 * [Roboclaw](https://www.basicmicro.com/RoboClaw-2x60A-Motor-Controller_p_8.html)
 
 # Wifi
-There is a _TP-Link AC750 Wifi Travel Router_ Module installed on the robot. The SSID is **TP-Link_3A18**. The password is **17716253**. To access the admin panel of the module, connect to the Wifi and go to http://tplinkwifi.net (wait 10-20s even if there's a "Can't access' error page. The web page is slow to initialize). The username is admin and the password is admin. The Wifi device is configured to AP/Rng Ext/Client in order to create a Wifi Access Point to bridge the ethernet connection to Wifi clients.
+There is a _GL.iNet_ installed on the robot. The SSID is **marmotte_norlab**. The IP address and the password are written on the router. To access the admin panel of the module, connect to the Wifi and go to 192.168.5.1. The credentials are once again noted on the router.
 
 # Track repair
 Mechanical wear will eventually lead to marmotte's chains breaking. This section is a tutorial on how to disassemble marmotte's sides, clean and lubricate the powertrain. **This job can be done with 2 people, for 4 hours**.
