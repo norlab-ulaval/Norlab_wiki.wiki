@@ -35,8 +35,10 @@ Our robot uses two motors with encoders, and two without. It is equipped with IG
 The hardware used to communicate from the computer and send commands directly to the motors is the RoboClaw 2X60A Motor Controller from basic micro
 * [Roboclaw](https://www.basicmicro.com/RoboClaw-2x60A-Motor-Controller_p_8.html)
 
-# Wifi
+# Networking
 There is a _GL.iNet_ installed on the robot. The SSID is **marmotte_norlab**. The IP address and the password are written on the router. To access the admin panel of the module, connect to the Wifi and go to 192.168.5.1. The credentials are once again noted on the router.
+
+NetGear switch can be accessed under 192.168.5.166 IP address. The password is noted on the switch.
 
 # Track repair
 Mechanical wear will eventually lead to marmotte's chains breaking. This section is a tutorial on how to disassemble marmotte's sides, clean and lubricate the powertrain. **This job can be done with 2 people, for 4 hours**.
