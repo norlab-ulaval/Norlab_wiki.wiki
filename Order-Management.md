@@ -32,7 +32,6 @@ Shipping address:
 > François Pomerleau <br>
 > 1065 Av de la Médecine <br>
 > Pavillon Adrien-Pouliot, porte 18, Local 0902 <br>
-> 2345 allée des Bibliothèques <br>
 > Québec (QC), Canada <br>
 > G1V 0A6 
 
