@@ -59,6 +59,12 @@ This page gives a description about the RTS-GT Dataset. The following table desc
 14. The sensor extrinsic calibration was done after each deployment to ensure the data taken are close to the one of the experiments.
 15. GNSS data were gathered when possible during experiments done outdoor. Three GPS antenna were located on the Warthog, and one GPS was used as reference antenna for the RTK GNSS correction.
 
+## Robots
+
+Two robots were used during the deployements:
+- A Warthog robot from Clearpath. This robot was used during all the outdoor experiments. The robot was on wheels during the summer and automn, and on tracks during winter and spring to go on snow. Due to its size and weight, this robot had more sensors on it during deployments, including lidars, GNSS, IMU and wheel encoders. Its speed can go up to 2.5 meter per second.
+- A HD2 (Heavy Duty 2) robot from SuperDroid. This robot was deployed only in underground and indoor environments due to its small size. It has tracks and its speed was slower compare to the Warthog ranging from 0 to 1 meter per second.
+
 ## Pictures
 
 Pictures of the different deployment are available :point_right: [here](https://github.com/norlab-ulaval/Norlab_wiki/tree/main/Datasets/RTS-2022-Dataset)
