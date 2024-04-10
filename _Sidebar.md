@@ -49,6 +49,7 @@
 * [[DRIVE Datasets]]
 * [BorealHDR](https://github.com/norlab-ulaval/BorealHDR)
 * [TimberSeg 1.0](https://github.com/norlab-ulaval/logpiles_segmentation)
+* [DARPA Subterranean Challenge - Urban Dataset](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DARPA-Subterranean-Challenge-%E2%80%90-Urban-Dataset)
 * [[How to upload a dataset to VALERIA| Tutorial: Upload a dataset to VALERIA]]
 
 ## Mapping
