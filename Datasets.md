@@ -8,4 +8,5 @@ This section is dedicated to regrouping all information on relevant datasets for
 * [Tumbling-Induced Gyroscope Saturation (TIGS) Dataset](https://github.com/norlab-ulaval/Norlab_wiki/wiki/TIGS-Dataset)
 * [DRIVE: Data-driven Robot Input Vector Exploration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DRIVE-datasets)
 * [BorealHDR](https://github.com/norlab-ulaval/BorealHDR)
+* [DARPA Subterranean Challenge - Urban Dataset](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DARPA-Subterranean-Challenge-%E2%80%90-Urban-Dataset)
 * [TimberSeg 1.0](https://github.com/norlab-ulaval/logpiles_segmentation)
