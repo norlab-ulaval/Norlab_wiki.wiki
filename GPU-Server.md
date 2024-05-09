@@ -2,3 +2,4 @@
 * [Exx Slurm Setup](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Exx-Slurm-Setup)
 * [Adding a node to the Slurm cluster](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Adding-a-node-to-the-Slurm-cluster)
 * [Valeria](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Valeria)
+* [Mamba server](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Mamba-Server-Setup)
