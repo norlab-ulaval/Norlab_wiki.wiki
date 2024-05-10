@@ -15,7 +15,7 @@ This guide's purpose is to give a quick overview of how to install everything re
      [Service]
      Type=simple
      ExecStart=/usr/bin/nvidia-smi -pm 1
-     ExecStartPre=/bin/sleep 5    # (Optional) Wait for a few seconds before executing the command
+     ExecStartPre=/bin/sleep 5
 
      [Install]
      WantedBy=multi-user.target
