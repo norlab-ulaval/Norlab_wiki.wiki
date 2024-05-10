@@ -5,7 +5,7 @@ This guide's purpose is to give a quick overview of how to install everything re
 - Install Ubuntu Server 2024
 - No LVM group
 - Install nvidia drivers
-- Enable persistent mode for the nvidia driver: `sudo nvidia-smi -pm 1`
+- Enable persistent mode for the nvidia driver: `sudo nvidia-smi -pm 1` **TODO make that persistent across reboots**
 - Reduce timeout for `systemd-networkd-wait-online`:
 ```bash
 sudo systemctl edit --full systemd-networkd-wait-online.service
