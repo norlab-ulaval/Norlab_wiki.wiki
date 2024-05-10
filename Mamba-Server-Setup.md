@@ -3,21 +3,18 @@
 - Install Ubuntu Server 2024
 - No LVM group
 - Install nvidia drivers
-- Config adduser
+- Enable persistent mode for the nvidia driver: `sudo nvidia-smi -pm 1`
+- Reduce timeout for `systemd-networkd-wait-online`:
 ```bash
-# /etc/adduser.conf
-
-# Uncomment the line
-DSHELL=/bin/bash
-
-# Change the line
-EXTRA_GROUPS="docker"
+sudo systemctl edit --full systemd-networkd-wait-online.service
+# Change the line to
+ExecStart=/usr/lib/systemd/systemd-networkd-wait-online --timeout=10
 ```
 
 # Add a new user
 
 ```bash
-sudo useradd -c 'Full name' -m <username> -G docker
+sudo useradd -c 'Full name' -m <username> -G docker -s /bin/bash
 sudo passwd <username>
-sudo chsh -s /bin/bash <username>
+# sudo chsh -s /bin/bash <username>
 ```
