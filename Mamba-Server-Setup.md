@@ -41,3 +41,7 @@ sudo useradd -c 'Full name' -m <username> -G docker -s /bin/bash
 sudo passwd <username>
 # sudo chsh -s /bin/bash <username>
 ```
+
+# TODO
+- [ ] Install SLURM
+- [ ] GPU sharing 
