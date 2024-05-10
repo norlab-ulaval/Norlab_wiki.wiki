@@ -2,20 +2,36 @@ This guide's purpose is to give a quick overview of how to install everything re
 
 # Installation
 
-- Install Ubuntu Server 2024
-- No LVM group
-- Install nvidia drivers
-- Enable persistent mode for the nvidia driver: `sudo nvidia-smi -pm 1` **TODO make that persistent across reboots**
-- Reduce timeout for `systemd-networkd-wait-online`:
-```bash
-sudo systemctl edit --full systemd-networkd-wait-online.service
-# Change the line to
-ExecStart=/usr/lib/systemd/systemd-networkd-wait-online --timeout=10
-```
-- Install the nvidia driver: [nvidia drivers installation](https://ubuntu.com/server/docs/nvidia-drivers-installation). Make sure to install the server version and to use apt.
-- `sudo apt install nvidia-utils-535-server`
-- Cuda: https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#ubuntu (`sudo apt install nvidia-cuda-toolkit cuda-drivers-fabricmanager-535`)
-- Install `nvidia-container-toolkit`: [Installation guide](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html). You might need to run `sudo systemctl restart docker.service`
+1. Install Ubuntu Server 2024
+   - Do not enable LVM group
+   - Enable non-free drivers to install NVIDIA drivers
+2. Enable persistent mode for the NVIDIA driver: 
+   - `sudo vim /etc/systemd/system/enable-persistent-nvidia.service`
+   - ```bash
+     [Unit]
+     Description=Enable NVIDIA Persistence Mode
+     After=multi-user.target
+
+     [Service]
+     Type=simple
+     ExecStart=/usr/bin/nvidia-smi -pm 1
+     ExecStartPre=/bin/sleep 5    # (Optional) Wait for a few seconds before executing the command
+
+     [Install]
+     WantedBy=multi-user.target
+     ```
+   - `sudo systemctl enable enable-persistent-nvidia.service`
+   - `sudo systemctl start enable-persistent-nvidia.service`
+3. Reduce timeout for `systemd-networkd-wait-online`:
+   ```bash
+   sudo systemctl edit --full systemd-networkd-wait-online.service
+   # Change the line to
+   ExecStart=/usr/lib/systemd/systemd-networkd-wait-online --timeout=10
+   ```
+4. Install NVIDIA driver following the [NVIDIA Drivers Installation Guide](https://ubuntu.com/server/docs/nvidia-drivers-installation). Make sure to install the server version and to use apt.
+5.`sudo apt install nvidia-utils-535-server`
+6. Install CUDA following [NVIDIA CUDA Installation Guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#ubuntu). (`sudo apt install nvidia-cuda-toolkit cuda-drivers-fabricmanager-535`)
+7. Install `nvidia-container-toolkit`: [Installation guide](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html). You will need to run `sudo systemctl restart docker.service`.
 
 # Add a new user
 
