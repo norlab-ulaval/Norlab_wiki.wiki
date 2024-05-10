@@ -5,6 +5,7 @@ This guide's purpose is to give a quick overview of how to install everything re
 1. Install Ubuntu Server 2024
    - Do not enable LVM group
    - Enable non-free drivers to install NVIDIA drivers
+   - Do not install docker via the installer. It will install it with snap, which is incompatible with using GPUs inside docker containers. Instead, install it using `apt`.
 2. Enable persistent mode for the NVIDIA driver: 
    - `sudo vim /etc/systemd/system/enable-persistent-nvidia.service`
    - ```bash
