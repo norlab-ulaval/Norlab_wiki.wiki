@@ -25,6 +25,7 @@ This guide's purpose is to give a quick overview of how to install everything re
    - `sudo systemctl start enable-persistent-nvidia.service`
 3. Reduce timeout for `systemd-networkd-wait-online`:
    ```bash
+   # FIXME this does not seem to work
    sudo systemctl edit --full systemd-networkd-wait-online.service
    # Change the line to
    ExecStart=/usr/lib/systemd/systemd-networkd-wait-online --timeout=10 --any
