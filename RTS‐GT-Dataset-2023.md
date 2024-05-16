@@ -1,5 +1,4 @@
 # Description of the RTS-GT Dataset 2023 
-## Note: still in progress
 
 <p align="center">
   <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Datasets/RTS-2022-Dataset/20220314/IMG_20220314_113829_min.jpg" width="600"/>
@@ -13,7 +12,7 @@ This page gives a description about the RTS-GT Dataset. The following table desc
 
 |Deployment|Number of experiments|Distance [km]|Two-points resection|Number of static GCPs|Dynamic GCPs calibration|Inter-prism calibration|Robot|Environment|GNSS|Lidar scan|
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| [24/02/2022](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Experiment%E2%80%9024%E2%80%9002%E2%80%902022) |1| 1.58|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
+| 24/02/2022 |1| 1.58|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
 | 07/03/2022 |1|0.98|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
 | 12/03/2022 |1|2.06|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:heavy_check_mark:|
 | 14/03/2022 |1|1.98|:x:|8|:x:|:heavy_check_mark:|Warthog|Outdoor campus|:heavy_check_mark:|:x:|
