@@ -187,4 +187,4 @@ ros2 service call /save_map norlab_icp_mapper_ros/srv/SaveMap "{map_file_name: {
 
 ## Further information
 
-A detailed tutorial about the YAML configuration file of libpointmatcher is available [here](https://github.com/ethz-asl/libpointmatcher/blob/master/doc/Configuration.md). Finally, a full list of the mapper parameters and their description can be found [here](https://github.com/norlab-ulaval/norlab_icp_mapper/blob/master/README.md).
+A detailed tutorial about the YAML configuration file of libpointmatcher is available [here](https://github.com/ethz-asl/libpointmatcher/blob/master/doc/Configuration.md). Finally, a full list of the mapper parameters and their description can be found [here](https://github.com/norlab-ulaval/norlab_icp_mapper_ros/blob/master/README.md).
