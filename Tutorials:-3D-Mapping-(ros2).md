@@ -1,4 +1,4 @@
-This tutorial is an update of a [3D Mapping tutorial](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping), created by [Simon-Pierre Deschênes](https://norlab.ulaval.ca/people/sp_deschenes/) (Thanks :tada:).
+This tutorial is an update of a [3D Mapping tutorial](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials%3A-3D-Mapping-%28ros1%29), created by [Simon-Pierre Deschênes](https://norlab.ulaval.ca/people/sp_deschenes/) (Thanks :tada:).
 
 # Preparation
 
