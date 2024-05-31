@@ -9,6 +9,7 @@
 * [[Husky]]
 * [[Backpack]]
 * [[UR10E Robotic Arm]]
+* [[Robotic Total Stations (RTS)]]
 * [[SSH Config]]
 
 ## Protocols
