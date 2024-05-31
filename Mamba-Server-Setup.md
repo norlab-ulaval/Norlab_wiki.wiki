@@ -2,51 +2,134 @@ This guide's purpose is to give a quick overview of how to install everything re
 
 # Installation
 
-1. Install Ubuntu Server 2024
-   - Do not enable LVM group
-   - Enable non-free drivers to install NVIDIA drivers
-   - Do not install docker via the installer. It will install it with snap, which is incompatible with using GPUs inside docker containers. Instead, install it using `apt`.
-2. Enable persistent mode for the NVIDIA driver: 
-   - `sudo vim /etc/systemd/system/enable-persistent-nvidia.service`
-   - ```bash
-     [Unit]
-     Description=Enable NVIDIA Persistence Mode
-     After=multi-user.target
-
-     [Service]
-     Type=simple
-     ExecStart=/usr/bin/nvidia-smi -pm 1
-     ExecStartPre=/bin/sleep 5
-
-     [Install]
-     WantedBy=multi-user.target
-     ```
-   - `sudo systemctl enable enable-persistent-nvidia.service`
-   - `sudo systemctl start enable-persistent-nvidia.service`
-3. Reduce timeout for `systemd-networkd-wait-online`:
-   ```bash
-   # FIXME this does not seem to work
-   sudo systemctl edit --full systemd-networkd-wait-online.service
-   # Change the line to
-   ExecStart=/usr/lib/systemd/systemd-networkd-wait-online --timeout=10 --any
+1. Install Fedora Server
+2. Install NVidia drivers
    ```
-4. Install NVIDIA driver following the [NVIDIA Drivers Installation Guide](https://ubuntu.com/server/docs/nvidia-drivers-installation). Make sure to install the server version and to use apt.
-5. `sudo apt install nvidia-utils-535-server`
-6. Install CUDA following [NVIDIA CUDA Installation Guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#ubuntu). (`sudo apt install nvidia-cuda-toolkit cuda-drivers-fabricmanager-535`)
-7. Install `nvidia-container-toolkit`: [Installation guide](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html). You will need to run `sudo systemctl restart docker.service`.
+   # https://www.reddit.com/r/Fedora/comments/12ju2sg/i_need_help_with_installing_nvidia_drivers_to/
+   sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+   sudo dnf update -y
+   sudo dnf install akmod-nvidia -y
+   sudo dnf install xorg-x11-drv-nvidia-cuda -y
+   sudo reboot now
+   ```
+3. Install Munge
+	```
+	export MUNGEUSER=1111
+	sudo groupadd -g $MUNGEUSER munge
+	sudo useradd  -m -c "MUNGE Uid 'N' Gid Emporium" -d /var/lib/munge -u $MUNGEUSER -g munge  -s /sbin/nologin munge
+	export SLURMUSER=1121
+	sudo groupadd -g $SLURMUSER slurm
+	sudo useradd  -m -c "SLURM workload manager" -d /var/lib/slurm -u $SLURMUSER -g slurm  -s /bin/bash slurm
+	sudo dnf install munge munge-devel munge-libs -y
 
-# Install Slurm and Munge
+	sudo dnf install rng-tools -y
+	rngd -r /dev/urandom
 
+	sudo mungekey
+	sudo chown munge:munge /etc/munge/munge.key
+	sudo chmod 400 /etc/munge/munge.key
+	sudo chown -R munge: /etc/munge/ /var/log/munge/
+	sudo systemctl enable munge.service
+	sudo systemctl start munge.service
+	```
+4. Install Slurm
+	```
+	sudo dnf openssl openssl-devel pam-devel numactl numactl-devel hwloc hwloc-devel lua lua-devel readline-devel rrdtool-devel ncurses-devel man2html libibmad libibumad -y
+	sudo dnf install libcgroup libcgroup-tools libcgroup-devel mariadb mariadb-devel mariadb-server -y
+	sudo dnf install autoconf automake perl -y
+	dnf install dbus-devel -y
 
+	# Build Slurm RPM
+	sudo su
+	cd
+	wget https://download.schedmd.com/slurm/slurm-24.05.0-0rc1.tar.bz2
+	rpmbuild -ta slurm-24.05.0-0rc1.tar.bz2
+	cd rpmbuild/RPMS/x86_64/
+	dnf --nogpgcheck localinstall *.rpm -y
+	# To reinstall if you recompile
+	dnf --nogpgcheck reinstall *.rpm -y
+	```
+5. Configure Slurm: Copy the configs from [norlab-ulaval/dotfiles-mamba-server](https://github.com/norlab-ulaval/dotfiles-mamba-server) to `/etc/slurm`
+6. Ensure the permissions are correct
+	```
+	mkdir /var/spool/slurmctld
+	chown slurm: /var/spool/slurmctld
+	chmod 755 /var/spool/slurmctld
+	touch /var/log/slurmctld.log
+	chown slurm: /var/log/slurmctld.log
+	touch /var/log/slurm_jobacct.log /var/log/slurm_jobcomp.log
+	chown slurm: /var/log/slurm_jobacct.log /var/log/slurm_jobcomp.log
+	```
+7. Check that slurm is correctly configured: `slurmd -C`
+8. Start the services
+	```
+	systemctl enable slurmd.service
+	systemctl start slurmd.service
+	systemctl status slurmd.service
+
+	systemctl enable slurmctld.service
+	systemctl start slurmctld.service
+	systemctl status slurmctld.service
+	```
+9. Setup accounting
+	```
+	systemctl enable mariadb.service
+	systemctl start mariadb.service
+	
+	# Inspired by: https://github.com/Artlands/Install-Slurm/blob/master/README.md#setting-up-mariadb-database-master
+	mysql
+	# Change password in the following line
+	> create user 'slurm'@'localhost' identified by '${DB_USER_PASSWORD}'; grant all on slurm_acct_db.* TO 'slurm'@'localhost'; create database slurm_acct_db;
+	> GRANT ALL ON slurm_acct_db.* TO 'slurm'@'localhost' IDENTIFIED BY '1234' with grant option;
+	> SHOW VARIABLES LIKE 'have_innodb';
+	> FLUSH PRIVILEGES;
+	> CREATE DATABASE slurm_acct_db;
+	> quit;
+
+	# Verify you can login
+	mysql -p -u slurm
+	```
+10. Copy `/etc/my.cnf.d/innodb.cnf` from [norlab-ulaval/dotfiles-mamba-server](https://github.com/norlab-ulaval/dotfiles-mamba-server)
+11. Restart mariadb
+	```
+	systemctl stop mariadb
+	mv /var/lib/mysql/ib_logfile? /tmp/
+	mv /var/lib/mysql/* /tmp/
+	systemctl start mariadb
+	```
+12. Check the ownership of some files
+	```
+	chown slurm slurmdbd.conf
+	touch /var/log/slurmctld.log
+	chown slurm /var/log/slurmctld.log
+	chown slurm slurm*
+	```
+13. Check if slurmdb can start correctly using `slurmdbd -D -vvv`
+14. Start the services
+	```
+	systemctl enable slurmdbd
+	systemctl start slurmdbd
+	systemctl status slurmdbd
+
+	systemctl enable slurmctld.service
+	systemctl start slurmctld.service
+	systemctl status slurmctld.service
+	```
+15. Add accounts
+	```
+	sudo sacctmgr add account norlab Description="Norlab mamba-server" Organization=norlab
+	sacctmgr add user wigum Account=norlab
+	```
+16. If the Slurm services crash at startup, add the following lines to each slurm service (`slurmctl`, `slurmdbd` and `slurmd`) using `systemctl edit slurmXXX.service`
+	```
+	[Service]
+	Restart=always
+	RestartSec=5s
+	```
 
 # Add a new user
 
 ```bash
-sudo useradd -c 'Full name' -m <username> -G docker -s /bin/bash
+sudo useradd -c 'Full name' -m <username> -G docker
 sudo passwd <username>
-# sudo chsh -s /bin/bash <username>
 ```
-
-# TODO
-- [ ] Install SLURM
-- [ ] GPU sharing 
