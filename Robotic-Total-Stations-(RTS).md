@@ -102,29 +102,6 @@ src directory. These files are from an SDK provided by Trimble. We will detail t
 functions defined in these files will be explained, mainly those we used to obtain the data of the theodolite. The
 two main classes that we will use are Observationlistener and Ssiinstrument, present in the src directory.
 
-> The main program can access the functionalities of the theodolite through the use of the Trimble Precision SDK
-> (TPSDK). This SDK is provided by the manufacturer of the theodolite in order to allow the theodolite to be
-> integrated into third party software solution.
-> The SDK is made to be used with Win32 and Windows Mobile platforms. However, this repo uses a special
-> non-official precompiled version of this SDK that is meant to be used on a Raspberry Pi running Raspbian. In
-> our case, the SDK consists of .so library files and .h header files that are located in the lib and include directories,
-> respectively. The source code in this repo is written in C++. The main program, which has dependencies to
-> the SDK, has been compiled and used on a Raspberry Pi 3 model B+ running both Raspbian 9.11 Stretch and
-> Ubuntu Mate 18.04.2.
-> More detailed explanations and description of the SDK are available on the [TPSDK website](https://www.myconnectedsite.com\/launcher\/?redir=%2Fsite%2Ftrimble-precision-sdk%2FTrimblePrecisionSDK). 
-> To sign in, click
-> Sign In in Trimble Access and enter the following info:
-> • Username: ULaval
-> • Organization: trimble-precision-sdk
-> • Password: ulav123!
-> On this website you will find a complete description of the SDK, as well as guides and lists of features that
-> are accessible with the SDK. More importantly, you will find the list of the classes in the SDK, along with their
-> methods, attributes and interfaces. It is important to know that the documentation on this website may not
-> correspond exactly to the version used in this repo, since we use a C++ ARM based version of the SDK, instead
-> of the Microsoft .NET version. For this reason, the interfaces might not be the same and they might not be
-> directly usable via C++. Also, since we are not sure about where our version of the SDK is situated in the
-> version release history, some features described in the documentation may not be available in our version of the
-> SDK.
 
 ## Implementation of the communication
 
