@@ -93,3 +93,12 @@ Edit by Maxime Vaidis, 30/01/2023
 * Take the resection file in the Raspberry Pi master
 * Take the rosbag of the data collected by the robot
 
+## ssh config
+
+```
+Host theodolite-master
+   HostName 192.168.0.241
+   User pi
+   Port 22
+```
+
