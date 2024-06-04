@@ -99,6 +99,11 @@ Tranfer rosbags from the warthog-high-level using :
 scp -r warthog-high-level/home/robot/<rosbag-name> <your-local-path>
 ```
 
+### Troubleshooting mcap rosbag2 :
+```
+sudo apt install ros-humble-rosbag2-storage
+```
+
 # After the deployment
 
 ## Unmount the Setup
