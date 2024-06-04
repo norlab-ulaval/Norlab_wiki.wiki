@@ -90,6 +90,7 @@ rosbag record -a
 ```
 * Record as well all sensors data on the warthog-high-level using :
 ```
+screen -S record
 ros2 launch warthog_mapping record_sensors.launch.py
 ```
 
