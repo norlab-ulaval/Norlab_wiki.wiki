@@ -78,9 +78,16 @@ Host theodolite-master
 * Connect to the master Raspberry Pi by ssh
 * Launch the command: roslaunch theodolite_node theodolite_master.launch
 * Check if the data are collected with the topic 'theodolite_data'
+```
+rostopic echo /theodolite_master/theodolite_data
+```
 * If a status 4 appear, it means one total station doesn't see the prism. Check which one is it and point it to the prism assigned
 * If a status 1 appear, it means one total station isn't properly levelled. Need to level it again by eye with the bubble
 * Don't forget to record the data with a rosbag commandline. Data will be on the Raspberry Pi master in rosbags !!
+
+```
+rosbag record -a
+```
 
 # After the deployment
 
