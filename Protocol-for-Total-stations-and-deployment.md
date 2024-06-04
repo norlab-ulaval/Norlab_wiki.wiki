@@ -94,6 +94,11 @@ screen -S record
 ros2 launch warthog_mapping record_sensors.launch.py
 ```
 
+Tranfer rosbags from the warthog-high-level using :
+```
+scp -r warthog-high-level/home/robot/<rosbag-name> <your-local-path>
+```
+
 # After the deployment
 
 ## Unmount the Setup
