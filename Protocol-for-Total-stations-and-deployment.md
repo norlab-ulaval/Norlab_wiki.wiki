@@ -88,6 +88,10 @@ rostopic echo /theodolite_master/theodolite_data
 ```
 rosbag record -a
 ```
+* Record as well all sensors data on the warthog-high-level using :
+```
+ros2 launch warthog_mapping record_sensors.launch.py
+```
 
 # After the deployment
 
