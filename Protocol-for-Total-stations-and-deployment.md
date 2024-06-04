@@ -51,7 +51,7 @@ Host theodolite-master
 * Power each Raspberry Pi client and place them near their assigned total station. Do not connect the USB yet !
 * Power the Raspberry Pi master and place it on the warthog with some tape or screw
 * Level the total stations with the software first, then calibrate the compensator with the software. Finally, level again with the software
-* Close the total stations and open them again without using the software
+* Close the total stations and open them again without using the software (by removing the theodolite's tablet)
 * Once the total stations are opened again and the Raspberry Pi are power for 2-3min, connect the Raspberry Pi client to the total station by USB
 * Check if the total stations can follow their assigned prism (number on Raspberry indicates the ID of the prism)
 * Check if the GPS are receiving the corrections from the reference antenna (connect to each of them independently by WiFi)
