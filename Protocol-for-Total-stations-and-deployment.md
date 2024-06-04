@@ -11,7 +11,7 @@ Edit by Maxime Vaidis, 30/01/2023
 * Charge 4xGPS
 * Gather equipment ready to take outside
 
-## Optional
+### Optional
 * Charge radio
 * Check screw fixation on Warthog
 * Charge GoPro
@@ -19,12 +19,30 @@ Edit by Maxime Vaidis, 30/01/2023
 
 # Protocol day of deployment
 
+## Check list
+* RP master, debugging box
+* RP client (3)
+* Robotic Total Station (3)
+* prisms (3)
+* tripods (3)
+* mouse, keyboard and monitor
+
+## ssh config
+
+```
+Host theodolite-master
+   HostName 192.168.0.241
+   User pi
+   Port 22
+```
+
 ## Setup (action to do sequentially), between 30min-1h
 
 * Putting all equipment outside. Let the equipment taking the temperature of outside for at least 30 min before taking measurement
 * Place the reference GPS antenna in a static position and open it
 * Open the computer of the Warthog and its router
-* Prepare the field to set the total stations. Dig snow if possible, or find a hard ground like concrete
+
+> Prepare the field to set the total stations. Dig snow if possible, or find a hard ground like concrete
 * Place the tripods of total station well fixed in the ground, and levelled them enough by eye
 * Open the GPS place on Warthog
 * Place the total stations on their tripods
@@ -92,13 +110,4 @@ Edit by Maxime Vaidis, 30/01/2023
 * Take data of the 4xGPS
 * Take the resection file in the Raspberry Pi master
 * Take the rosbag of the data collected by the robot
-
-## ssh config
-
-```
-Host theodolite-master
-   HostName 192.168.0.241
-   User pi
-   Port 22
-```
 
