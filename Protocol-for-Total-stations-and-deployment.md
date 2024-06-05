@@ -1,42 +1,45 @@
-# Protocol day before deployment
-Edit by Maxime Vaidis, 30/01/2023
 
-## Check equipment
-* Charge batteries of total stations
-* Charge batteries of prisms
-* Charge batteries of Raspberry Pi power bank
-* Charge Warthog
-* Charge Warthog remote controller
-* Charge computer
-* Charge 4xGPS
-* Gather equipment ready to take outside
-
-### Optional
-* Charge radio
-* Check screw fixation on Warthog
-* Charge GoPro
-* Check space on GoPro
-
-# Protocol day of deployment
-
-## Check list
+# RTS Deployment list
 * RP master, debugging box
 * RP client (3)
-* Robotic Total Station (3)
-* prisms (3)
-* tripods (3)
-* mouse, keyboard and monitor
+* Robotic Total Station box (3)
+* Batteries box (small yellow box) (3)
+* Prisms (3)
+* Tripods (3)
+* Mouse, keyboard and monitor
 
-## ssh config
+***
+
+# Day before deployment
+
+> Check prisms screw fixation on Warthog !
+
+## Charge equipment
+1. Warthog
+2. Warthog remote controller
+3. Batteries of total stations
+4. Batteries of prisms
+5. Raspberry Pi power bank
+6. GPS
+
+***
+
+# Day of deployment
+
+## SSH Config
 
 ```
 Host theodolite-master
    HostName 192.168.0.241
    User pi
    Port 22
+
+Host warthog-high-level
+    Hostname 192.168.0.3
+    User robot
 ```
 
-## Setup (action to do sequentially), between 30min-1h
+### Setup (action to do sequentially), between 30min-1h
 
 * Putting all equipment outside. Let the equipment taking the temperature of outside for at least 30 min before taking measurement
 * Place the reference GPS antenna in a static position and open it
@@ -61,7 +64,7 @@ Host theodolite-master
 * Check if the master can obtain the data coming from the clients (use: roslaunch theodolite_node theodolite_master.launch)
 * Setup done :) 
 
-## Resection step when the setup is done
+### Resection step when the setup is done
 
 * Connect to the master Raspberry Pi by ssh
 * Launch the command: roslaunch theodolite_node theodolite_prism_calibration.launch
@@ -75,31 +78,55 @@ Host theodolite-master
 
 ## Taking data with total stations
 
-* Connect to the master Raspberry Pi by ssh
-* Launch the command: roslaunch theodolite_node theodolite_master.launch
-* Check if the data are collected with the topic 'theodolite_data'
+```
+ssh theodolite_master
+```
+1. Launch the RP master software for the RTS:
+```
+roslaunch theodolite_node theodolite_master.launch
+```
+
+2. Look at the data collected in the topic 'theodolite_data':
 ```
 rostopic echo /theodolite_master/theodolite_data
 ```
-* If a status 4 appear, it means one total station doesn't see the prism. Check which one is it and point it to the prism assigned
-* If a status 1 appear, it means one total station isn't properly levelled. Need to level it again by eye with the bubble
-* Don't forget to record the data with a rosbag commandline. Data will be on the Raspberry Pi master in rosbags !!
+
+3. Check the status index:
+* Status 0: prism followed;
+* Status 1: the total station isn't properly leveled;
+* Status 2, 3: software bug;
+* Status 4: prism not found.
+
+## Recording data
+
+1. Record the RTS data with a rosbag commandline using :
 
 ```
 rosbag record -a
 ```
-* Record as well all sensors data on the warthog-high-level using :
+2. Launch all the sensors on the warthog-high-level using :
+```
+ros2 launch warthog_mapping sensors.launch.xml
+```
+3. Record all the warthog sensors data using :
 ```
 screen -S record
 ros2 launch warthog_mapping record_sensors.launch.py
 ```
 
-Tranfer rosbags from the warthog-high-level using :
+## Exporting data
+
+1. Tranfer rosbags (in ROS1) from the theodolite_master using :
 ```
-scp -r warthog-high-level/home/robot/<rosbag-name> <your-local-path>
+scp theodolite_master:/home/pi/<rosbag-name> <your-local-path>
 ```
 
-### Troubleshooting mcap rosbag2 :
+2. Tranfer rosbags (in ROS2) from the warthog-high-level using :
+```
+scp -r warthog-high-level:/home/robot/<rosbag-name> <your-local-path>
+```
+
+>### Troubleshooting mcap rosbag2 :
 ```
 sudo apt install ros-humble-rosbag2-storage
 ```
