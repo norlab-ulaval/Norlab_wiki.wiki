@@ -17,7 +17,7 @@
 * [[Warthog Teach and Repeat (ROS1)]]
 * [[Warthog Teach and Repeat (ROS2)]]
 * [[Time Synchronization]]
-* [Total Station Setup & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
+* [RTS deployment & Calibration](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Protocol-for-Total-stations-and-deployment)
 * [[GPS Processing | Tutorial: GPS Processing]]
 
 ## Templates
