@@ -76,7 +76,7 @@ Host warthog-high-level
 * Create a folder in /home/pi/Documents and copy the file here so it will not be deleted by accident
 * Resection done :)
 
-## Taking data with total stations
+## Data acquisition with total stations
 
 ```
 ssh theodolite_master
