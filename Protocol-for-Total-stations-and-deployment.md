@@ -126,37 +126,22 @@ scp theodolite_master:/home/pi/<rosbag-name> <your-local-path>
 scp -r warthog-high-level:/home/robot/<rosbag-name> <your-local-path>
 ```
 
+TO DO : * Take the resection file in the Raspberry Pi master
+
 >### Troubleshooting mcap rosbag2 :
 ```
 sudo apt install ros-humble-rosbag2-storage
 ```
+>## Unmount the Setup but DON'T REMOVE THE PRISMS !!!!
 
 # After the deployment
 
-## Unmount the Setup
-
-* Once the data are collected, close the total stations
-* Close the Raspberry Pi client and master
-* Unmount the total stations and pack them into their boxes
-* DON'T REMOVE THE PRISMS !!!!
-* Close the Warthog computer
-* Go back to the workshop/garage with the equipment
-* Note relevant comments about the experiments done
-
 ## Calibration
 
-* Mount one total station in the workshop/garage (don't need the Raspberry Pi)
-* Put the total station at a high height
-* If the prism are on the Warthog, use the jack to level up the Warthog on one side. Need to do this because the marker on the GPS are no clearly seen by the total station
-* Measure each prism/marker manually with the total station
-* Write every measurement on a paper (Horizontal and vertical angle, distance and all of their uncertainties)
+1. Mount one total station in the workshop/garage (don't need the Raspberry Pi), put the total station at a high height.
 
-## After calibration
+>If the prism are on the Warthog, use the jack to level up the Warthog on one side. Need to do this because the marker on the GPS are no clearly seen by the total station
 
-* Unmount the total station
-* Remove prisms on the robot and place them in the total stations boxes
-* Store the robot in the workshop
-* Take data of the 4xGPS
-* Take the resection file in the Raspberry Pi master
-* Take the rosbag of the data collected by the robot
+2. Measure each prism/marker manually with the total station, write every measurement on a paper (Horizontal and vertical angle, distance and all of their uncertainties).
 
+### Don't forget to charge the equipment. 
