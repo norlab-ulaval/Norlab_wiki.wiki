@@ -7,7 +7,7 @@ This tutorial outlines the step-by-step process for deploying Robotic Total Stat
 ### Checklist:
 - RP master, debugging box
 - RP client (3)
-- Robotic Total Station box (3)
+- [Robotic Total Station](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Robotic-Total-Stations-(RTS)) box (3)
 - Batteries box (small yellow box) (3)
 - Prisms (3)
 - Tripods (3)
@@ -38,23 +38,12 @@ Host warthog-high-level
     User robot
 ```
 ### 1. Installation Setup (30 minutes - 1 hour)
-1. Place all equipment outside to acclimate to outdoor temperatures for at least 30 minutes.
-2. Position the reference GPS antenna in a static location and activate it.
-3. Power up the Warthog computer and its router.
-4. Prepare the field for total station setup, ensuring a firm ground surface.
-5. Secure tripods firmly and level them approximately by eye.
-6. Activate the GPS unit on the Warthog.
-7. Mount the total stations on tripods and align them roughly.
-8. Power up each Raspberry Pi client and position them near the assigned total station without connecting the USB yet.
-9. Power up the Raspberry Pi master and fix it on the Warthog securely.
-10. Precisely level the total stations using software, calibrate the compensator, and re-level with software.
-11. Close and reopen the total stations manually.
-12. After 2-3 minutes, connect the Raspberry Pi clients to the total stations via USB.
-13. Verify total stations can track their assigned prisms.
-14. Check GPS for receiving corrections from the reference antenna.
-15. Connect to the master Raspberry Pi via SSH.
-16. Ensure the master can receive data from the clients using `roslaunch theodolite_node theodolite_master.launch`.
-
+1. Position the reference GPS antenna in a static location and activate it.
+2. Set up and level the Total Stations -> [Source](https://www.youtube.com/watch?v=h10qLC_iilg)
+3. Close and reopen the Total Stations manually without putting the screen.
+4. Power up each Raspberry Pi client and place them near their assigned Total Station without connecting the USB cable.
+5. Connect the Raspberry Pi clients (after 2-3 minutes) to the total stations via USB.
+6. Verify total stations can track their assigned prisms.
 
 ### 2. Resection Step
 
