@@ -43,7 +43,7 @@ Host warthog-high-level
 3. Close and reopen the Total Stations manually without putting the screen.
 4. Power up each Raspberry Pi client and place them near their assigned Total Station without connecting the USB cable.
 5. Connect the Raspberry Pi clients (after 2-3 minutes) to the total stations via USB.
-6. Verify total stations can track their assigned prisms.
+6. Verify the Total Stations can track their assigned prisms.
 
 ### 2. Resection Step
 
