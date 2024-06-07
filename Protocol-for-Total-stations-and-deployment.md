@@ -12,9 +12,9 @@
 
 # Day before deployment
 
-> Check prisms screw fixation on Warthog !
+### Check prisms screw fixation on Warthog !
 
-## Charge equipment
+### Charge equipment
 1. Warthog
 2. Warthog remote controller
 3. Batteries of total stations
@@ -26,7 +26,7 @@
 
 # Day of deployment
 
-## SSH Config
+## 0. SSH Config
 
 ```
 Host theodolite-master
@@ -39,7 +39,7 @@ Host warthog-high-level
     User robot
 ```
 
-### Setup (action to do sequentially), between 30min-1h
+## 1. Installation setup (action to do sequentially), between 30min-1h
 
 * Putting all equipment outside. Let the equipment taking the temperature of outside for at least 30 min before taking measurement
 * Place the reference GPS antenna in a static position and open it
@@ -64,29 +64,40 @@ Host warthog-high-level
 * Check if the master can obtain the data coming from the clients (use: roslaunch theodolite_node theodolite_master.launch)
 * Setup done :) 
 
-### Resection step when the setup is done
+## 2. Resection step when the setup is done
 
-* Connect to the master Raspberry Pi by ssh
-* Launch the command: roslaunch theodolite_node theodolite_prism_calibration.launch
-* Answer questions given by the script
-* Move the Warthog to many positions and for each position, let the warthog to be static the time of the measurements
-* Take measurements all around the setup if possible, and at a range between 3m to 60m
-* When the measurements are done, close the node by doing Ctrl+D !!!
-* After the resection, verify if the data are saved in /home/pi/.ros/theodolite_prism_calibration.txt
-* Create a folder in /home/pi/Documents and copy the file here so it will not be deleted by accident
-* Resection done :)
+1. SSH to the master Raspberry Pi named ```theodolite_master```:
+```
+ssh theodolite_master
+```
+2. Launch the ```theodolite_node``` calibration protocol using: 
+```
+roslaunch theodolite_node theodolite_prism_calibration.launch
+```
 
-## Data acquisition with total stations
+Answer questions given by the script and move the Warthog to many positions and for each position, let the warthog to be static the time of the measurements.
+
+Take measurements all around the setup if possible in a circular motion at a range between 3m to 60m.
+
+3. When the measurements are done, close the node by doing Ctrl+D !!!
+
+4. After the resection, verify if the data are saved in ```/home/pi/.ros/theodolite_prism_calibration.txt```
+
+5. Create a folder in ```/home/pi/Documents``` and copy the file here so it will not be deleted by accident.
+
+ Resection done :)
+
+## 3. Data acquisition with total stations
 
 ```
 ssh theodolite_master
 ```
-1. Launch the RP master software for the RTS:
+1. Launch the ```theodolite_node``` on the ```theodolite_master``` :
 ```
 roslaunch theodolite_node theodolite_master.launch
 ```
 
-2. Look at the data collected in the topic 'theodolite_data':
+2. Look at the data collected in the topic ```'theodolite_data'```:
 ```
 rostopic echo /theodolite_master/theodolite_data
 ```
@@ -97,31 +108,31 @@ rostopic echo /theodolite_master/theodolite_data
 * Status 2, 3: software bug;
 * Status 4: prism not found.
 
-## Recording data
+## 4. Recording data
 
-1. Record the RTS data with a rosbag commandline using :
+1. Record the ```theodolite_master``` data with a rosbag commandline using :
 
 ```
 rosbag record -a
 ```
-2. Launch all the sensors on the warthog-high-level using :
+2. Launch all the sensors on the ```warthog-high-level``` using :
 ```
 ros2 launch warthog_mapping sensors.launch.xml
 ```
-3. Record all the warthog sensors data using :
+3. Record all the ```warthog-high-level``` sensors data using :
 ```
 screen -S record
 ros2 launch warthog_mapping record_sensors.launch.py
 ```
 
-## Exporting data
+## 5. Exporting data
 
-1. Tranfer rosbags (in ROS1) from the theodolite_master using :
+1. Tranfer rosbags (in ROS1) from the ```theodolite_master``` using :
 ```
 scp theodolite_master:/home/pi/<rosbag-name> <your-local-path>
 ```
 
-2. Tranfer rosbags (in ROS2) from the warthog-high-level using :
+2. Tranfer rosbags (in ROS2) from the ```warthog-high-level``` using :
 ```
 scp -r warthog-high-level:/home/robot/<rosbag-name> <your-local-path>
 ```
