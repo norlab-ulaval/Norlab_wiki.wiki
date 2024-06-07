@@ -1,7 +1,7 @@
 # Deployment Tutorial: Setting Up Robotic Total Stations (RTS)
 
 ## Introduction
-This tutorial outlines the step-by-step process for deploying Robotic Total Stations (RTS) for various surveying and mapping tasks. The deployment involves setting up hardware components, calibrating systems, conducting measurements, and exporting data for analysis.
+This tutorial outlines the step-by-step process for deploying Robotic Total Stations (RTS) with the warthog robot. The deployment involves setting up the total stations, a resection procedure, collecting and exporting data of the experiment.
 
 ## Before Deployment
 ### Checklist:
@@ -56,7 +56,7 @@ Host warthog-high-level
 16. Ensure the master can receive data from the clients using `roslaunch theodolite_node theodolite_master.launch`.
 
 
-### 2. Resection step when the setup is done
+### 2. Resection Step
 
 1. SSH into the master Raspberry Pi (`theodolite_master`).
 ```
@@ -66,20 +66,13 @@ ssh theodolite_master
 ```
 roslaunch theodolite_node theodolite_prism_calibration.launch
 ```
+3. Follow the script instructions, moving the Warthog to different positions for measurements.
+4. Take measurements around the setup if possible, in a circular motion at distances between 3m to 60m.
+5. After measurements, close the node (`Ctrl+D`).
+6. Verify if data are saved in `/home/pi/.ros/theodolite_prism_calibration.txt`.
+7. Copy the file to a folder in `/home/pi/Documents` to prevent accidental deletion.
 
-Answer questions given by the script and move the Warthog to many positions and for each position, let the warthog to be static the time of the measurements.
-
-Take measurements all around the setup if possible in a circular motion at a range between 3m to 60m.
-
-3. When the measurements are done, close the node by doing Ctrl+D !!!
-
-4. After the resection, verify if the data are saved in ```/home/pi/.ros/theodolite_prism_calibration.txt```
-
-5. Create a folder in ```/home/pi/Documents``` and copy the file here so it will not be deleted by accident.
-
- Resection done :)
-
-### 3. Data acquisition with total stations
+### 3. Data acquisition with Total Stations
 
 ```
 ssh theodolite_master
