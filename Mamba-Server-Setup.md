@@ -133,6 +133,17 @@ This guide's purpose is to give a quick overview of how to install everything re
        # Verify the fs took all the place
        lsblk -f
        ```
+18. Install `nvidia-container-toolkit`: [nvidia-container-toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
+       ```
+       sudo dnf install dkms
+       curl -s -L https://nvidia.github.io/libnvidia-container/stable/rpm/nvidia-container-toolkit.repo | \
+  sudo tee /etc/yum.repos.d/nvidia-container-toolkit.repo
+       sudo dnf config-manager --enable nvidia-container-toolkit-experimental
+       sudo dnf install nvidia-container-toolkit -y
+       #sudo sed -i 's/^#no-cgroups = false/no-cgroups = true/;' /etc/nvidia-container-runtime/config.toml
+       sudo nvidia-ctk cdi generate --output=/etc/cdi/nvidia.yaml
+       sudo reboot now
+       ```
 
 # Add a new user
 
