@@ -50,6 +50,12 @@ Host sphere-wifi
 Host cube
     Hostname 10.42.0.1
     User ubuntu
+
+ Host theodolite-master
+   HostName 192.168.0.241
+   User pi
+   Port 22
+
 ```
 
 Then simply ssh e.g. `ssh husky`. Also, you can use `ssh-copy-id husky` to free yourself of writing passwords each time.
