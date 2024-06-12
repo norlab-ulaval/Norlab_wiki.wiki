@@ -127,6 +127,12 @@ This guide's purpose is to give a quick overview of how to install everything re
 	RestartSec=5s
 	```
 17. Setup the LVM: [Resize LVM](https://www.redhat.com/sysadmin/resize-lvm-simple).
+       ```
+       lvextend -l +100%FREE fedora
+       xfs_growfs /dev/fedora/root
+       # Verify the fs took all the place
+       lsblk -f
+       ```
 
 # Add a new user
 
