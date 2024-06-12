@@ -126,6 +126,7 @@ This guide's purpose is to give a quick overview of how to install everything re
 	Restart=always
 	RestartSec=5s
 	```
+17. Setup the LVM: [Resize LVM](https://www.redhat.com/sysadmin/resize-lvm-simple).
 
 # Add a new user
 
