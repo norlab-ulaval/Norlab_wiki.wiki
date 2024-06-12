@@ -137,7 +137,7 @@ This guide's purpose is to give a quick overview of how to install everything re
        ```
        sudo dnf install dkms
        curl -s -L https://nvidia.github.io/libnvidia-container/stable/rpm/nvidia-container-toolkit.repo | \
-  sudo tee /etc/yum.repos.d/nvidia-container-toolkit.repo
+            sudo tee /etc/yum.repos.d/nvidia-container-toolkit.repo
        sudo dnf config-manager --enable nvidia-container-toolkit-experimental
        sudo dnf install nvidia-container-toolkit -y
        #sudo sed -i 's/^#no-cgroups = false/no-cgroups = true/;' /etc/nvidia-container-runtime/config.toml
