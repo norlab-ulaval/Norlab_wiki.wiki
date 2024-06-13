@@ -147,6 +147,18 @@ This guide's purpose is to give a quick overview of how to install everything re
 
        sudo reboot now
        ```
+19. Verify that the network interface is correctly configured
+       ```
+       sudo dnf install speedtest-cli -y
+       speedtest-cli --secure
+       # Should print approximately 1000Mb/s
+       ```
+       If not, change the ethernet port and enable the other interface
+       ```
+       # /etc/NetworkManager/system-connections/enp68s0.nmconnection
+       # Enable it with
+       autoconnect=true
+       ```
 
 # Add a new user
 
