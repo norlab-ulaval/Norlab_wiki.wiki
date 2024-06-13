@@ -166,3 +166,48 @@ This guide's purpose is to give a quick overview of how to install everything re
 sudo useradd -c 'Full name' -m <username> -G docker
 sudo passwd <username>
 ```
+
+# Running jobs
+
+As users do not have root access on the Mamba Server, every project should be ran in a container. We recommend using [podman](https://podman.io/).
+
+First, on your host machine, write a `Dockerfile` to run your project inside a container.
+Then, build and test that everything works on your machine before testing it on the server.
+
+```bash
+# Build the image
+buildah build -t myproject .
+
+# Run docker image
+export CONFIG=path/to/config> # for example `config/segsdet.yaml`
+export CUDA_VISIBLE_DEVICES=0 # or `0,1` for specific GPUs, will be automatically set by SLURM
+
+podman run --gpus all --rm -it --ipc host \
+  --mount type=bind,source=.,target=/app/ \
+  --mount type=bind,source=$(pwd)/data/mydataset,target=/app/data/mydataset \
+  --mount type=bind,source=/dev/shm,target=/dev/shm \
+  myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
+```
+
+After you verified everything works on your machine, copy the code on the server and write a Slurm job script. **TODO: make sure to kill the container when the script is stopped by Slurm.**
+
+```bash
+#!/bin/bash
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=16
+#SBATCH --time=10-00:00
+#SBATCH --job-name=$NAME
+#SBATCH --output=%x-%j.out
+
+cd ~/myproject || exit
+buildah build -t myproject .
+
+export CONFIG=path/to/config> # for example `config/segsdet.yaml`
+podman run --gpus all --rm -it --ipc host \
+  --mount type=bind,source=.,target=/app/ \
+  --mount type=bind,source=$(pwd)/data/mydataset,target=/app/data/mydataset \
+  --mount type=bind,source=/dev/shm,target=/dev/shm \
+  myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
+```
+
+For an easier experience, you can use [willGuimont/sjm](https://github.com/willGuimont/sjm).
