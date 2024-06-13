@@ -184,7 +184,6 @@ export CUDA_VISIBLE_DEVICES=0 # or `0,1` for specific GPUs, will be automaticall
 
 podman run --gpus all --rm -it --ipc host \
   --mount type=bind,source=.,target=/app/ \
-  --mount type=bind,source=$(pwd)/data/mydataset,target=/app/data/mydataset \
   --mount type=bind,source=/dev/shm,target=/dev/shm \
   myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
 ```
@@ -207,7 +206,6 @@ export CONFIG=path/to/config> # for example `config/segsdet.yaml`
 # Notice there is no -it option
 podman run --gpus all --rm -it --ipc host \
   --mount type=bind,source=.,target=/app/ \
-  --mount type=bind,source=$(pwd)/data/mydataset,target=/app/data/mydataset \
   --mount type=bind,source=/dev/shm,target=/dev/shm \
   myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
 ```
