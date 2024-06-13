@@ -189,7 +189,7 @@ podman run --gpus all --rm -it --ipc host \
   myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
 ```
 
-After you verified everything works on your machine, copy the code on the server and write a Slurm job script. **TODO: make sure to kill the container when the script is stopped by Slurm.**
+After you verified everything works on your machine, copy the code on the server and write a Slurm job script.
 
 ```bash
 #!/bin/bash
@@ -203,12 +203,34 @@ cd ~/myproject || exit
 buildah build -t myproject .
 
 export CONFIG=path/to/config> # for example `config/segsdet.yaml`
-podman run --gpus all --rm -it --ipc host --security-opts label=disable \
+
+# Notice there is no -it option
+podman run --gpus all --rm -it --ipc host \
   --mount type=bind,source=.,target=/app/ \
+  --mount type=bind,source=$(pwd)/data/mydataset,target=/app/data/mydataset \
   --mount type=bind,source=/dev/shm,target=/dev/shm \
   myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
 ```
 
 Then, you can queue the job using `sbatch job.sh` and see the queued jobs using `squeue`.
-
 For an easier experience, you can use [willGuimont/sjm](https://github.com/willGuimont/sjm).
+After you've verified this works, use the following code to kill the container when the slurm job stops.
+
+```bash
+# Notice the -d option to detach the process, and no -it option
+container_id=$(
+  podman run --gpus all --rm -d --ipc host \
+  --mount type=bind,source=.,target=/app/ \
+  --mount type=bind,source=/dev/shm,target=/dev/shm \
+  myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
+)
+
+stop_container() {
+  podman logs $container_id
+  podman container stop $container_id
+}
+
+trap stop_container EXIT
+echo "Container ID: $container_id"
+podman wait $container_id
+```
