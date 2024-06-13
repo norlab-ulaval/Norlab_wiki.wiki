@@ -19,8 +19,8 @@ Host marmotte-xavier
     Hostname 192.168.5.101
     User robot
 
-Host husky
-    Hostname 192.168.0.2
+Host husky-dell
+    Hostname 192.168.7.2
     User husky
 
 Host backpack
