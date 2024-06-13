@@ -190,6 +190,12 @@ podman run --gpus all --rm -it --ipc host \
 
 After you verified everything works on your machine, copy the code on the server and write a Slurm job script.
 
+**TODO** Must create the data mount point first.
+
+```
+podman run --gpus all --rm -it --ipc host  -v .:/app/:bind,rshared -v /home/wigum/Datasets/coco/:/app/coco:bind,rshared segdet:latest bash
+```
+
 ```bash
 #!/bin/bash
 #SBATCH --gres=gpu:1
