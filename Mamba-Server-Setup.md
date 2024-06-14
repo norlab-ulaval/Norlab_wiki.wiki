@@ -282,7 +282,7 @@ container_id=$(
   podman run --gpus all --rm -d --ipc host \
   -v .:/app/ \
   -v /app/data \
-  -v ~/Datasets/coco/:/app/data/coco \
+  -v ./data/coco/:/app/data/coco \
   -v /dev/shm:/dev/shm \
   myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
 )
