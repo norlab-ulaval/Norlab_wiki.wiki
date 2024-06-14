@@ -54,6 +54,12 @@ This guide's purpose is to give a quick overview of how to install everything re
     sudo dnf install cuda-toolkit
     ```
 
+    Select the default cuda version.
+    ```
+    sudo update-alternatives --display cuda
+    sudo update-alternatives --config cuda
+    ```
+
     Before rebooting update initial ramdisk.
     ```
     sudo dracut -f
