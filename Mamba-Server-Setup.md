@@ -222,6 +222,9 @@ As users do not have root access on the Mamba Server, every project should be ra
 First, on your host machine, write a `Dockerfile` to run your project inside a container.
 Then, build and test that everything works on your machine before testing it on the server.
 
+We recommend putting your data in a directory and to symlink it to the `data` folder of your project.
+We describe here how to add volumes to avoid copying the data in the container.
+
 ```bash
 # Build the image
 buildah build -t myproject .
@@ -231,18 +234,14 @@ export CONFIG=path/to/config> # for example `config/segsdet.yaml`
 export CUDA_VISIBLE_DEVICES=0 # or `0,1` for specific GPUs, will be automatically set by SLURM
 
 podman run --gpus all --rm -it --ipc host \
-  --mount type=bind,source=.,target=/app/ \
-  --mount type=bind,source=/dev/shm,target=/dev/shm \
+  -v .:/app/ \
+  -v /app/data \
+  -v ./data/coco/:/app/data/coco \
+  -v /dev/shm:/dev/shm \
   myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
 ```
 
 After you verified everything works on your machine, copy the code on the server and write a Slurm job script.
-
-**TODO** Must create the data mount point first.
-
-```
-podman run --gpus all --rm -it --ipc host  -v .:/app/:bind,rshared -v /home/wigum/Datasets/coco/:/app/coco:bind,rshared segdet:latest bash
-```
 
 ```bash
 #!/bin/bash
@@ -258,9 +257,11 @@ buildah build -t myproject .
 export CONFIG=path/to/config> # for example `config/segsdet.yaml`
 
 # Notice there is no -it option
-podman run --gpus all --rm -it --ipc host \
-  --mount type=bind,source=.,target=/app/ \
-  --mount type=bind,source=/dev/shm,target=/dev/shm \
+podman run --gpus all --rm --ipc host \
+  -v .:/app/ \
+  -v /app/data \
+  -v ./data/coco/:/app/data/coco \
+  -v /dev/shm:/dev/shm \
   myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
 ```
 
@@ -272,8 +273,10 @@ After you've verified this works, use the following code to kill the container w
 # Notice the -d option to detach the process, and no -it option
 container_id=$(
   podman run --gpus all --rm -d --ipc host \
-  --mount type=bind,source=.,target=/app/ \
-  --mount type=bind,source=/dev/shm,target=/dev/shm \
+  -v .:/app/ \
+  -v /app/data \
+  -v ~/Datasets/coco/:/app/data/coco \
+  -v /dev/shm:/dev/shm \
   myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
 )
 
