@@ -14,7 +14,6 @@ Diagram saved at : [Husky_network.drawio](https://github.com/norlab-ulaval/Norla
 ## Workspace
 ```
 .
-│
 ├── Desktop
 │   └── credentials.txt
 ├── libraries
@@ -45,7 +44,7 @@ Diagram saved at : [Husky_network.drawio](https://github.com/norlab-ulaval/Norla
          └── wiln
 ```
 
-
+Norlab robot is a general package that's shared between all robots using ROS in the Northern Robotics Laboratory: [norlab_robot](https://github.com/norlab-ulaval/norlab_robot).
 
 ***
 
