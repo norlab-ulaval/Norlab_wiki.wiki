@@ -13,7 +13,8 @@ This guide's purpose is to give a quick overview of how to install everything re
    sudo reboot now
    ```
 
-3. Install NVidia drivers via dnf module
+3. **Alternative** Install NVidia drivers via dnf module
+
     Links to official install procedure supported by NVidia:\
     [https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#fedora](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#fedora)
     ```
@@ -21,7 +22,7 @@ This guide's purpose is to give a quick overview of how to install everything re
     ```
     Replace `$distro` with the latest available version matching the server, currently `fedora39`.
 
-    Remark: often NVidia can be late by updating the version number of their repository. For example the current version of Fedora is 40 and the latest repo version is fedora39. Although the repository version is anterior, there will be no issue installing that version util a new on is made available available.
+    Remark: often NVidia can be late by updating the version number of their repository. For example the current version of Fedora is 40 and the latest repo version is fedora39. Although the repository version is anterior, there will be no issue installing that version until a new one is made available available.
     ```
     sudo dnf config-manager --add-repo https://developer.download.nvidia.com/compute/cuda/repos/fedora39/x86_64/cuda-fedora39.repo
     sudo dnf makecache
@@ -42,7 +43,7 @@ This guide's purpose is to give a quick overview of how to install everything re
     sudo dnf module install nvidia-driver:latest-dkms
     ```
 
-    Check that the dkms module is built successfuly for all active kernels.
+    Check that the dkms module is built successfuly for all installed kernels.
     ```
     $ sudo dkms status 
     nvidia/555.42.02, 6.8.10-300.fc40.x86_64, x86_64: installed
@@ -53,10 +54,10 @@ This guide's purpose is to give a quick overview of how to install everything re
     sudo dnf install cuda-toolkit
     ```
 
-    Before rebooting update initramdisk.
+    Before rebooting update initial ramdisk.
     ```
     sudo dracut -f
-    reboot
+    sudo reboot now
     ```
 
 3. Install Munge
