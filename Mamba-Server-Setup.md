@@ -304,3 +304,11 @@ Check these two lines in `/etc/ssh/sshd_config`
     ```
     sudo systemctl restart sshd
     ```
+    Make sure `xauth` is available on the server or install it
+    ```
+    sudo dnf install xorg-x11-xauth
+    ```
+    Next install basic utilities to test GLX and Vulkan capabilities on the server. We'll need them to benchmark the remote connection's performance.
+    ```
+    sudo dnf install glx-utils vulkan-tools
+    ``` 
