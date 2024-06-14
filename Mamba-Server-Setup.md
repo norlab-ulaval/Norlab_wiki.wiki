@@ -13,7 +13,7 @@ This guide's purpose is to give a quick overview of how to install everything re
    sudo reboot now
    ```
 
-3. **Alternative** Install NVidia drivers via dnf module
+2. **Alternative** Install NVidia drivers via dnf module
 
     Links to official install procedure supported by NVidia:\
     [https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#fedora](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#fedora)
@@ -60,11 +60,18 @@ This guide's purpose is to give a quick overview of how to install everything re
     sudo update-alternatives --config cuda
     ```
 
+    Make the driver persistent
+    ```
+    sudo systemctl enable nvidia-persistenced.service
+    sudo systemctl start nvidia-persistenced.service
+    ```
+
     Before rebooting update initial ramdisk.
     ```
     sudo dracut -f
     sudo reboot now
     ```
+
 
 3. Install Munge
 	```
