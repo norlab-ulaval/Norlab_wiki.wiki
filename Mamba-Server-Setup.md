@@ -42,6 +42,12 @@ This guide's purpose is to give a quick overview of how to install everything re
     sudo dnf module install nvidia-driver:latest-dkms
     ```
 
+    Check that the dkms module is built successfuly for all active kernels.
+    ```
+    $ sudo dkms status 
+    nvidia/555.42.02, 6.8.10-300.fc40.x86_64, x86_64: installed
+    ```
+
     Finally, proceed with the installation of the cuda toolkit 
     ```
     sudo dnf install cuda-toolkit
