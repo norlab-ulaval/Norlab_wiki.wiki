@@ -47,6 +47,12 @@ This guide's purpose is to give a quick overview of how to install everything re
     sudo dnf install cuda-toolkit
     ```
 
+    Before rebooting update initramdisk.
+    ```
+    sudo dracut -f
+    reboot
+    ```
+
 3. Install Munge
 	```
 	export MUNGEUSER=1111
