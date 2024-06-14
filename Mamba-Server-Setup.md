@@ -12,6 +12,17 @@ This guide's purpose is to give a quick overview of how to install everything re
    sudo dnf install xorg-x11-drv-nvidia-cuda -y
    sudo reboot now
    ```
+
+3. Install NVidia drivers via dnf module
+    Links to official install procedure supported by NVidia:\
+    [https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#fedora](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#fedora)
+    ```
+    sudo dnf config-manager --add-repo https://developer.download.nvidia.com/compute/cuda/repos/$distro/x86_64/cuda-$distro.repo
+    ```
+    Replace `$distro` with the latest available version matching the server, currently `fedora39`.
+
+    Remark: often NVidia can be late by updating the version number of their repository. For example the current version of Fedora is 40 and the latest repo version is fedora39. Although the repository version is anterior, there will be no issue installing that version util a new on is made available available.
+
 3. Install Munge
 	```
 	export MUNGEUSER=1111
