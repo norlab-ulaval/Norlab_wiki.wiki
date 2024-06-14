@@ -33,7 +33,7 @@ This guide's purpose is to give a quick overview of how to install everything re
     
     If a previously installed kernel via rpmfusion is installed, remove everything first.
     ```
-    sudo dnf autoremove akmod-nvidia xorg-x11-drv-nvidia-cuda
+    sudo dnf autoremove akmod-nvidia xorg-x11-drv-nvidia-*
     ```
 
     Then install the new drivers via its module.
