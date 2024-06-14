@@ -24,6 +24,16 @@ This guide's purpose is to give a quick overview of how to install everything re
     Remark: often NVidia can be late by updating the version number of their repository. For example the current version of Fedora is 40 and the latest repo version is fedora39. Although the repository version is anterior, there will be no issue installing that version util a new on is made available available.
     ```
     sudo dnf config-manager --add-repo https://developer.download.nvidia.com/compute/cuda/repos/fedora39/x86_64/cuda-fedora39.repo
+    sudo dnf makecache
+    ```
+    `cuda-fedora39-x86_64` should appear in the list of enabled repositories, along with an entry in `/etc/yum.repos.d/cuda-fedora39.repo`.
+
+    Next we install the nvidia driver and cuda toolkit via its now available module. Choose the appropriate version and between preferred closed or opensource module version. That will install a dkms driver that will be automatically updated with every kernel update.\
+   Choose between the latest version of the driver `latest-dkms` that will be updated with dnf update, of pin a specific version for example `555-dkms`. Do the same for cuda toolkit via the meta-package `cuda-toolkit` or target a specific verison of cuda.
+    ```
+    sudo dnf module list
+    sudo dnf module install nvidia-driver:latest-dkms
+    sudo dnf install cuda-toolkit
     ```
 
 3. Install Munge
