@@ -11,6 +11,42 @@ Currently the switch, with the camera connected to it is not plugged in !
 
 Diagram saved at : [Husky_network.drawio](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/Husky_network.drawio)
 
+## Workspace
+```
+.
+├── connection-docs.txt
+├── Desktop
+│   └── credentials.txt
+├── libraries
+│   ├── libnabo
+│   ├── libpointmatcher
+│   ├── norlab_controllers
+│   └── norlab_icp_mapper
+└── ros2_ws
+    ├── build
+    ├── install
+    ├── log
+    └── src
+         ├── audio_common
+         ├── drive
+         ├── husky
+         ├── imu_tools
+         ├── joint_speed_filter
+         ├── libpointmatcher_ros
+         ├── LSC16
+         ├── norlab_controllers_ros
+         ├── norlab_icp_mapper_ros
+         ├── norlab_imu_tools
+         ├── norlab_robot
+         ├── norlab_xsens_driver
+         ├── odom_to_pose_converter
+         ├── pointcloud_motion_deskew
+         ├── service_caller
+         └── wiln
+```
+
+
+
 ***
 
 # Sensors
