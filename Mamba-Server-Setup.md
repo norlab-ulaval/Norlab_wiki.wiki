@@ -363,4 +363,5 @@ Check these two lines in `/etc/ssh/sshd_config`
     ```
     vulkaninfo
     __VK_LAYER_NV_optimus=NVIDIA_only vkcube
+    __VK_LAYER_NV_optimus=non_NVIDIA_only vkcube
     ```
