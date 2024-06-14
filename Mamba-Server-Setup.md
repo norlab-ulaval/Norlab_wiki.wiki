@@ -362,6 +362,5 @@ Check these two lines in `/etc/ssh/sshd_config`
     For Vulkan aplications the process is similar
     ```
     vulkaninfo
-    __VK_LAYER_NV_optimus=NVIDIA_only vkcube
-    __VK_LAYER_NV_optimus=non_NVIDIA_only vkcube
+    VK_DRIVER_FILES="/usr/share/vulkan/icd.d/nvidia_icd.x86_64.json" vkcube
     ```
