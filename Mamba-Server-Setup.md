@@ -290,3 +290,17 @@ trap stop_container EXIT
 echo "Container ID: $container_id"
 podman wait $container_id
 ```
+# Remote connection
+
+1. SSH and X11 forwarding with GLX support
+
+    First make sure X11 forwarding is enabled server side.
+Check these two lines in `/etc/ssh/sshd_config`
+    ```
+    X11Forwarding yes
+    X11DisplayOffset 10
+    ```
+    If they were not, enable them and restart sshd
+    ```
+    sudo systemctl restart sshd
+    ```
