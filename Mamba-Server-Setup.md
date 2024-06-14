@@ -32,7 +32,12 @@ This guide's purpose is to give a quick overview of how to install everything re
    Choose between the latest version of the driver `latest-dkms` that will be updated with dnf update, of pin a specific version for example `555-dkms`. Do the same for cuda toolkit via the meta-package `cuda-toolkit` or target a specific verison of cuda.
     ```
     sudo dnf module list
-    sudo dnf module install nvidia-driver:latest-dkms
+    sudo dnf module install nvidia-driver:latest-dkms --allowerasing
+
+    ```
+    If a previously installed kernel via rpmfusion is installed, the options --allowerasing will take care of replacing conflicting packages
+
+    ```
     sudo dnf install cuda-toolkit
     ```
 
