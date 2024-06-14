@@ -321,6 +321,7 @@ Check these two lines in `/etc/ssh/sshd_config`
 
     Connect to the server from your client using ssh.\
     Use the options -X  or -Y to redirect X11 via the ssh tunnel. The redirection works despite the fact that the server is headless. But Xorg must be installed.\
+    The -X option will automatically update the DSIPLAY env variable.
     Note: the ip of the server is subject to change, make sure to have the last updated.
     ```
     ssh -X user@132.203.26.231
