@@ -14,7 +14,7 @@ Diagram saved at : [Husky_network.drawio](https://github.com/norlab-ulaval/Norla
 ## Workspace
 ```
 .
-├── connection-docs.txt
+│
 ├── Desktop
 │   └── credentials.txt
 ├── libraries
