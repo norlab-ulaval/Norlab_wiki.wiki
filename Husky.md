@@ -52,9 +52,9 @@ Norlab robot is a general package that's shared between all robots using ROS in 
 
  Sensor        | Brand           | Model           
  ------------- | --------------- | ---------------
- Lidar         | Leishen         | LS6             
- IMU           | Xsens           | MTI100          
- Camera (x6)   | Basler          | a2a1920-51gcpro
+ Lidar         | Leishen         | [LS-C16](https://www.leishenlidar.com/lidar-sensor-products/cx-series-surround-lidar/)             
+ IMU           | Xsens           | [MTI-100](https://www.movella.com/products/sensor-modules/xsens-mti-100-imu)          
+ Camera (x6)   | Basler          | [a2a1920-51gcpro](https://www.baslerweb.com/en/shop/a2a1920-51gcpro/)
  Microphone    | Audio-Technica  | [ATR4650-USB](https://www.audio-technica.com/fr-ca/atr4650-usb)
  Depth Camera  | Intel Realsense | [D435](https://store.intelrealsense.com/buy-intel-realsense-depth-camera-d435.html)
 
