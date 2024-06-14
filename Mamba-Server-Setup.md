@@ -61,7 +61,7 @@ This guide's purpose is to give a quick overview of how to install everything re
     ```
     Set nvcc and other utilities's PATH in\
     `bashrc` or `bash_profile` per user\
-    `/etc/environment` for all users
+    `/etc/environment` or `/etc/profile.d/cuda.sh` for all users
     ```
     export CUDACXX=/usr/local/cuda/bin/nvcc
     export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}
