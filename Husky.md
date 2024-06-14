@@ -1,6 +1,6 @@
 # Software
 
-- Computer: [Dell optiplex 3070 i7](https://www.pcliquidations.com/p143635-dell-optiplex-3070-micro?&gad_source=1&gclid=CjwKCAjw1K-zBhBIEiwAWeCOFw1kVj7JV-TT4eYnA2a6WGt8xvBf4rz1_fMHfZDJ_sYQCK-RYPWSRRoC20QQAvD_BwE).
+- Computer: [Dell OptiPlex 3070 i7](https://www.pcliquidations.com/p143635-dell-optiplex-3070-micro?&gad_source=1&gclid=CjwKCAjw1K-zBhBIEiwAWeCOFw1kVj7JV-TT4eYnA2a6WGt8xvBf4rz1_fMHfZDJ_sYQCK-RYPWSRRoC20QQAvD_BwE).
 - Switch: [Netgear GS308E](https://www.amazon.ca/Netgear-GS308E-100NAS-Gigabit-Ethernet-Managed/dp/B07PLFCQVK/ref=sr_1_6?dib=eyJ2IjoiMSJ9.AnqxZMNElwzLfJjnKSXKUUPSrqcmS9SMQI5ZZ76eDIEUmT_54LYElw-qiyswck69BpjXFAbZyk5R7qbiAubXP4ak3JXWGnlbttUpqcscgWQopk_nnPhMnWyp7cZT5WKw_n8BaNgNoRWr0ySYIrbt4JWHXkHWQOsF8evhC7DSxWvkz4XNlTG2TIzyBR8pe3gt2DaYefBjuEoc7N8VvfLckXPZp5iea6_nh6na3J1Ui5e8kNIctwD4_PrR-ZfN5loGhEgsuuW-c6q2sQ8hul-_fzWf6flcHKE1Eushhv6ARmQ.3dffxXcfZgWy8VQkWp88sNCtUouuWcnsHu9ln0BJTrI&dib_tag=se&hvadid=667095741103&hvdev=c&hvlocphy=9000264&hvnetw=g&hvqmt=e&hvrand=4022682840498774955&hvtargid=kwd-456103505461&hydadcr=23341_13656906&keywords=netgear+gs308e&qid=1718371987&sr=8-6)
 
 ## Network
