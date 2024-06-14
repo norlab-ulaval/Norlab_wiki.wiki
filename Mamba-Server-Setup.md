@@ -316,7 +316,7 @@ Check these two lines in `/etc/ssh/sshd_config`
     If you encounter problems, make sure on the client-side the server is allowed to display.\
     Make sure the ip of the server is valid. + to add - to remove from the trusted list.
     ```
-    xhost + 132.203.26.231 > /dev/null
+    xhost + 132.203.26.231
     ```
 
     Connect to the server from your client using ssh.\
