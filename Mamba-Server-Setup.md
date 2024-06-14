@@ -22,6 +22,9 @@ This guide's purpose is to give a quick overview of how to install everything re
     Replace `$distro` with the latest available version matching the server, currently `fedora39`.
 
     Remark: often NVidia can be late by updating the version number of their repository. For example the current version of Fedora is 40 and the latest repo version is fedora39. Although the repository version is anterior, there will be no issue installing that version util a new on is made available available.
+    ```
+    sudo dnf config-manager --add-repo https://developer.download.nvidia.com/compute/cuda/repos/fedora39/x86_64/cuda-fedora39.repo
+    ```
 
 3. Install Munge
 	```
