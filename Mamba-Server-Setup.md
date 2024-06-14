@@ -311,4 +311,55 @@ Check these two lines in `/etc/ssh/sshd_config`
     Next install basic utilities to test GLX and Vulkan capabilities on the server. We'll need them to benchmark the remote connection's performance.
     ```
     sudo dnf install glx-utils vulkan-tools
-    ``` 
+    ```
+
+    If you encounter problems, make sure on the client-side the server is allowed to display.\
+    Make sure the ip of the server is valid. + to add - to remove from the trusted list.
+    ```
+    xhost + 132.203.26.231 > /dev/null
+    ```
+
+    Connect to the server from your client using ssh.\
+    Use the options -X  or -Y to redirect X11 via the ssh tunnel. The redirection works despite the fact that the server is headless. But Xorg must be installed.\
+    Note: the ip of the server is subject to change, make sure to have the last updated.
+    ```
+    ssh -X user@132.203.26.231
+    ```
+ 
+    Test that X redirection is working by executing a simple X graphical application.
+    ```
+    $ xterm
+    ```
+
+    Test GLX support with `glxinfo`
+    ```
+    glxinfo
+    ```
+
+    Test what GLX implementation is used by default
+    ```
+    $ glxinfo | grep -i vendor
+    server glx vendor string: SGI
+    client glx vendor string: Mesa Project and SGI
+        Vendor: Mesa (0xffffffff)
+    OpenGL vendor string: Mesa
+    ```
+
+    Check both NVidia and Mesa implementations work for GLX passthrough.
+    ```
+    __GLX_VENDOR_LIBRARY_NAME=nvidia glxinfo | grep -i vendor
+    __GLX_VENDOR_LIBRARY_NAME=mesa glxinfo | grep -i vendor
+    ```
+    
+    Choose the best implementation between Nvidia and Mesa.\
+    On Nvidia GPUs NVidia's implementation gives the best results.
+    ```
+    export __GLX_VENDOR_LIBRARY_NAME=nvidia
+    glxgears
+    ```
+
+    For Vulkan aplications the process is similar
+    ```
+    vulkaninfo
+    __VK_LAYER_NV_optimus=NVIDIA_only vkcube
+    ```
