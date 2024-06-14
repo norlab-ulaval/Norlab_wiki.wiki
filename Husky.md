@@ -1,6 +1,31 @@
-# Add any interesting information about the Husky that could help others students !
+# Software
 
-# Motion platform
+- Computer: [Dell optiplex 3070 i7](https://www.pcliquidations.com/p143635-dell-optiplex-3070-micro?&gad_source=1&gclid=CjwKCAjw1K-zBhBIEiwAWeCOFw1kVj7JV-TT4eYnA2a6WGt8xvBf4rz1_fMHfZDJ_sYQCK-RYPWSRRoC20QQAvD_BwE).
+- Switch: [Netgear GS308E](https://www.amazon.ca/Netgear-GS308E-100NAS-Gigabit-Ethernet-Managed/dp/B07PLFCQVK/ref=sr_1_6?dib=eyJ2IjoiMSJ9.AnqxZMNElwzLfJjnKSXKUUPSrqcmS9SMQI5ZZ76eDIEUmT_54LYElw-qiyswck69BpjXFAbZyk5R7qbiAubXP4ak3JXWGnlbttUpqcscgWQopk_nnPhMnWyp7cZT5WKw_n8BaNgNoRWr0ySYIrbt4JWHXkHWQOsF8evhC7DSxWvkz4XNlTG2TIzyBR8pe3gt2DaYefBjuEoc7N8VvfLckXPZp5iea6_nh6na3J1Ui5e8kNIctwD4_PrR-ZfN5loGhEgsuuW-c6q2sQ8hul-_fzWf6flcHKE1Eushhv6ARmQ.3dffxXcfZgWy8VQkWp88sNCtUouuWcnsHu9ln0BJTrI&dib_tag=se&hvadid=667095741103&hvdev=c&hvlocphy=9000264&hvnetw=g&hvqmt=e&hvrand=4022682840498774955&hvtargid=kwd-456103505461&hydadcr=23341_13656906&keywords=netgear+gs308e&qid=1718371987&sr=8-6)
+
+## Network
+
+<img src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/76a89097-d82a-42f9-93ba-485cbc3f821b" alt="Husky Network"  width="600"/>
+
+Currently the switch, with the camera connected to it is not plugged in !
+
+Diagram saved at : [Husky_network.drawio](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/Husky_network.drawio)
+
+***
+
+# Sensors
+
+ Sensor        | Brand           | Model           
+ ------------- | --------------- | ---------------
+ Lidar         | Leishen         | LS6             
+ IMU           | Xsens           | MTI100          
+ Camera (x6)   | Basler          | a2a1920-51gcpro
+ Microphone    | Audio-Technica  | [ATR4650-USB](https://www.audio-technica.com/fr-ca/atr4650-usb)
+
+
+***
+
+# Mechanical
 
 ## Motors
 
@@ -17,14 +42,11 @@ These encoders have the reference [US Digital E2-1024-375-IE-D-G-B](https://www.
 
 The Husky is equipped two [MDL-BDC24](https://www.digikey.ca/en/products/detail/texas-instruments/MDL-BDC24/2184732) motor drivers in a controller / device configuration. Communication between both drivers is done through a CAN bus (120 ohm resistors are plugged on each side), while communication with the main onboard computer is done through a serial port.
 
-# Mechanical Details 
+***
+
+## Mechanical Details 
 
 * `Baseline: 0.55 m`
 * `Wheel radius: 0.165 m`
 
-# Software
-
-## Computer
-
-Powered by [Dell optiplex 3070 i7](https://www.pcliquidations.com/p143635-dell-optiplex-3070-micro?&gad_source=1&gclid=CjwKCAjw1K-zBhBIEiwAWeCOFw1kVj7JV-TT4eYnA2a6WGt8xvBf4rz1_fMHfZDJ_sYQCK-RYPWSRRoC20QQAvD_BwE).
-
+***
