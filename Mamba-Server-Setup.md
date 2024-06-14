@@ -159,6 +159,7 @@ This guide's purpose is to give a quick overview of how to install everything re
        # Enable it with
        autoconnect=true
        ```
+20. Install a docker version that supports buildx plugin: [Install docker on fedora](https://docs.docker.com/engine/install/fedora/)
 
 # Add a new user
 
