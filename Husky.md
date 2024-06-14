@@ -56,7 +56,7 @@ Norlab robot is a general package that's shared between all robots using ROS in 
  IMU           | Xsens           | MTI100          
  Camera (x6)   | Basler          | a2a1920-51gcpro
  Microphone    | Audio-Technica  | [ATR4650-USB](https://www.audio-technica.com/fr-ca/atr4650-usb)
-
+ Depth Camera  | Intel Realsense | [D435](https://store.intelrealsense.com/buy-intel-realsense-depth-camera-d435.html)
 
 ***
 
