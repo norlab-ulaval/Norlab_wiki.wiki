@@ -80,6 +80,7 @@
 * [[Installing ParaView | Installing ParaView (Ubuntu)]]
 * [[Installing Mendeley Reference Manager | Installing Mendeley Reference Manager (Ubuntu)]]
 * [[Installing MT Manager (Ubuntu 22.04)]]
+* [[Setup a VLAN on a Linux network interface]]
 
 ## Docker (work in progress)
 
