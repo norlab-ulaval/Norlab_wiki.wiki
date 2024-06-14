@@ -30,13 +30,19 @@ This guide's purpose is to give a quick overview of how to install everything re
 
     Next we install the nvidia driver and cuda toolkit via its now available module. Choose the appropriate version and between preferred closed or opensource module version. That will install a dkms driver that will be automatically updated with every kernel update.\
    Choose between the latest version of the driver `latest-dkms` that will be updated with dnf update, of pin a specific version for example `555-dkms`. Do the same for cuda toolkit via the meta-package `cuda-toolkit` or target a specific verison of cuda.
+    
+    If a previously installed kernel via rpmfusion is installed, remove everything first.
+    ```
+    sudo dnf autoremove akmod-nvidia xorg-x11-drv-nvidia-cuda
+    ```
+
+    Then install the new drivers via its module.
     ```
     sudo dnf module list
-    sudo dnf module install nvidia-driver:latest-dkms --allowerasing
-
+    sudo dnf module install nvidia-driver:latest-dkms
     ```
-    If a previously installed kernel via rpmfusion is installed, the options --allowerasing will take care of replacing conflicting packages
 
+    Finally, proceed with the installation of the cuda toolkit 
     ```
     sudo dnf install cuda-toolkit
     ```
