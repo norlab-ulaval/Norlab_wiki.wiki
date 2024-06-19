@@ -30,6 +30,8 @@ To add ssh keys, you must contact Valeria's support.
 
 ## Upload data
 
+**You can read [Tutorial: Upload a dataset to VALERIA](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial%3A-Upload-a-dataset-to-VALERIA) for a more up to date guide on uploading data to VALERIA.**
+
 Read [Résumé des caractéristiques du stockage Lustre et Objet (s3) de VALERIA](https://doc.s3.valeria.science/fr/stockage/general.html#resume-des-caracteristiques-du-stockage-lustre-et-objet-s3-de-valeria) to find what storage is the most adapted for your use case.
 
 **We recommend to use Globus, and to store datasets in `projects/ul-val-prj-def-phgig4/`**.
