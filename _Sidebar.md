@@ -18,7 +18,7 @@
 * [[Warthog Teach and Repeat (ROS2)]]
 * [[Time Synchronization]]
 * [[Deployment of Robotic Total Stations (RTS)]]
-* [[GPS Processing | Tutorial: GPS Processing]]
+* [[Deployment of GPS]]
 
 ## Templates
 
