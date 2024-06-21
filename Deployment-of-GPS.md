@@ -17,5 +17,6 @@ And if you are using it on battery it should use the USB port.
 ### 4. Record data
 
 To record the data in ROS2, we currently use the package[NMEA ROS2 Driver](https://github.com/orascheg/ros2GPSx/tree/main).
+
 If you are using it as a device standalone, then use the antenna pannel ```http://192.168.42.1/```.
 
