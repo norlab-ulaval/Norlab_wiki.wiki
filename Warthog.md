@@ -28,6 +28,9 @@ The 2TB SSD model is _Innodisk DEM28-02TDD1EWAQF-W56._ Write and read speed are 
 * The installation was made following these [setup scripts](https://github.com/norlab-ulaval/warthog_orin_setup_scripts).
 * The GPIO pinout can be found [here](https://jetsonhacks.com/nvidia-jetson-agx-orin-gpio-header-pinout/). There a confusion in the I2C bus naming convention. SCK/SCL pin corresponds to I2C5_CLK and the SDI/SDA to I2C5_DAT.
 
+# Router
+The router's model is RouterBOARD 962UiGS-5HacT2HnT, equipped with 5 1 Gb/s ports. [Specifications](https://mikrotik.com/product/RB962UiGS-5HacT2HnT#fndtn-specifications)
+
 # Batteries
 
 A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries. 
