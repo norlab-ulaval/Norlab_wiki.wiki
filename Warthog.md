@@ -12,7 +12,7 @@ Per-point PoE can be deactivated in bios.
 * Ethernet port connected to the lidar: enp1s0f3 IP address: 192.168.1.102 (2nd lowest port on the COM ports side)
 * Ethernet port connected to the radar: enp1s0f0 IP address: 192.168.4.10 (2nd highest port on the COM ports side)
 * Ethernet port connected to the ls128s1: enp1s0f2 IP address: 192.168.1.103 (highest port on the COM ports side)
-* Ethernet port connected to the rear (Basler) camera: enp7s0 IP address: 192.168.7.2 (3rd highest port on the USB ports side) with deactivated PoE
+* Ethernet port connected to the rear (Basler) camera: enp7s0 IP address: 192.168.7.2 (3rd highest port on the USB ports side) with deactivated PoE. Cable speed (tested) 1 Gb/s.
 
 The computer has hardware support for [PTP](https://networklessons.com/cisco/ccnp-encor-350-401/introduction-to-precision-time-protocol-ptp).
 
