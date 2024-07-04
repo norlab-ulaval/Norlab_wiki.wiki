@@ -1,3 +1,8 @@
+This tutorial is not up to date with the recent changes in the mapper. Refer to the ROS 2 version of the mapping guide instead:
+https://norlab-icp-mapper.readthedocs.io/en/latest/UsingInRos/#__tabbed_2_2
+
+---
+
 This tutorial was created by [Simon-Pierre Deschênes](https://norlab.ulaval.ca/people/sp_deschenes/) (Thanks :tada:).
 Note that a newer, ROS 2 version of this tutorial exists. You can find it [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorials:-3D-Mapping-(ros2)).
 
