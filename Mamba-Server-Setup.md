@@ -254,7 +254,7 @@ We describe here how to add volumes to avoid copying the data in the container.
 
 ```bash
 # Build the image
-buildah build -t myproject .
+buildah build --layers -t myproject .
 
 # Run docker image
 export CONFIG=path/to/config> # for example `config/segsdet.yaml`
@@ -279,7 +279,7 @@ After you verified everything works on your machine, copy the code on the server
 #SBATCH --output=%x-%j.out
 
 cd ~/myproject || exit
-buildah build -t myproject .
+buildah build --layers -t myproject .
 
 export CONFIG=path/to/config> # for example `config/segsdet.yaml`
 
