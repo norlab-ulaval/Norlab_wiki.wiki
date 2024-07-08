@@ -236,6 +236,12 @@ sudo useradd -c 'Full name' -m <username> -G docker
 sudo passwd <username>
 ```
 
+We also recommend setting the following env variable in their `.bashrc`:
+
+```bash
+export SQUEUE_FORMAT="%.18i %.9P %.25j %.8u %.2t %.10M %.6D %.20e %b %.8c"
+```
+
 # Running jobs
 
 As users do not have root access on the Mamba Server, every project should be ran in a container. We recommend using [podman](https://podman.io/).
@@ -310,6 +316,19 @@ trap stop_container EXIT
 echo "Container ID: $container_id"
 podman wait $container_id
 ```
+
+You can then run the job using:
+
+```bash
+sbatch job.sh
+```
+
+And see the running jobs using:
+
+```bash
+squeue
+```
+
 # Remote connection
 
 1. SSH and X11 forwarding with GLX support
