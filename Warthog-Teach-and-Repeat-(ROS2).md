@@ -40,6 +40,7 @@ ws://warthog-high-level:8765
 ```
 scp warthog-high-level:/home/robot/Warthog_TnR_Foxglove.json <your_local_path>
 ```
+You can also download the [new layout](https://github.com/norlab-ulaval/wiln/blob/ec15590aabcce1bad8e8adae973c2cd4b8bb3220/Warthog_TnR_Foxglove.json) that adds button for the different actions inside the T&R.
 
 ## Teach 
 Run the topic list for auto-complete : 
