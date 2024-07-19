@@ -19,3 +19,6 @@ Placing the right gps at the right place is also important because the code use 
 
 # Charging the gps
 It's  important to notice that the rs 232 cable do not charge the gps. If the source was big enough it could be possible but the COM port on the warthog pc dont output enough voltage. To charge the gps, use usb cable connected to an external source.
+
+# Understanding the code 
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph.png)
