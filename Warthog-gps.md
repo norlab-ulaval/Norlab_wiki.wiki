@@ -33,7 +33,9 @@ The gpsx package is composed of gps_node, which is used to read the data from on
 ![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph.png)
 
 # Configuration
-To change the configuration of a gps you connect with the browser or using the emlid flow app on your phone.
+To change the configuration of a gps you can connect with the browser or using the emlid flow app on your phone.
+
+***
 
 Connect to the gps network, the password is "clearpath"
 
@@ -41,4 +43,7 @@ If you are using the browser enter the ip address on your browser "http://192.16
 
 If you are using the emlid flow app just select the gps in the app
 
+***
 
+To get data from a usb connection change position 1 in serial from UART or RS-232 to USB
+If you have some problem with the usb port showing, try changing the base setting to NTRIP local
