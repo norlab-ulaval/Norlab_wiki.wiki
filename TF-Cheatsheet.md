@@ -1,3 +1,5 @@
+**Basics:** When you want to define the transformation ($_{p}^{c}{T}$), i.e. from the parent's reference frame to the child's reference frame, ask yourself the inverse question: Where is the parent's origin in the child's reference frame. 
+
 **Colors:** Usually, when visualizing TFs, the X-axis is red, the Y-axis is green and the Z-axis is blue.
 
 **URDF:** In a URDF, a joint defines the relationship between two links. We define the pose of the child frame, in the parent frame, which corresponds to the transform from child to parent ($_{c}^{p}{T}$). Rotations are defined as intrinsic euler angles, and are applied in the order 'xyz'.
