@@ -1,8 +1,8 @@
 **Colors:** Usually, when visualizing TFs, the X-axis is red, the Y-axis is green and the Z-axis is blue.
 
-**URDF:** In a URDF, a joint defines the relationship between two links. We define the pose of the child frame, in the parent frame, which corresponds to the transform from child to parent. Rotations are defined as intrinsic euler angles, and are applied in the order 'xyz'.
+**URDF:** In a URDF, a joint defines the relationship between two links. We define the pose of the child frame, in the parent frame, which corresponds to the transform from child to parent ($_{c}^{p}{T}$). Rotations are defined as intrinsic euler angles, and are applied in the order 'xyz'.
 
-**RViz:** In RViz, joints are represented as arrows and diplayed between reference frames, showing the relation from child to parent (in URDF).
+**RViz:** In RViz, joints are represented as arrows and diplayed between reference frames, showing the relation from child to parent in URDF ($_{c}^{p}{T}$).
 
 **Cameras/OpenCV:** Camera frames are defined differently from the usual convention, with the Z-axis going out of the camera, the Y-axis pointing downward and the X-axis pointing to the right. OpenCV's methods follow this convention, although indexing images directly reverses the x and y, because of the numpy standard (row, column). 
 
