@@ -1,4 +1,4 @@
-**Convention**: Rigid transformations always follow the right-hand rule when defining reference frames. When representing the 'base_link' of a robot, we generally follow a X-forward, Y-Left, X-Up convention. 
+**Convention**: Rigid transformations always follow the right-hand rule when defining reference frames. When representing the `base_link` of a robot, we generally follow a X-forward, Y-Left, X-Up convention. 
 
 **Basics:** When you want to define the transformation ($_{p}^{c}{T}$), i.e. from the parent's reference frame to the child's reference frame, ask yourself the inverse question: Where is the parent's origin in the child's reference frame. 
 
