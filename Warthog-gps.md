@@ -12,3 +12,5 @@ There is three gps on the warthog, two emlid reach rs+ and one emlid reach rs. E
 * C959 ----> COM3 ----> dev/ttyS2
 
 **IMPORTANT** you will see that if you plug and unplug the cable nothing will change in the dev/ directory. Its normal, the COM port are always linked to the same tty wich is always there, it also mean that no udev rules are needed.
+
+Placing the right gps at the right place is also important because the code use the position relative to each gps to compute the pose later. Below is a plan showing where to put the gps.
