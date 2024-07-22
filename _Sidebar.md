@@ -18,8 +18,8 @@
 * [[Warthog Teach and Repeat (ROS2)]]
 * [[Time Synchronization]]
 * [[Deployment of Robotic Total Stations (RTS)]]
-* [[Deployment of GPS Backpack]]
-* [Warthog Gps](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-gps)
+* [Deployment of the backpack GPS](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Deployment-of-the-backpack-GPS)
+* [Using the Warthog Gps](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-gps)
 
 ## Templates
 
