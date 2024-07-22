@@ -50,3 +50,5 @@ If you have some problem with the usb port showing, try changing the base settin
 
 This is the configuration of the gps when connected to the warthog with RS-232 cable
 ![image](https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/939c0f14-6039-466d-a6c0-1c7518790c2e)
+
+
