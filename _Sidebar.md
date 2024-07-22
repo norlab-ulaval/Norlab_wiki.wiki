@@ -19,6 +19,7 @@
 * [[Time Synchronization]]
 * [[Deployment of Robotic Total Stations (RTS)]]
 * [[Deployment of GPS]]
+* [[Warthog_gps]]
 
 ## Templates
 
