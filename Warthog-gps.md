@@ -47,3 +47,6 @@ If you are using the emlid flow app just select the gps in the app
 
 To get data from a usb connection change position 1 in serial from UART or RS-232 to USB
 If you have some problem with the usb port showing, try changing the base setting to NTRIP local
+
+
+![image](https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/939c0f14-6039-466d-a6c0-1c7518790c2e)
