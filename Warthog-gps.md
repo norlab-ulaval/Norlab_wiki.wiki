@@ -23,7 +23,7 @@ It's  important to notice that the rs 232 cable do not charge the gps. If the so
 # Code description
 The two package used are:
 
-* gpsx (inside ros2Gpsx)
+* gpsx https://github.com/norlab-ulaval/ros2GPSx/tree/warthog_gps
 
 * norlab_gps_compute
 
