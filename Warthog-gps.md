@@ -23,9 +23,9 @@ It's  important to notice that the rs 232 cable do not charge the gps. If the so
 # Code description
 The two package used are:
 
-* gpsx https://github.com/norlab-ulaval/ros2GPSx/tree/warthog_gps
+* [gpsx](https://github.com/norlab-ulaval/ros2GPSx/tree/warthog_gps) to read data from the gps
 
-* norlab_gps_compute
+* [norlab_gps_compute](https://github.com/norlab-ulaval/norlab_gps_compute) to compute the data
 
 The gpsx package is composed of gps_node, which is used to read the data from one gps and send a Gpsx message to a topic. Inside gpsx, there is a launch file emlid.launch.py used to launch everything. First of all it read the data and send it to one topic for each gps. Basicaly it launch gps_node three time and rename it and the topic linked with the name of its gps. The coordinates_converter node subscribe to those topic and convert it to epsg 2949 for x and y and z to epsg 2955 (this is a fix since epsg 2949 have no z and epsg 2955 is very close to epsg 2949). Then the coordinates_converter node publish the the value in one topic for each gps. A node named pose_compuse subscribe to those topic and, using the urdf data in tf_static, it compute the pose and publish it to warthog_gps. (not working)
 
