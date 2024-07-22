@@ -49,6 +49,6 @@ To get data from a usb connection change position 1 in serial from UART or RS-23
 If you have some problem with the usb port showing, try changing the base setting to NTRIP local
 
 This is the configuration of the gps when connected to the warthog with RS-232 cable
-https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/setup_reach.png
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/setup_reach.png)
 
 
