@@ -32,9 +32,6 @@ The two packages used are:
 
 The gpsx package is composed of gps_node, which is used to read the data from one gps and send a Gpsx message to a topic. Inside gpsx, there is a launch file emlid.launch.py used to launch everything. First of all it read the data and sends it to one topic for each gps. Basicaly it launches gps_node three times and renames it and the topic linked with the name of its gps. The coordinates_converter node subscribes to those topic and convert it to EPSG 2949 for x and y and z to EPSG 2955 (this is a fix since EPSG 2949 have no z and EPSG 2955 is very close to EPSG 2949). Then the coordinates_converter node publishes the value in one topic for each gps.
 
- A node named pose_compute subscribes to those topic and, using the urdf data in tf_static, it compute the pose and publishes it to warthog_gps. (not working)
-
-
 ![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph_position_gps.png)
 
 # Configuration
@@ -56,4 +53,7 @@ If you have some problem with the usb port showing, try changing the base settin
 This is the configuration of the gps when connected to the warthog with RS-232 cable
 ![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/setup_reach.png)
 
+# Work in progress
+A node named pose_compute subscribes to those topic and, using the urdf data in tf_static, it compute the pose and publishes it to warthog_gps. (not working)
 
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph_wip_gps.png)
