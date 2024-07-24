@@ -18,7 +18,7 @@ Here is a picture of the COM ports position, for more info on the warthog comput
 
 Placing the right gps at the right place is also important because the code uses the position relative to each gps to compute the pose later. Below is a plan showing where to put the gps.
 
-![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/plan_gps_warthog.png)
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/plan_gps_with_pos.png)
 
 # Charging the gps
 It's  important to notice that the rs 232 cable does not charge the gps. If the source was big enough it could be possible but the COM port on the warthog pc doesn't output enough voltage. To charge the gps, use usb cable connected to an external source.
