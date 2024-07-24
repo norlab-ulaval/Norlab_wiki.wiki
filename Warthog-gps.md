@@ -11,6 +11,9 @@ There are three gps on the warthog, two Emlid reach rs+ and one Emlid reach rs. 
 
 * C959 ----> COM3 ----> dev/ttyS2
 
+Here is a picture of the COM ports position, for more info on the warthog computer go there [nuvo-9000-user-manual](https://neousys-web-bucket.s3.us-west-1.amazonaws.com/manual/nuvo-9000-user-manual_v1-4.pdf)
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/com_port_warthog.png)
+
 **IMPORTANT** you will see that if you plug and unplug the cable, nothing will change in the dev/ directory. It's normal, the COM ports are always linked to the same tty wich is always there, it also means that no udev rules are needed.
 
 Placing the right gps at the right place is also important because the code uses the position relative to each gps to compute the pose later. Below is a plan showing where to put the gps.
