@@ -35,7 +35,7 @@ The gpsx package is composed of gps_node, which is used to read the data from on
  A node named pose_compute subscribes to those topic and, using the urdf data in tf_static, it compute the pose and publishes it to warthog_gps. (not working)
 
 
-![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph_gps_position.png)
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph_gps_postion.png)
 
 # Configuration
 To change the configuration of a gps you can connect with the browser or using the Emlid flow app on your phone.
