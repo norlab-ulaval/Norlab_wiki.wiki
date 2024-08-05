@@ -53,24 +53,27 @@ If you have some problem with the usb port showing, try changing the base settin
 This is the configuration of the gps when connected to the warthog with RS-232 cable
 ![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/setup_reach.png)
 
+***
+
 # Time synchronization
 Synchronizing the system clock with the gps clock.
 - **Make sure that there is no instance of gpsd running already**
   
- sudo systemctl stop gpsd.socket
+    sudo systemctl stop gpsd.socket
 
 - **Synch the clocks**
 
- sudo systemctl start gpsd
+    sudo systemctl start gpsd
 
--**Update de clock**
+- **Update de clock**
 
-sudo systemctl restart ntpsec
-
-you can use the "timedatectl" command to see if it worked. It should say that the clock is synch
+    sudo systemctl restart ntpsec
 
 
- For more info click [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/Pulse%20Per%20Second%20(PPS).pdf)
+You can use the "timedatectl" command to see if it worked. It should say that the clock is synch.
+For more info click [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/Pulse%20Per%20Second%20(PPS).pdf)
+
+***
 
 # Work in progress
 A node named pose_compute subscribes to those topic and, using the urdf data in tf_static, it compute the pose and publishes it to warthog_gps. (not working)
