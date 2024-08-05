@@ -56,7 +56,9 @@ This is the configuration of the gps when connected to the warthog with RS-232 c
 ***
 
 # Time synchronization
+
 Synchronizing the system clock with the gps clock.
+
 - **Make sure that there is no instance of gpsd running already**
   
     sudo systemctl stop gpsd.socket
