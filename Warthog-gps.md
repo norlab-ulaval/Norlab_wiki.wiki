@@ -83,7 +83,7 @@ You can use the "timedatectl" command to see if it worked. It should say that th
 The base cable that came with the gps only had pin 1, 6 and 7 connected on both side. We add to connect the pin 5 on both side to be able to do the time synchronization. At the moment there is only the cable that we modified that allow pps. 
 
 
-For more info click [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/PPS)
+**For more info on how to configure the time synchronization click** [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/PPS)
 
 ***
 
