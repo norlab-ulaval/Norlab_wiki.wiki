@@ -242,6 +242,14 @@ We also recommend setting the following env variable in their `.bashrc`:
 export SQUEUE_FORMAT="%.18i %.9P %.25j %.8u %.2t %.10M %.6D %.20e %b %.8c"
 ```
 
+21. Cronjob to clean podman cache
+
+Add the following cronjob to `sudo crontab -u root -e`:
+
+```bash
+cat /etc/passwd | grep /bin/bash | awk -F: '{ print $1}' | while read user; do echo "Processing user $user..." && sudo -u $user -H bash -c "cd && podman system prune -af"; done
+```
+
 # Running jobs
 
 As users do not have root access on the Mamba Server, every project should be ran in a container. We recommend using [podman](https://podman.io/).
