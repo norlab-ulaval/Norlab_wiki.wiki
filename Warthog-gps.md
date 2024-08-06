@@ -81,7 +81,7 @@ You can use the "timedatectl" command to see if it worked. It should say that th
 The base cable that came with the gps only had 
 
 
-For more info click [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/Pulse%20Per%20Second%20(PPS).pdf)
+For more info click [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/PPS)
 
 ***
 
