@@ -69,7 +69,7 @@ Synchronizing the system clock with the gps clock.
 
     sudo systemctl start gpsd
 
-- **Update de clock**
+- **Update the clock**
 
     sudo systemctl restart ntpsec
 
