@@ -63,18 +63,24 @@ Synchronizing the system clock with the gps clock.
 
 - **Make sure that there is no instance of gpsd running already**
   
-    sudo systemctl stop gpsd.socket
+    `sudo systemctl stop gpsd.socket`
 
 - **Synch the clocks**
 
-    sudo systemctl start gpsd
+    `sudo systemctl start gpsd`
 
 - **Update the clock**
 
-    sudo systemctl restart ntpsec
+    `sudo systemctl restart ntpsec`
 
 
 You can use the "timedatectl" command to see if it worked. It should say that the clock is synch.
+
+## Wire
+
+The base cable that came with the gps only had 
+
+
 For more info click [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/Pulse%20Per%20Second%20(PPS).pdf)
 
 ***
