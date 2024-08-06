@@ -21,7 +21,7 @@ Placing the right gps at the right place is also important because the code uses
 ![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/plan_gps_with_pos.png)
 
 # Charging the gps
-It's  important to notice that the rs 232 cable does not charge the gps. If the source was big enough it could be possible but the COM port on the warthog pc doesn't output enough voltage. To charge the gps, use usb cable connected to an external source.
+It's  important to notice that the rs 232 cable does not charge the gps. Hopefully new cable are coming that possibly would allow that. At the moment you have to charge the gps with usb cable.
 
 # Code description
 The two packages used are:
@@ -77,8 +77,10 @@ Synchronizing the system clock with the gps clock.
 You can use the "timedatectl" command to see if it worked. It should say that the clock is synch.
 
 ## Wire
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/DB9F-1.png)
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/cable_emlid.png)
 
-The base cable that came with the gps only had 
+The base cable that came with the gps only had pin 1, 6 and 7 connected on both side. We add to connect the pin 5 on both side to be able to do the time synchronization. At the moment there is only the cable that we modified that allow pps. 
 
 
 For more info click [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/PPS)
