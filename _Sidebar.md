@@ -19,7 +19,7 @@
 * [[Time Synchronization]]
 * [[Deployment of Robotic Total Stations (RTS)]]
 * [Deployment of the backpack GPS](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Deployment-of--the-backpack-GPS)
-* [Warthog GPS](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-gps)
+* [[Warthog Emlid GPS]]
 
 ## Templates
 
