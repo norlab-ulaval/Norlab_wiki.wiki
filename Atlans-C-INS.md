@@ -11,11 +11,11 @@ or use:
 ros2 topic echo /benchmark_atlansc/diagnostics
 ```
 
-3. Make sure the external sensors GPS box is `ON`
-
-4. If you are using `NTRIP corrections` enable it by connecting to the Septentrio GPS:<br/>
+3. If you are using `NTRIP corrections` enable it by connecting to the Septentrio GPS:<br/>
 [192.168.0.6](http://192.168.0.6) <br/>
 &nbsp; ↳ corrections
+
+4. Make sure the external sensors GPS box is `ON`
 
 5. Initialisation phase: Drive the robot (idealy in 8 shapes) and wait for the alignement to be `fine alignment` or `optimal alignment` if you are using `NTRIP corrections`.
 
