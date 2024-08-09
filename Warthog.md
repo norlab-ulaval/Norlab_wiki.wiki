@@ -4,6 +4,8 @@
 
 # Computer
 
+## High-level
+
 The high-level computer is a Neousys NUVO-9006DE-POE ([Link](https://www.neousys-tech.com/en/product/processor/intel-ipc/intel-12th-gen-core/nuvo-9000-intel-12th-gen-rugged-embedded-computer))([User Guide](https://www.neousys-tech.com/en/support-service/resources/category/448-nuvo-9000-manual?download=1795:manual)).
 To access the bios, press F2 when the computer is booting.
 Four ethernet ports on the USB ports side support PoE.
@@ -20,11 +22,14 @@ The 2TB SSD model is _Innodisk DEM28-02TDD1EWAQF-W56._ Write and read speed are 
 
 > The old computer model was AIV-Q170V1FLS-OBD ([Link](https://www.landitec.com/products/in-vehicle-computer/aiv-q170v1fl-detail/))([User Guide](https://www.acrosser.com/Download/Q170V1FL-S610-100-004-UsersManual.pdf))
 
+## Low-level
+
+![LLC](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/warthog/low-level-computer-tag.jpg)
 
 # Jetson
 
 * There is a [Jetson Orin AGX](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) inside the Warthog, its IP address is 192.168.0.5.
-* For now, it is used for the [ROS1 Bridge](https://github.com/norlab-ulaval/ros1_bridge/tree/warthog) and the [ZED X](https://store.stereolabs.com/en-ca/products/zed-x-stereo-camera) stereo camera. 
+* For now, it is used for the [ROS1 Bridge](https://github.com/norlab-ulaval/ros1_bridge/tree/warthog) and the [ZED X](https://store.stereolabs.com/en-ca/products/zed-x-stereo-camera) stereo camera.
 * The installation was made following these [setup scripts](https://github.com/norlab-ulaval/warthog_orin_setup_scripts).
 * The GPIO pinout can be found [here](https://jetsonhacks.com/nvidia-jetson-agx-orin-gpio-header-pinout/). There a confusion in the I2C bus naming convention. SCK/SCL pin corresponds to I2C5_CLK and the SDI/SDA to I2C5_DAT.
 
@@ -33,20 +38,20 @@ The router's model is RouterBOARD 962UiGS-5HacT2HnT, equipped with 5 1 Gb/s port
 
 # Batteries
 
-A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries. 
+A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries.
 
 # Cameras
 
-There are two cameras installed on the Warthog. 
+There are two cameras installed on the Warthog.
 
-* The **front** one is a [ZED X Stereo camera](https://www.stereolabs.com/products/zed-x), which is oriented 15 degrees downward and connected via a GMSL2 link to the Jetson Orin AGX. 
+* The **front** one is a [ZED X Stereo camera](https://www.stereolabs.com/products/zed-x), which is oriented 15 degrees downward and connected via a GMSL2 link to the Jetson Orin AGX.
 
-* The **rear** one is a [Basler A2a1920-51gcpro](https://www.baslerweb.com/en/shop/a2a1920-51gcpro/) with a [Theia Technologies MY125M lens](https://www.theiatech.com/lenses/ultra-wide-low-distortion-sy125my125/?lens=SY125M&gad_source=1&gclid=Cj0KCQiAtaOtBhCwARIsAN_x-3J6hF2iVK_2gtSMiaTWtKpykVlFGm2z3gXRb_8EyE1mJyhds9ftnfQaAmkrEALw_wcB), also angled 15 degrees downward and connected through an ethernet cable to the high-level computer. Jumbo packets should be enabled to increase the FPS capabilities. 
+* The **rear** one is a [Basler A2a1920-51gcpro](https://www.baslerweb.com/en/shop/a2a1920-51gcpro/) with a [Theia Technologies MY125M lens](https://www.theiatech.com/lenses/ultra-wide-low-distortion-sy125my125/?lens=SY125M&gad_source=1&gclid=Cj0KCQiAtaOtBhCwARIsAN_x-3J6hF2iVK_2gtSMiaTWtKpykVlFGm2z3gXRb_8EyE1mJyhds9ftnfQaAmkrEALw_wcB), also angled 15 degrees downward and connected through an ethernet cable to the high-level computer. Jumbo packets should be enabled to increase the FPS capabilities.
 
 > Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
 
 
-# Mechanical Details 
+# Mechanical Details
 
 Warthog's CAD is available in OnShape.
 
