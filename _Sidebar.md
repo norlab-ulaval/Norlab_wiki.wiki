@@ -21,6 +21,7 @@
 * [Deployment of the backpack GPS](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Deployment-of--the-backpack-GPS)
 * [[Warthog Emlid GPS]]
 * [[Atlans-C INS]]
+* [[How to use a CB Radio when going in the forest]]
 
 ## Templates
 
