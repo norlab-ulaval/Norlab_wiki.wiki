@@ -39,7 +39,7 @@ To change the configuration of a gps you can connect with the browser or using t
 
 ***
 
-Connect to the gps network, the password is "clearpath" for the E845 (front) and 6802 (middle), the password is "emlidreach" for the C959 (back)
+Connect to the gps network, the password is "emlidreach"
 
 If you are using the browser, enter the ip address on your browser "http://192.168.42.1/"
 
