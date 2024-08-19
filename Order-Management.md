@@ -10,6 +10,7 @@ For office stuff:
 For electronics:
 - Digikey
 - Mouser
+- Sparkfun
 
 For hardware:
 - McMaster-Carr
