@@ -8,7 +8,7 @@ Username dell: robot
 Hostname dell: marmotte-dell
 IP address dell: 192.168.5.100
 ```
-### Xavier
+### Xavier AGX
 ```
 Username xavier: robot
 Hostname xavier: marmotte-xavier
