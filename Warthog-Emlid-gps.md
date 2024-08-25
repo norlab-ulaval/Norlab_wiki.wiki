@@ -97,4 +97,4 @@ The base cable that came with the gps only had pin 1, 6 and 7 connected on both 
 # Work in progress
 A node named pose_compute subscribes to those topic and, using the urdf data in tf_static, it compute the pose and publishes it to warthog_gps. (not working)
 
-![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph_wip_gps.png)
+![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph_wip.png)
