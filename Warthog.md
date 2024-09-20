@@ -1,6 +1,9 @@
 ### Add any interesting information about the Warthog that could help other students
 
 ---
+# Network
+
+![Warthog networking diagram](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/warthog_networking.drawio.png)
 
 # Computer
 
