@@ -40,6 +40,8 @@ There is a _GL.iNet_ installed on the robot. The SSID is **marmotte_norlab**. Th
 
 NetGear switch can be accessed under 192.168.5.166 IP address. The password is noted on the switch.
 
+VLAN/fix addresses are in /etc/network/interfaces
+
 # Track repair
 Mechanical wear will eventually lead to marmotte's chains breaking. This section is a tutorial on how to disassemble marmotte's sides, clean and lubricate the powertrain. **This job can be done with 2 people, for 4 hours**.
 
