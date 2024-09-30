@@ -39,5 +39,6 @@ Shipping address:
 > Québec (QC), Canada <br>
 > G1V 0A6 
 
-Specific procedure for DigiKey:
-* [[How to create a Digi Key quote]]
+Specific procedures:
+* Digikey: [[How to create a Digi Key quote]]
+* McMaster: [How to order with McMaster electronic basket](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/How%20to%20order%20with%20McMaster%20electronic%20basket.pdf)
