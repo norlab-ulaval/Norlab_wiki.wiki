@@ -36,7 +36,11 @@ wget -c https://raw.githubusercontent.com/clearpathrobotics/clearpath_computer_i
 ```
 
 ### Network
-The network needs to be configured properly for the computer to communicate with the MCU. Clearpath provide a convenient script to set it up.
+The network needs to be configured properly for the computer to communicate with the MCU. Clearpath provide a convenient script to set it up. Follow steps [here](https://docs.clearpathrobotics.com/docs/ros/installation/robot#network-configuration) or else:
+```
+sudo apt install python3-clearpath-computer-setup
+sudo clearpath-computer-setup
+```
 
 ## TODO 
 
