@@ -30,16 +30,22 @@ ros2 run clearpath_firmware flash
 
 
 ## Environment setup 
-Most of the environment setup can be done with the clearpath script available here: 
+Most of the environment setup can be done with the Clearpath script available here: 
 ```bash
 wget -c https://raw.githubusercontent.com/clearpathrobotics/clearpath_computer_installer/main/clearpath_computer_installer.sh && bash -e clearpath_computer_installer.sh
 ```
 
 ### Network
 The network needs to be configured properly for the computer to communicate with the MCU. Clearpath provide a convenient script to set it up. Follow steps [here](https://docs.clearpathrobotics.com/docs/ros/installation/robot#network-configuration) or else:
-```
+```bash
 sudo apt install python3-clearpath-computer-setup
 sudo clearpath-computer-setup
+```
+
+### CAN
+The CAN bus is necessary to communicate with the motor controllers. To give the user the right to communication over CAN bus, you first need to add `<user>` to the `dialout` group.
+```bash
+sudo usermod -aG dialout <user>
 ```
 
 ## TODO 
