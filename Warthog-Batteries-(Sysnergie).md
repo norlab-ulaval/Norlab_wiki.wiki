@@ -48,7 +48,28 @@ This way, the PCI adapter takes the `can0` slot while the USB one is given the `
 ```
 cat /proc/pcan
 ```
-Finally, to make sure that the port is opened at startup and with the right bitrate (250000), we created a systemd service at `/etc/systemd/system/socketcan.service`. This service simply executes a script located at `/home/administrator/scripts/setup_socketcan.sh`. 
+Finally, to make sure that the port is opened at startup and with the right bitrate (250000), we created a systemd service at `/etc/systemd/system/socketcan.service`. The content is: 
+```
+[Unit]
+Description=Setup SocketCAN Interface
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/robot/scripts/setup_socketcan.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+```
+
+This service simply executes a script located at `/home/administrator/scripts/setup_socketcan.sh`. The content is:
+```bash
+#! /bin/bash
+
+# Start can32 interface with the right bitrate
+sudo ip link set can32 up type can bitrate 250000
+``` 
 
 
 ## ROS Driver 
