@@ -1,4 +1,5 @@
-This page explains the step we went through to configure the Warthog's Low-Level computer on ROS2 Humble and interface it with all the components. 
+This page explains the step we went through to configure the Warthog's Low-Level computer on ROS2 Humble and interface it with all the components. In general, we used the scripts provided in [this tutorial](https://docs.clearpathrobotics.com/docs/ros/installation/robot), but we preferred to run the commands one by one to understand what it does. 
+
 
 ## Install Ubuntu 22.04
 1. Download the image from [here](https://releases.ubuntu.com/jammy/).
@@ -11,4 +12,29 @@ This page explains the step we went through to configure the Warthog's Low-Level
 
 
 ## MCU Firmware update
-We followed the guide 
+We followed the guide [here](https://docs.clearpathrobotics.com/docs/ros/installation/robot/#firmware-update) to update the firmware. The steps are the following: 
+
+1. Install Clearpath Firmware package on your laptop:
+```bash
+sudo apt install ros-humble-clearpath-firmware
+```
+2. Place the MCU in bootloader mode by pressing "BT0" button during boot.
+3. Plug a micro-USB cable between the MCU and your laptop.
+4. Run the Clearpath firmware flash tool:
+```bash
+source /opt/ros/humble/setup.bash
+ros2 run clearpath_firmware flash
+```
+5. Select your platform, the script will flash the firmware automatically.
+6. Power cycle the robot. 
+
+
+## Environment setup 
+Most of the environment setup can be done with the clearpath script available here: 
+```bash
+wget -c https://raw.githubusercontent.com/clearpathrobotics/clearpath_computer_installer/main/clearpath_computer_installer.sh && bash -e clearpath_computer_installer.sh
+```
+
+### Network
+The network needs to be configured properly for the computer to communicate with the MCU. 
+
