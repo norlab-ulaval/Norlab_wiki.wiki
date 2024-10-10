@@ -37,4 +37,4 @@ wget -c https://raw.githubusercontent.com/clearpathrobotics/clearpath_computer_i
 
 ### Network
 The network needs to be configured properly for the computer to communicate with the MCU. 
-
+Specifically, the ethernet port needs to 
