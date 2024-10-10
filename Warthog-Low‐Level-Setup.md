@@ -36,5 +36,13 @@ wget -c https://raw.githubusercontent.com/clearpathrobotics/clearpath_computer_i
 ```
 
 ### Network
-The network needs to be configured properly for the computer to communicate with the MCU. 
-Specifically, the ethernet port needs to 
+The network needs to be configured properly for the computer to communicate with the MCU. Clearpath provide a convenient script to set it up.
+
+## TODO 
+
+1. Migrate Jetson to Humble (enable RTC clock)
+1. Integrate the Sysnergie Batteries (plug the USB)
+1. Integrate the HRI controller
+1. Service call to bringup
+1. Norlab_robot integration 
+1. (if time) migrate high level to Jazzy
