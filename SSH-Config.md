@@ -29,7 +29,7 @@ Host backpack
 
 Host warthog-low-level
     Hostname 192.168.3.2
-    User administrator
+    User robot
 
 Host warthog-high-level
     Hostname 192.168.3.3
