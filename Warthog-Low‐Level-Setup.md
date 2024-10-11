@@ -48,11 +48,13 @@ The CAN bus is necessary to communicate with the motor controllers. To give the 
 sudo usermod -aG dialout <user>
 ```
 
+When the `sevcon_traction` node is launched, is you get heartbeat errors, make sure to remove the E-Stop on the robot and the remote to allow the MCU to communicate with the motor controllers.
+
+The configuration of the CAN bus for the batteries is detailed in [[Warthog Batteries (Sysnergie)]].
+
 ## TODO 
 
 1. Migrate Jetson to Humble (enable RTC clock)
-1. Integrate the Sysnergie Batteries (plug the USB)
 1. Integrate the HRI controller
-1. Service call to bringup
-1. Norlab_robot integration 
+1. Put all back together
 1. (if time) migrate high level to Jazzy
