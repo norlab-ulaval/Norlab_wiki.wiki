@@ -69,8 +69,7 @@ This service simply executes a script located at `/home/administrator/scripts/se
 
 # Start can32 interface with the right bitrate
 sudo ip link set can32 up type can bitrate 250000
-``` 
-
+```
 
 ## ROS Driver 
 We defined a custom ROS driver to monitor the state of the batteries, called `sysnergie_batteries_ros`. The source code is available here: [https://github.com/norlab-ulaval/sysnergie_batteries_ros](https://github.com/norlab-ulaval/sysnergie_batteries_ros).
