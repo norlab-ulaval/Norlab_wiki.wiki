@@ -1,4 +1,5 @@
 ### Add any interesting information about the Warthog that could help other students
+Official Warthog [documentation](https://docs.clearpathrobotics.com/docs/robots/outdoor_robots/warthog/user_manual_warthog/) from Clearpath
 
 ---
 # Network
