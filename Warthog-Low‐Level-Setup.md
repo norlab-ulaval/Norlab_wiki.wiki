@@ -34,13 +34,29 @@ Most of the environment setup can be done with the Clearpath script available he
 ```bash
 wget -c https://raw.githubusercontent.com/clearpathrobotics/clearpath_computer_installer/main/clearpath_computer_installer.sh && bash -e clearpath_computer_installer.sh
 ```
-We suggest to use the pre-configured settings for Warthog. 
 
 ### Network
-The network needs to be configured properly for the computer to communicate with the MCU. Clearpath provide a convenient script to set it up. Follow steps [here](https://docs.clearpathrobotics.com/docs/ros/installation/robot#network-configuration) or else:
-```bash
-sudo apt install python3-clearpath-computer-setup
-sudo clearpath-computer-setup
+Do not use the Clearpath script to configure the network. Instead, create a Netplan file in `/etc/netplan/50-norlab-setup.yaml` with the following content:
+```
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s31f6:
+      dhcp4: 'yes'
+      dhcp6: 'no'
+    enp5s0:
+      addresses:
+        - 192.168.131.1/24
+      gateway4: 192.168.131.255
+      nameservers:
+        addresses:
+          - 8.8.8.8
+```
+
+Then, apply the config with:
+```
+sudo netplan apply
 ```
 
 ### CAN
