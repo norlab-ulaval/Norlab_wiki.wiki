@@ -34,6 +34,7 @@ Most of the environment setup can be done with the Clearpath script available he
 ```bash
 wget -c https://raw.githubusercontent.com/clearpathrobotics/clearpath_computer_installer/main/clearpath_computer_installer.sh && bash -e clearpath_computer_installer.sh
 ```
+We suggest to use the pre-configured settings for Warthog. 
 
 ### Network
 The network needs to be configured properly for the computer to communicate with the MCU. Clearpath provide a convenient script to set it up. Follow steps [here](https://docs.clearpathrobotics.com/docs/ros/installation/robot#network-configuration) or else:
@@ -55,6 +56,4 @@ The configuration of the CAN bus for the batteries is detailed in [[Warthog Batt
 ## TODO 
 
 1. Migrate Jetson to Humble (enable RTC clock)
-1. Integrate the HRI controller
-1. Put all back together
-1. (if time) migrate high level to Jazzy
+1. Add teleop_twist_joy and twsist_mux
