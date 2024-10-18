@@ -29,7 +29,7 @@ The 2TB SSD model is _Innodisk DEM28-02TDD1EWAQF-W56._ Write and read speed are 
 
 ## Low-level
 
-Computer's [User Manual](https://advdownload.advantech.com/productfile/Downloadfile3/1-1DJVBD8/ARK-3520P_User_Manual_Ed.2-final.pdf)à
+Computer's [User Manual](https://advdownload.advantech.com/productfile/Downloadfile3/1-1DJVBD8/ARK-3520P_User_Manual_Ed.2-final.pdf)
 
 ![LLC](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/warthog/low-level-computer-tag.jpg)
 
