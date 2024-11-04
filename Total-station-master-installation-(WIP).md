@@ -8,3 +8,47 @@ cd spi-ch341-usb
 ls /dev
 stty -echo raw speed 115200 < /dev/ttyACM1 && cat /dev/ttyACM1
 ```
+
+# Steps to setup raspberry pi:
+1. Wait for cloud-init to finish (around 2 minutes)
+2. Fail for password login so:
+```
+sudo reboot
+```
+2.  Login with `user:` robot, `password:` macaroni
+3. Optionnal: Setup keyboard layout -> Canada International: sudo dpkg-reconfigure keyboard-configuration
+# Fix ethernet connection
+4. Modify netplan network config: 
+```
+sudo vim /etc/netplan/50-cloud-init.yaml
+```
+The file must have the following content:
+```
+network:
+    version: 2
+    renderer: networkd
+    ethernets:
+        eth0:
+            dhcp4: false
+```
+5. Try the new network configuration: 
+```
+sudo netplan try
+```
+6. Apply the modifications made to the network config file: 
+```
+sudo netplan apply
+```
+7. Execute the updates:
+```
+sudo apt update
+sudo apt upgrade
+sudo apt install network-manager
+```
+8. Reboot:
+```
+sudo reboot
+```
+
+
+
