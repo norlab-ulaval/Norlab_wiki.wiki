@@ -125,7 +125,8 @@ git clone git@github.com:norlab-ulaval/theodolite_node_msgs.git
 cd ~/ros2_ws
 ./symlink_build.sh
 ```
-
-sudo apt update
-sudo apt install build-essential
-sudo apt install cmake
+19. Install dependencies:
+```
+sudo apt-get install libusb-1.0-0-dev
+sudo apt-get install libwiringpi-dev
+```
