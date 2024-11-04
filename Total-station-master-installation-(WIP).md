@@ -69,9 +69,10 @@ ip a
 ```
 sudo apt install ros-humble-ros-base
 ``` 
-11. Install colcon build: 
+11. Install colcon build and rosdep: 
 ```
 sudo apt install python3-colcon-common-extensions
+sudo apt-get install python3-rosdep
 ```
 12. Source in the bash:
 ```
@@ -104,15 +105,7 @@ sudo chmod +x symlink_build.sh
 16. First we need to create the ssh key for Github:
 ```
 #!/bin/bash
-echo "Enter email address:"
-read efdau@ulaval.ca
-ssh-keygen -t ed25519 -C $email -q -N ""
-eval $(ssh-agent -s)
-ssh-add ~/.ssh/id_ed25519
-echo -e "
-Done. COPY THIS TO GITHUB:
-"
-cat ~/.ssh/id_ed25519.pub
-git config --global user.email $email
+ssh-keygen -t rsa -b 4096 -C "edau@ulaval.ca"
+cat .ssh/id_rsa.pub
 ```
-
+17. 
