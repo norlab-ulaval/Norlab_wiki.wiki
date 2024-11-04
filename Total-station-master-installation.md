@@ -108,4 +108,16 @@ sudo chmod +x symlink_build.sh
 ssh-keygen -t rsa -b 4096 -C "edau@ulaval.ca"
 cat .ssh/id_rsa.pub
 ```
-17. 
+Add this key to Github: [new SSH key ](https://github.com/settings/keys).
+17. Initialise rosp:
+```
+sudo rosdep init
+rosdep update
+```
+18. Clone total station ros2 package:
+```
+cd ~/ros2_ws/src
+git clone git@github.com:norlab-ulaval/RTS_ROS_node_Trimble.git
+cd ~/ros2_ws
+./symlink_build.sh
+```
