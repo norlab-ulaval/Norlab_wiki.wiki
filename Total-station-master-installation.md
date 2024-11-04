@@ -71,8 +71,10 @@ sudo apt install ros-humble-ros-base
 ``` 
 11. Install colcon build and rosdep: 
 ```
+sudo apt update
 sudo apt install python3-colcon-common-extensions
 sudo apt-get install python3-rosdep
+sudo apt install build-essential
 ```
 12. Source in the bash:
 ```
@@ -109,15 +111,21 @@ ssh-keygen -t rsa -b 4096 -C "edau@ulaval.ca"
 cat .ssh/id_rsa.pub
 ```
 Add this key to Github: [new SSH key ](https://github.com/settings/keys).
-17. Initialise rosp:
+
+17. Initialise rosdep:
 ```
 sudo rosdep init
 rosdep update
 ```
-18. Clone total station ros2 package:
+18. Clone total station ros2 packages:
 ```
 cd ~/ros2_ws/src
 git clone git@github.com:norlab-ulaval/RTS_ROS_node_Trimble.git
+git clone git@github.com:norlab-ulaval/theodolite_node_msgs.git
 cd ~/ros2_ws
 ./symlink_build.sh
 ```
+
+sudo apt update
+sudo apt install build-essential
+sudo apt install cmake
