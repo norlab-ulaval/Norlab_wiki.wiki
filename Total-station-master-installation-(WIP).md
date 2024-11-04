@@ -18,6 +18,7 @@ sudo reboot
 2.  Login with `user:` robot, `password:` macaroni
 3. Optionnal: Setup keyboard layout -> Canada International: sudo dpkg-reconfigure keyboard-configuration
 # Fix ethernet connection
+> More on ethernet connection: [netplan connection](https://linuxconfig.org/how-to-configure-static-ip-address-on-ubuntu-18-04-bionic-beaver-linux)
 4. Modify netplan network config: 
 ```
 sudo vim /etc/netplan/50-cloud-init.yaml
@@ -29,8 +30,10 @@ network:
     renderer: networkd
     ethernets:
         eth0:
-            dhcp4: false
+            dhcp4: true
 ```
+Using the wired connection (`eth0`), that is the same as eduroam, we can now ssh into the rpi.
+
 5. Try the new network configuration: 
 ```
 sudo netplan try
@@ -44,11 +47,72 @@ sudo netplan apply
 sudo apt update
 sudo apt upgrade
 sudo apt install network-manager
+sudo apt install micro
+sudo apt install nmcli
 ```
 8. Reboot:
 ```
 sudo reboot
 ```
+## Now we can ssh into the rpi using `ssh robot@IP_adress`
+9. To know the IP_adress use:
+```
+ip a
+``` 
+# Set static IP_adress:
+[IP adress guide](https://linuxconfig.org/set-static-ip-on-raspberry-pi)
 
-
+# Install ros2 humble
+[Installation guide](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
+> There is a couples of different commands for ros2 installation in rpi: [ros2 installation on rpi](https://roboticsbackend.com/install-ros2-on-raspberry-pi/)
+10. Only install the `ros-base` version:
+```
+sudo apt install ros-humble-ros-base
+``` 
+11. Install colcon build: 
+```
+sudo apt install python3-colcon-common-extensions
+```
+12. Source in the bash:
+```
+echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
+```
+13. Create ros2 workspace:
+```
+mkdir -p ~/ros2_ws/src
+cd ~/ros2_ws
+```
+14. Colcon build:
+```
+colcon build
+```
+15. Create symlink build file:
+```
+sudo micro symlink_build.sh
+```
+The file should look like this:
+```
+#! /bin/bash
+rosdep install --from-paths src --ignore-src -y -r
+colcon build --symlink-install
+source ~/ros2_ws/install/setup.bash
+```
+```
+sudo chmod +x symlink_build.sh
+```
+# Clone the packages needed:
+16. First we need to create the ssh key for Github:
+```
+#!/bin/bash
+echo "Enter email address:"
+read efdau@ulaval.ca
+ssh-keygen -t ed25519 -C $email -q -N ""
+eval $(ssh-agent -s)
+ssh-add ~/.ssh/id_ed25519
+echo -e "
+Done. COPY THIS TO GITHUB:
+"
+cat ~/.ssh/id_ed25519.pub
+git config --global user.email $email
+```
 
