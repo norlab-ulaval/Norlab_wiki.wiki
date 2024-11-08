@@ -2,7 +2,7 @@ This guide explains how to postprocess raw data recorded with Emlid devices.
 It's intended for Windows or MacOS users since Emlid Studio sadly doesn't support Linux.
 The data is recorded in the UBX format. [Here](https://docs.emlid.com/emlid-studio/analyzing-logs/assessing-raw-data/)'s some description about how to use Emlid Studio.
 ## Data postprocessing
-You can also use `python src/fomo_sdk/gnss_analysis/postprocess.py` from [fomo-sdk](https://github.com/norlab-ulaval/FoMo-SDK) which will guide you through the post-processing steps.
+You can also use `python src/fomo_sdk/gnss_analysis/postprocess.py` from [fomo-sdk](https://github.com/norlab-ulaval/FoMo-SDK) which will guide you through the post-processing steps. You can also check [this](https://www.youtube.com/watch?v=oAs3cjd-cQs) step-by-step youtube video.
 
 1. First, we will obtain a corrected position of our static Emlid receiver. To do that, we need data from another GNSS antenna provided by the government. These are called continuously operating reference stations (CORS). In case of FM the nearest one is located in Quebec City and is named **ATR2**. To download the data in RINEX format, go to `ftp://ftp.mrn.gouv.qc.ca/Public/GPS/Quebec`. The filenames are structured with the station name first, followed by the day number since the start of the year, followed by the year: NNNNDDDY. For example, November 4th 2024 for Quebec City station corresponds to folder ATR3094. In this folder is a number of .zip archives, each corresponding to a time period of one hour. The specifications can be found in [this file](https://diffusion.mern.gouv.qc.ca/diffusion/RGQ/Documentation/Geodesie/Stations_GNSS.pdf)
 
