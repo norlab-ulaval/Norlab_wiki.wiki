@@ -27,14 +27,14 @@ To communicate with the Battery Management System (BMS), we use a [PEAK PCAN-USB
 In a nutshell, setup was done using the following commands: 
 
 ```
-sudo apt install -y libpopt-dev
+sudo apt install -y libpopt-dev dkms
 cd ~/
 wget https://www.peak-system.com/quick/PCAN-Linux-Driver
 tar -xzf PCAN-Linux-Driver
 cd peak-linux-driver-*
 make clean
-make NET=NETDEV_SUPPORT
-sudo make install
+make netdev
+sudo make install_with_dkms
 sudo modprobe pcan
 cd ~/
 rm -rf PCAN-Linux-Driver peak-linux-driver-*
