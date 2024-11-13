@@ -215,17 +215,35 @@ This guide's purpose is to give a quick overview of how to install everything re
 
        sudo reboot now
        ```
-19. Verify that the network interface is correctly configured
+19. Verify that the network interface is correctly configured. **BE SURE TO USE THE `enp68s0` interface.**
        ```
        sudo dnf install speedtest-cli -y
        speedtest-cli --secure
        # Should print approximately 1000Mb/s
        ```
-       If not, change the ethernet port and enable the other interface
+       If not, change the ethernet port and be sure the config `/etc/NetworkManager/system-connections/enp68s0.nmconnection` looks like this
        ```
        # /etc/NetworkManager/system-connections/enp68s0.nmconnection
-       # Enable it with
+       [connection]
+       id=enp68s0
+       uuid=493e6911-a544-4f84-a708-dd54a2fe1aef
+       type=ethernet
        autoconnect=true
+       interface-name=enp68s0
+
+       [ethernet]
+       auto-negotiate=true
+       duplex=full
+       speed=2500
+
+       [ipv4]
+       method=auto
+
+       [ipv6]
+       addr-gen-mode=eui64
+       method=auto
+
+       [proxy]
        ```
 20. Install a docker version that supports buildx plugin: [Install docker on fedora](https://docs.docker.com/engine/install/fedora/)
 
