@@ -78,7 +78,7 @@ have been tested are Raspberry Pi 3 model B/B+ and the only OS’s that have bee
 The credentials for logging in the computer are the following:
 
 • User: pi
-• Password: macaroni
+• Password: you know what
 
 ## Software
 
