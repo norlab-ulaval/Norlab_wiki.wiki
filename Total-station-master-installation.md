@@ -15,7 +15,7 @@ stty -echo raw speed 115200 < /dev/ttyACM1 && cat /dev/ttyACM1
 ```
 sudo reboot
 ```
-2.  Login with `user:` robot, `password:` macaroni
+2.  Login with `user:` robot, `password:` you know what
 3. Optionnal: Setup keyboard layout -> Canada International: sudo dpkg-reconfigure keyboard-configuration
 # Fix ethernet connection
 > More on ethernet connection: [netplan connection](https://linuxconfig.org/how-to-configure-static-ip-address-on-ubuntu-18-04-bionic-beaver-linux)
