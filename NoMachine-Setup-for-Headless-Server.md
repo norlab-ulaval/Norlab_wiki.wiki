@@ -1,0 +1,84 @@
+This is a quick tutorial to setup a NoMachine VNC instance on Ubuntu 22.04. Note that doing these steps will make the X Server run in headless mode, meaning that connecting an external display will not work anymore. 
+
+## Installing NoMachine 
+
+To install NoMachine, download and follow the instructions [here](https://downloads.nomachine.com/fr/linux/?id=1). It should enable a service to launch it automatically on startup, so all good on that side.
+
+## Configure X Server as headless
+
+Since we want to display the computer's screen, but there is none, we need to configure Linux to run as "headless", meaning that it will create a dummy monitor for itself. To do that run the following: 
+
+```bash
+sudo apt update
+sudo apt install xserver-xorg-video-dummy x11-xserver-utils
+```
+
+Then, write the following to the file `/etc/X11/xorg.conf`:
+```bash
+Section "Monitor"
+    Identifier   "Monitor0"
+    HorizSync    28.0-80.0
+    VertRefresh  48.0-75.0
+EndSection
+
+Section "Device"
+    Identifier  "Device0"
+    Driver      "dummy"
+    VideoRam    256000
+EndSection
+
+Section "Screen"
+    Identifier "Screen0"
+    Device     "Device0"
+    Monitor    "Monitor0"
+    DefaultDepth 24
+    SubSection "Display"
+        Depth    24
+        Modes    "1920x1080"
+    EndSubSection
+EndSection
+
+Section "ServerLayout"
+    Identifier "Layout0"
+    Screen 0 "Screen0"
+EndSection
+```
+
+Finally, to make the headless X server start automatically, create a systemd service.
+
+```
+sudo nano /etc/systemd/system/headless-x.service
+```
+
+And add the following content: 
+
+```bash
+[Unit]
+Description=Headless X Server
+After=multi-user.target
+
+[Service]
+ExecStart=/usr/bin/X :0
+User=<your_username>
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Then enable and start it:
+```
+sudo systemctl enable headless-x
+sudo systemctl start headless-x
+```
+
+## Verify the configuration
+
+Check the X server logs to ensure it's running correctly:
+
+```bash
+cat /var/log/Xorg.0.log
+```
+
+You should see lines confirming the use of the dummy driver and the configured resolution.
+
