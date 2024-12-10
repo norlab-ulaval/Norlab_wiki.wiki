@@ -72,13 +72,6 @@ sudo systemctl enable headless-x
 sudo systemctl start headless-x
 ```
 
-## Verify the configuration
+## Test connection
 
-Check the X server logs to ensure it's running correctly:
-
-```bash
-cat /var/log/Xorg.0.log
-```
-
-You should see lines confirming the use of the dummy driver and the configured resolution.
-
+Install NoMachine on your own computer and try to connect to your headless server. Press ADD in the top left corner, give a name to the remote computer, enter its IP address and confirm with ADD. Make sure you are on the same network and double-click on the device icon to connect to it. Enter the user's credentials and check the box to memorize it for later. 
