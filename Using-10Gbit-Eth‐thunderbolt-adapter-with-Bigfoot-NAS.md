@@ -19,5 +19,4 @@ Then, you can either access the web interface on [this address](https://192.168.
 - sftp: norlab@192.168.1.10
 - smb (Mac): smb://192.168.1.10
 
-
-**Note that the write speed is currently limited to about 0.2 GB/s for unknown reasons.**
+You should see transfer speeds of about 1.2GB/s.
