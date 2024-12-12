@@ -14,6 +14,8 @@ The NAS IP address is: 192.168.1.10.
 To make use of the 10Gbit connection, you will either need a 10Gbit card on your computer or use the Sonnettech Ethernet-to-USB-C adapter.
 ![Sonnettech adapter](https://www.sonnettech.com/images/prod-solo10g-tb-adapter-p-500.png)
 
+In any case, make sure to enable jumbo frames (9000 MTU) on your computer.
+
 Then, you can either access the web interface on [this address](https://192.168.1.10:5001/) or use your file browser:
 
 - sftp: norlab@192.168.1.10
