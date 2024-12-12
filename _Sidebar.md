@@ -88,6 +88,7 @@
 * [[Installing MT Manager (Ubuntu 22.04)]]
 * [[Setup a VLAN on a Linux network interface]]
 * [[NoMachine Setup for Headless Server]]
+* [[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
 
 ## Docker (work in progress)
 
