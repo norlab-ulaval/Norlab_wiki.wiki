@@ -1,4 +1,4 @@
-This is a quick tutorial to setup a NoMachine VNC instance on Ubuntu 22.04. Note that doing these steps will make the X Server run in headless mode, meaning that connecting an external display will not work anymore. 
+This is a quick tutorial to setup a NoMachine VNC instance on Ubuntu 22.04. Note that doing these steps will make the X Server run in headless mode, meaning that connecting an external display will not work anymore. It is still possible to connect a screen if you connect it before Linux boots. 
 
 ## Installing NoMachine 
 
@@ -75,3 +75,6 @@ sudo systemctl start headless-x
 ## Test connection
 
 Install NoMachine on your own computer and try to connect to your headless server. Press ADD in the top left corner, give a name to the remote computer, enter its IP address and confirm with ADD. Make sure you are on the same network and double-click on the device icon to connect to it. Enter the user's credentials and check the box to memorize it for later. 
+
+## USB Forwarding
+If USB forwarding is not working (no devices are displayed), follow this guide to install the kernel module: [https://kb.nomachine.com/AR12J00658](https://kb.nomachine.com/AR12J00658)
