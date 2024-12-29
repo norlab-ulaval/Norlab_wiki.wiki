@@ -79,6 +79,10 @@ Since `zenoh` replaces the DDS communication layer between computers, we must en
 ```bash
 export ROS_LOCALHOST_ONLY=1
 ```
+or if your system is Iron/Jazzy and later:
+```bash
+export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
+```
 While the guide recommends also setting different `ROS_DOMAIN_ID` on each computer, it doesn't seem to be necessary.
 When this is done, you can execute `zenoh-bridge-ros2dds` and `zenoh-bridge-ros2dds -e tcp/<robot-ip>:7447` on your two devices (❗this will not work on the Warthog since there's another instance of `zenoh-bridge-ros2dds` already running❗️).
 After launching the two bridges, you can try the `talker listener` demo mentioned earlier and should see messages being sent between your devices.
