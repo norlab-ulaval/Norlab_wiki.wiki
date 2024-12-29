@@ -2,7 +2,9 @@ Here is a list of recipes that are simples and often very quick to cook! Enjoy :
 
 * [[Asian noodles]]
 * [[Burrito]]
+* [[Curry cabbage "noodles" and sautéed beef]]
 * [[Easy and hearty lasagna]]
+* [[French Raspberry Pie]]
 * [[Indian-Style Oven-Cooked Feta]]
 * [[Israeli couscous]]
 * [[Magic Tofu]]
@@ -12,4 +14,3 @@ Here is a list of recipes that are simples and often very quick to cook! Enjoy :
 * [[Pad See Ew]]
 * [[Red Cabbage with Apples]]
 * [[Vegetarian spaghetti sauce]]
-* [[Curry cabbage "noodles" and sautéed beef]]
