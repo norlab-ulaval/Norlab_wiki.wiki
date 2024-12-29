@@ -10,6 +10,8 @@ This guide somewhat follows the guides described on [CycloneDDS](https://github.
 ## Installation
 
 #### CycloneDDS
+> ℹ️ You can skip this part if you only want to access your robot remotely.
+
 We will start by installing CycloneDDS. CycloneDDS is an `rmw` from the same authors as Zenoh. They recommend using it instead of the default FastDDS, so that's what we are gonna do. Download and install CycloneDDS. The easiest way is to use `apt`:
 
 ```bash
