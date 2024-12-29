@@ -71,6 +71,8 @@ While it is possible to do way more with this cool `rmw` implementation, I didn'
 `zenoh-bridge-ros2dds` is a bridge between local DDS implementation and other `❗️` instances on the network.
 We will start by installing it with
 ```bash
+echo "deb [trusted=yes] https://download.eclipse.org/zenoh/debian-repo/ /" | sudo tee -a /etc/apt/sources.list > /dev/null
+sudo apt update
 sudo apt install zenoh-bridge-ros2dds
 ```
 Since `zenoh` replaces the DDS communication layer between computers, we must ensure that no DDS communication can occur between our devices. The minimum that we need to do is to set 
