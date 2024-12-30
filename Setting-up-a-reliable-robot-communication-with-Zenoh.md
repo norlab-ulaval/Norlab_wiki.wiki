@@ -1,4 +1,7 @@
-This tutorial will guide you on how to set up Zenoh and CycloneDDS for reliable communication between multiple computers with ROS 2. The guide can be used both to configure your personal computer to view ROS messages published on a robot over wifi as well as to set up wired communication on the robot itself. The principal demand for the communication on the Warthog was to get the same functionality as we used to have on ROS 1. Nevertheless, Zenoh is quite powerful and allows way more.
+This tutorial will show you how to set up Zenoh and CycloneDDS for reliable communication between multiple computers with ROS 2. The principal demand for the communication on the Warthog was to get the same functionality as we used to have on ROS 1. Nevertheless, Zenoh is quite powerful and has some nice features over classic ROS 1.
+
+Theoretically, it should be possible to also get a ROS 1-like experience when running `zenoh` on your laptop and connecting to the Warthog over wifi. However, my tests showed it wasn't working reliably. So, instead, use either [Foxglove](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Troubleshooting-Foxglove-Studio) or a [remote desktop](https://github.com/norlab-ulaval/Norlab_wiki/wiki/NoMachine-Setup-for-Headless-Server).
+
 Prerequirements:
 - Ubuntu 22
 - ROS 2 Humble
@@ -10,7 +13,6 @@ This guide somewhat follows the guides described on [CycloneDDS](https://github.
 ## Installation
 
 #### CycloneDDS
-> ℹ️ You can skip this part if you only want to access your robot remotely.
 
 We will start by installing CycloneDDS. CycloneDDS is an `rmw` from the same authors as Zenoh. They recommend using it instead of the default FastDDS, so that's what we are gonna do. Download and install CycloneDDS. The easiest way is to use `apt`:
 
@@ -22,6 +24,7 @@ Now, we need to tell ROS that CycloneDDS is the preferred `rmw` implementation. 
 export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
 ```
 To make the change persistent across reboots, place it in your `.bashrc` file, or if your robot is configured with `norlab_robot`, the correct place is in `scripts/bash/env.sh`.
+
 We don't necessarily want to use the default CycloneDDS configuration. Instead, we will create a `cyclone.xml` file and tell CycloneDDS to use it with
 ```bash
 export CYCLONEDDS_URI=file:///home/robot/ros2_ws/src/norlab_robot/scripts/config/cyclone_dds.xml
@@ -46,7 +49,7 @@ https://raw.githubusercontent.com/eclipse-cyclonedds/cyclonedds/master/etc/cyclo
 </CycloneDDS>
 ```
 Notice that we set the `ParticipantIndex` to auto and the max value to 100. This is important if the computer launches many nodes. Having multiple nodes with the same index would not work.
-For your reference, the full list of possible configurations is located [here](https://cyclonedds.io/docs/cyclonedds/latest/config/config_file_reference.html#configuration-reference) and Eclipse also provides a [guide](https://cyclonedds.io/docs/cyclonedds/latest/config/index.html) on how to do it.
+For your reference, the full list of possible configurations is located [here](https://cyclonedds.io/docs/cyclonedds/latest/config/config_file_reference.html#configuration-reference), and Eclipse also provides a [guide](https://cyclonedds.io/docs/cyclonedds/latest/config/index.html) on how to use it.
 
 To verify that everything is working correctly (for now, outside of ROS), open two terminal windows. In the first one, execute
 ```bash
@@ -57,12 +60,17 @@ and in the second one, call
 CYCLONEDDS_URI=file:///home/robot/ros2_ws/src/norlab_robot/scripts/config/cyclone_dds.xml ddsperf pong
 ```
 You should see the window launching `sanity` showing some statistics on the communication. The logging stops when you kill the `pong` command.
-To verify that you have a functional ROS communication (local only), open two terminals again and run
+To verify that you have a functional ROS communication (local only), open two terminals again. In the first one, run
 ```bash
-RMW_IMPLEMENTATION=rmw_cyclonedds_cpp CYCLONEDDS_URI=file:///home/robot/ros2_ws/src/norlab_robot/scripts/config/cyclone_dds.xml ros2 run demo_nodes_cpp talker
+RMW_IMPLEMENTATION=rmw_cyclonedds_cpp \
+ CYCLONEDDS_URI=file:///home/robot/ros2_ws/src/norlab_robot/scripts/config/cyclone_dds.xml \
+ ros2 run demo_nodes_cpp talker
 ```
+in the second one, execute
 ```bash
-RMW_IMPLEMENTATION=rmw_cyclonedds_cpp CYCLONEDDS_URI=file:///home/robot/ros2_ws/src/norlab_robot/scripts/config/cyclone_dds.xml ros2 run demo_nodes_cpp listener
+RMW_IMPLEMENTATION=rmw_cyclonedds_cpp \
+ CYCLONEDDS_URI=file:///home/robot/ros2_ws/src/norlab_robot/scripts/config/cyclone_dds.xml \
+ ros2 run demo_nodes_cpp listener
 ```
 
 If you encountered any problems during these basic tests, scroll down to the known issues section.
@@ -70,7 +78,7 @@ If you encountered any problems during these basic tests, scroll down to the kno
 While it is possible to do way more with this cool `rmw` implementation, I didn't succeed in getting inter-computer communication work when relying only on CycloneDDS. So instead, we will install `zenoh`.
 
 #### Zenoh
-`zenoh-bridge-ros2dds` is a bridge between local DDS implementation and other `❗️` instances on the network.
+`zenoh-bridge-ros2dds` is a bridge between local DDS implementation and other `zenoh` instances on the network.
 We will start by installing it with
 ```bash
 echo "deb [trusted=yes] https://download.eclipse.org/zenoh/debian-repo/ /" | sudo tee -a /etc/apt/sources.list > /dev/null
@@ -85,7 +93,12 @@ or if your system is Iron/Jazzy and later:
 ```bash
 export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
 ```
-While the guide recommends also setting different `ROS_DOMAIN_ID` on each computer, it doesn't seem to be necessary.
+Unfortunately the `ROS_LOCALHOST_ONLY` doesn't seem to work properly, so we also need to modify each computer's `ROS_DOMAIN_ID` to differ.
+On the Warthog, I chose:
+- `low-level`: 215
+- `jetson-orin`: 216
+- `high-level`: 3
+
 When this is done, you can execute `zenoh-bridge-ros2dds` and `zenoh-bridge-ros2dds -e tcp/<robot-ip>:7447` on your two devices (❗this will not work on the Warthog since there's another instance of `zenoh-bridge-ros2dds` already running❗️).
 After launching the two bridges, you can try the `talker listener` demo mentioned earlier and should see messages being sent between your devices.
 
@@ -125,7 +138,8 @@ The sections called `scouting` and `gossip` ensure that a new device is discover
 While, in general, we wouldn't need to list the devices in either the `connect` or `listen` sections, we can do some optimization and avoid some issues by doing so.
 For example, `high-level` and `jetson-orin` are connected through two routes:
 - 192.168.3.*/24 through the switch
-- 10.0.0.*/24 direct connection
+- 10.0.0.*/24 a direct connection
+
 we can specify that the desired route is through the direct link:
 ```json
 connect: {
@@ -135,6 +149,7 @@ connect: {
   },
 ```
 and similarly on `jetson-orin`.
+
 Another optimization we can do is to only listen on the interfaces where we actually expect Zenoh traffic. On the `high-level`, these would be:
 ```json
 listen: {
@@ -232,3 +247,15 @@ in your `launch_zenoh.service` file.
 2. `jetson-orin` doesn't show all topics published at `low-level`. The missing topics are `/controller/cmd_vel /joint_states /warthog/platform/cmd_lights /warthog/platform/emergency_stop` and at the time of writing this guide, there wasn't any publisher on these 4 topics, so it is a correct behavior.
 
 3. It is impossible to downsample large ROS messages (for example images) when using `zenoh-bridge-ros2dds`. I created a [Github issue](https://github.com/eclipse-zenoh/zenoh-plugin-ros2dds/issues/371) asking about this.
+
+4. When nothing works anymore, it's often a good idea to restart all `zenoh` services. Use the function below to restart `launch_zenoh.service` on all three computers:
+
+```bash
+restart_all_zenoh() {
+	password="" # fill the password value
+	command="sudo -S systemctl restart launch_zenoh.service"
+	echo $password | ssh warthog-high-level $command
+	echo $password | ssh warthog-low-level $command
+	echo $password | ssh warthog-jetson-orin $command
+}
+```
