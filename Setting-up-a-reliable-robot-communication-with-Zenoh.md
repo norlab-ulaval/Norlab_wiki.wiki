@@ -171,6 +171,7 @@ KillSignal=SIGINT
 RestartKillSignal=SIGINT
 Restart=on-failure
 RestartSec=2
+TimeoutStopSec=10s
 User=robot
 StandardOutput=journal
 StandardError=journal
