@@ -24,6 +24,7 @@
 * [[How to use a CB Radio when going in the forest]]
 * [[IP forwarding]]
 * [[Emlid Data Postprocessing (PPK)]]
+* [[Setting up a reliable robot communication with Zenoh]]
 
 ## Templates
 
