@@ -35,12 +35,15 @@ Computer's [User Manual](https://advdownload.advantech.com/productfile/Downloadf
 
 The computer setup was done following [[Warthog Low‐Level Setup]].
 
-# Jetson
+## Jetson
 
 * There is a [Jetson Orin AGX](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) inside the Warthog, its IP address is 192.168.0.5.
 * For now, it is used for the [ROS1 Bridge](https://github.com/norlab-ulaval/ros1_bridge/tree/warthog) and the [ZED X](https://store.stereolabs.com/en-ca/products/zed-x-stereo-camera) stereo camera.
 * The installation was made following these [setup scripts](https://github.com/norlab-ulaval/warthog_orin_setup_scripts).
 * The GPIO pinout can be found [here](https://jetsonhacks.com/nvidia-jetson-agx-orin-gpio-header-pinout/). There a confusion in the I2C bus naming convention. SCK/SCL pin corresponds to I2C5_CLK and the SDI/SDA to I2C5_DAT.
+
+# ROS comm
+We use `zenoh` for inter-computer communication on the Warthog. The full description is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Setting-up-a-reliable-robot-communication-with-Zenoh).
 
 # Router
 The router's model is RouterBOARD 962UiGS-5HacT2HnT, equipped with 5 1 Gb/s ports. [Specifications](https://mikrotik.com/product/RB962UiGS-5HacT2HnT#fndtn-specifications)
