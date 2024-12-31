@@ -16,7 +16,8 @@
 
 * [[Warthog Teach and Repeat (ROS1)]]
 * [[Warthog Teach and Repeat (ROS2)]]
-* [[Time Synchronization]]
+* [[Time Synchronization (NTP)]]
+* [[Time Synchronization (PTP)]]
 * [[Deployment of Robotic Total Stations (RTS)]]
 * [Deployment of the backpack GPS](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Deployment-of--the-backpack-GPS)
 * [[Warthog Emlid GPS]]
