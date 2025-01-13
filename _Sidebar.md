@@ -6,6 +6,7 @@
 
 * [[Warthog]]
 * [[Marmotte]]
+* [[Castor]]
 * [[Husky]]
 * [[Backpack]]
 * [[UR10E Robotic Arm]]
