@@ -12,11 +12,15 @@ Host github.com
 # NORLAB robots
 
 Host marmotte-dell
-    Hostname 192.168.5.100
+    Hostname 192.168.5.2
     User robot
 
 Host marmotte-xavier
-    Hostname 192.168.5.101
+    Hostname 192.168.5.3
+    User robot
+
+Host castor
+    Hostname 192.168.4.2
     User robot
 
 Host husky-dell
@@ -50,12 +54,6 @@ Host sphere-wifi
 Host cube
     Hostname 10.42.0.1
     User ubuntu
-
- Host theodolite-master
-   HostName 192.168.0.241
-   User pi
-   Port 22
-
 ```
 
 Then simply ssh e.g. `ssh husky`. Also, you can use `ssh-copy-id husky` to free yourself of writing passwords each time.
