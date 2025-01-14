@@ -19,6 +19,10 @@ A preliminary User Guide (only in French) was provided by Sysnergie and is avail
 * A CAN bus (ethernet cable) is accessible to debug the state of the batteries inside the left rocker
 * The charging port is also accessible inside the left rocker
 * **Always power off the robot before charging, because the batteries will shut down upon connection with the charger**
+* We need to keep track of the imbalance level of the batteries, if it gets too high the BMS will shut down the batteries. The maximum imbalance level is 750 mV, but we should never exceed 500 mV when using the robot. The reason for that is heaters will turn on when charging the batteries at a low temperature, which will draw current from the batteries and can increase the imbalance level of the batteries.
+* When reaching 30% state of charge (SoC), we should start bringing the robot back to its charging station, we can go under 30%, but this ensures that if anything happens on the way back, the robot has enough battery charge to handle it (i.e. deep snow, getting stuck).
+* **We must verify that the warthog can handle going as low as 30% SoC. The old batteries were 48V nominal, and the new ones are 43V nominal. The low-level system could have a shutdown/protection mechanism against low voltage batteries, which could impact the lowest SoC to which we can go.**
+* **Suggestion: We should add the imbalance, pack temperature, soc, and pack voltage to our foxglove interfaces. This would allow us to have the information easily accessible. A screen directly on the robot displaying these information could also be useful, as we would not need a computer to access the information.**
 
 ## CAN-Bus Configuration
 
