@@ -106,9 +106,10 @@ export ZENOH_SESSION_CONFIG_URI=$NORLAB_ROBOT_PATH/config/zenoh_session.json5
 in `norlab_robot/scripts/bash/env.sh`.
 #### Connecting with remote computer
 If you wanna be able to access the topics and nodes published on Castor's computer, you can again `sudo apt install ros-$ROS_DISTRO-rmw-zenoh-cpp`. In your `zenoh_router.json5`, specify Castor computer's IP address:
-```
+```json5
 {
   connect: {
+/// assuming you are connected to the wifi network castor_norlab
     endpoints: ["tcp/192.168.4.2:7447"],
   },
 }
@@ -117,9 +118,13 @@ and run zenoh-router with
 ```shell
 export RMW_IMPLEMENTATION=rmw_zenoh_cpp
 export ZENOH_ROUTER_CONFIG_URI=$HOME/config/zenoh_session.json5
+export ROS_DOMAIN_ID=4 # 4 is Castor's domain id
 ros2 run rmw_zenoh_cpp rmw_zenohd
 ```
-
-❗❗❗While this configuration should be enough to get the comm working, it is unfortunately not the case in the moment. ❗❗❗
-### Debugging and known issues
+in a second terminal window, list all available topics on Castor with
+```shell
+export RMW_IMPLEMENTATION=rmw_zenoh_cpp
+export ROS_DOMAIN_ID=4 # 4 is Castor's domain id
+ros2 topic list
+```
 - [Crash when program terminates](https://github.com/ros2/rmw_zenoh?tab=readme-ov-file#crash-when-program-terminates)
