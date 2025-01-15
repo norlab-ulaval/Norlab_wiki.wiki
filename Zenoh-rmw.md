@@ -9,6 +9,8 @@ At the moment of writing this guide `ros2-humble-rmw-zenoh-cpp` is not yet offic
 ```shell
 sudo apt install ros-$ROS_DISTRO-rmw-zenoh-cpp
 ```
+ℹ️ It might be a good idea to change ros2 debian repository back to stable from testing at this point.
+
 If an old rmw was already running (you didn't start the robot with all zenoh enabled), kill it with
 ```shell
 pkill -9 -f ros && ros2 daemon stop
@@ -117,7 +119,7 @@ If you wanna be able to access the topics and nodes published on Castor's comput
 and run zenoh-router with
 ```shell
 export RMW_IMPLEMENTATION=rmw_zenoh_cpp
-export ZENOH_ROUTER_CONFIG_URI=$HOME/config/zenoh_session.json5
+export ZENOH_ROUTER_CONFIG_URI=$HOME/config/zenoh_router.json5
 export ROS_DOMAIN_ID=4 # 4 is Castor's domain id
 ros2 run rmw_zenoh_cpp rmw_zenohd
 ```
@@ -127,4 +129,8 @@ export RMW_IMPLEMENTATION=rmw_zenoh_cpp
 export ROS_DOMAIN_ID=4 # 4 is Castor's domain id
 ros2 topic list
 ```
+While the above was working on both Ubuntu 22 and 24, we didn't get any messages through with `ros2 topic echo` on Ubuntu 24.
+Even though a small message, such as `/joy` or `/chatter`, passed on Ubuntu 22, we still weren't able to receive larger ROS messages, such as point clouds. The router config probably needs more tweaking to achieve the desired performance.
+
+### Known issues
 - [Crash when program terminates](https://github.com/ros2/rmw_zenoh?tab=readme-ov-file#crash-when-program-terminates)
