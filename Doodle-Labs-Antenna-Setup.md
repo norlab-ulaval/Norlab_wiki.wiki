@@ -4,14 +4,20 @@ This is a first draft explaining the Doodle Labs antennas' setup for ASAP-MO. We
 Wearable Antenna
 MAC: 00-30-1A-3A-67-EA
 IP: 10.223.103.234
+Hardware: Sturdy Steve
+Hardware IP: 10.223.50.200 / Subnet: 255.255.0.0
 ```
 ```
 Clearbox Antenna
 MAC: 00-30-1A-3A-4F-9A
 IP: 10.223.79.154
+Hardware: XXX
+Hardware IP: 10.223.50.XXX / Subnet: 255.255.0.0
 ```
 ```
 Beigebox Antenna
 MAC: 00-30-1A-3A-10-C2
 IP: 10.223.16.194
+Hardware: Castor
+Hardware IP: 10.223.50.4 / Subnet: 255.255.0.0
 ```
