@@ -21,3 +21,8 @@ IP: 10.223.16.194
 Hardware: Castor
 Hardware IP: 10.223.50.4 / Subnet: 255.255.0.0
 ```
+
+To teleoperate using Sturdy Steve, start the script in `norlab_robot`
+```
+./asapmo_remote_control.sh
+```
