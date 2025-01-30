@@ -1,0 +1,1 @@
+This is a first draft explaining the Doodle Labs antennas' setup for ASAP-MO. We have 3 antennas: 2 mini-OEM Dual-Band Mesh Rider Radio - 915 MHz and 2450 MHz (ISM bands) [datasheet here](https://techlibrary.doodlelabs.com/mini-oem-dual-band-mesh-rider-radio-915-mhz-and-2450-mhz-ism-bands)
