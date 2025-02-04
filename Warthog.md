@@ -43,7 +43,7 @@ The computer setup was done following [[Warthog Low‐Level Setup]].
 * The GPIO pinout can be found [here](https://jetsonhacks.com/nvidia-jetson-agx-orin-gpio-header-pinout/). There a confusion in the I2C bus naming convention. SCK/SCL pin corresponds to I2C5_CLK and the SDI/SDA to I2C5_DAT.
 
 # ROS comm
-We use `zenoh` for inter-computer communication on the Warthog. The full description is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Setting-up-a-reliable-robot-communication-with-Zenoh).
+We use `zenoh` for inter-computer communication on the Warthog. The full description is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Setting-up-a-reliable-robot-communication-with-Zenoh%E2%80%90RMW).
 
 # Router
 The router's model is RouterBOARD 962UiGS-5HacT2HnT, equipped with 5 1 Gb/s ports. [Specifications](https://mikrotik.com/product/RB962UiGS-5HacT2HnT#fndtn-specifications)
