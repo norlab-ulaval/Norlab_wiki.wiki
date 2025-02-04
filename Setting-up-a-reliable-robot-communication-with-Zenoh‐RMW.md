@@ -1,4 +1,4 @@
-This guide explains how to use Zenoh as an alternative middleware to DDS for ROS 2 communication on norlab robots.
+This guide explains how to use Zenoh as an alternative middleware to DDS for ROS 2 communication on norlab robots. This is now the preferred way to configure ROS 2 communication. If you want to use Zenoh-DDS bridge instead, check [this](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Zenoh%E2%80%90DDS-bridge) guide instead.
 
 #### Relevant links
 - [rmw_zenoh](https://github.com/ros2/rmw_zenoh)
