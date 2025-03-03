@@ -26,5 +26,13 @@ This page is dedicated to contain all the tests that are interesting for the con
 5. Repeat (2-4) but with all theses angles (45,90,135,180,). For 45 and 90 the robot should correct its orientation then continue. For 135,180 the robot should turn and to repeat the trajectory backwards. 
 
 
+# The (I am far from the trajectory) edgecase
+**Objective**:  Evaluate if the robot will behave correctly if the controller is mistuned during the trajectory
+**Typical trajectories**: 
+1. Record a 10 meters straight line trajectory.
+2. Manually drive the robot 2 meters to the right of the middle of the line with a difference of 0 degree from the starting orientation. 
+3. Let it go. The robot should go close to the trajectory
+4. Stop it when it reach back the trajectory
+5. Repeat (2-4) but with all theses angles (45,90,135,180,). TO VALIDATE
 
 
