@@ -16,11 +16,13 @@ For electronics:
 
 For hardware:
 - McMaster-Carr
+- Robotshop
 
 Others that we know of:
 - Amain Hobbies (for LiPo batteries)
 - Omer de Serres Place Ste-Foy 
 - Gosselin
+- Aeromao (Emlid supplier)
 
 ## Quotes
 To simplify the job of the department, we usually provide official quotes before ordering. To get these, you sometimes need to chat with representatives on some websites or find a "get a quote" link somewhere. The quotes should include the right billing and shipping addresses: 
