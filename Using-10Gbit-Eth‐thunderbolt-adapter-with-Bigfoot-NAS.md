@@ -22,3 +22,25 @@ Then, you can either access the web interface on [this address](https://192.168.
 - smb (Mac): smb://192.168.1.10
 
 You should see transfer speeds of about 1.2GB/s.
+
+
+
+# New technique to access FoMo data as a folder in your system 
+
+1. Create an ether net config for this adresse: 
+**ip adresses: **192.168.1.11
+**Netmask adresse: ** 255.255.255.0
+
+2. Connect the adaptor to your pc
+3. Select your ethernet configuration
+4. Create a folder /mnt/bigfoot
+5. Then in your terminal, mount the folder that was define as a share folder: 
+
+sudo mount -t nfs 192.168.1.10:/volume1/FoMo /mnt/bigfoot
+
+PS: The command needs to be executed each time your connecting. To make it automatically boot when you power on your computer you need to modify the file /etc/fstab and add the following line: 
+
+192.168.1.10:/volume1/FoMo /mnt/bigfoot nfs defaults 0 0
+
+# How to add a share folder in the nas
+
