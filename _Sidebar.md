@@ -109,10 +109,10 @@
 
 ## Nas & Server Information 
 
-*[[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
-*[[GPU Server]]
-*[[Mamba Server Setup]]
-*[[Server]]
+* [[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
+* [[GPU Server]]
+* [[Mamba Server Setup]]
+* [[Servers]]
 
 ## [[Norlab's Recipes |Recipes]]
 
