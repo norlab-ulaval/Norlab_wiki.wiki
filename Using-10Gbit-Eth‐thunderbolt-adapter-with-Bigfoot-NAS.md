@@ -42,5 +42,14 @@ PS: The command needs to be executed each time your connecting. To make it autom
 
 192.168.1.10:/volume1/FoMo /mnt/bigfoot nfs defaults 0 0
 
-# How to add a share folder in the nas
+# How to add an ip adresse to a share folder
+This section aims at explaining how to add an ipadresse to a share folder on the nas so that you can connect to it using the sudo mount technic. 
+1. Connect your computer to the newtork of the nas 
+2. Connect you to the nas using this [link](https://192.168.1.10:5001/#/signin)
+3. Open a control panel and go to SharedFolder
+4. Right-click -> edit on the share folder -> Nfs permission 
+5. Add the Ip adresse
+6. Save
+![modify_property](https://github.com/user-attachments/assets/08d0e7c9-0f62-43a7-9eb4-82ff531d9761)
 
+You can then use that ipadresse in your ethernet configuration. 
