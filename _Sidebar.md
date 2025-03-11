@@ -107,6 +107,13 @@
 * [[Troubleshooting Foxglove Studio]]
 * [[How to connect to remote a remote Windows Desktop on campus (Ubuntu)]]
 
+## Nas & Server Information 
+
+*[[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
+*[[GPU Server]]
+*[[Mamba Server Setup]]
+*[[Server]]
+
 ## [[Norlab's Recipes |Recipes]]
 
 <!--## [[Important deadlines]]-->
