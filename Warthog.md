@@ -63,6 +63,18 @@ There are two cameras installed on the Warthog.
 > Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
 
 
+# Motor Controllers
+
+The motor controllers in the Warthog are Sevcon Gen4 size 2 ([User Manual](https://electricdriveengineering.com.au/wp-content/uploads/2023/04/Gen4-Size-2-6-Product-Manual.pdf)) and its wiring looks similar to this (should make a better version):
+
+![image](https://github.com/user-attachments/assets/c8169101-a9a3-467d-80f1-131b91745191)
+
+
+# E-Stops
+
+(From Warthog's User Manual) _Pressing down one of the 4 red mushroom Stop buttons around the Warthog will disable power to the motor controller SEVCON devices (Key switch input on PIN 1). This disables the large contactors and also enables the brakes (passive, spring activated when not powered). The status indicator lights around the Warthog will flash red. To reset a Stop button, the top of the button should be twisted until the button pops out again. The GO button on Wireless remote must then pressed. The Warthog is fully enabled once a relay click is heard, and the front lights change to white._
+
+
 # Mechanical Details
 
 Warthog's CAD is available in OnShape.
