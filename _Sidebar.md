@@ -5,6 +5,7 @@
 ## Norlab's Robots
 
 * [[Warthog]]
+* [[Common problems Warthog]]
 * [[Marmotte]]
 * [[Castor]]
 * [[Husky]]
