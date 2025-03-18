@@ -35,6 +35,10 @@ Computer's [User Manual](https://advdownload.advantech.com/productfile/Downloadf
 
 The computer setup was done following [[Warthog Low‐Level Setup]].
 
+Schematic of the connections in the Low-Level ([draw.io version](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/Warthog_Low_Level.drawio)): 
+![Warthog_Low_Level drawio](https://github.com/user-attachments/assets/938ebc31-47d9-4982-8a4b-1de89217ccf3)
+
+
 ## Jetson
 
 * There is a [Jetson Orin AGX](https://developer.nvidia.com/embedded/learn/get-started-jetson-agx-orin-devkit) inside the Warthog, its IP address is 192.168.0.5.
@@ -51,6 +55,8 @@ The router's model is RouterBOARD 962UiGS-5HacT2HnT, equipped with 5 1 Gb/s port
 # Batteries
 
 A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries.
+
+Based on empirical testing, the batteries should never go lower than 34 V, otherwise the low-level computer will turn off. 
 
 # Cameras
 
