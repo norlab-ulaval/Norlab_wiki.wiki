@@ -44,3 +44,14 @@ Shipping address:
 Specific procedures:
 * Digikey: [[How to create a Digi Key quote]]
 * McMaster: [How to order with McMaster electronic basket](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/How%20to%20order%20with%20McMaster%20electronic%20basket.pdf)
+
+## If sending invoices (info from Service des Finances)
+
+Lorsque vous faites parvenir votre facture à payer, assurez-vous que celle-ci est conforme et que les mentions suivantes apparaissent :
+* Numéro de facture
+* Date de facturation
+* Facture émise uniquement au nom de l’Université Laval
+* Numéro de bon de commande visible (soit sur la facture, soit dans l’objet du courriel ou soit dans le corps du courriel)
+* À noter que les documents suivants ne sont pas considérés comme des factures conformes et sont donc refusés : les avis de paiement, les soumissions, les factures pro forma, les confirmations de commande et les factures sans bon de commande.
+
+** Ces informations sont importantes, car elles éviteront les délais de paiement inutiles.
