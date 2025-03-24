@@ -271,6 +271,34 @@ cat /etc/passwd | grep /bin/bash | awk -F: '{ print $1}' | while read user; do e
 22. OCI Runtime
 Follow [https://slurm.schedmd.com/containers.html](https://slurm.schedmd.com/containers.html)
 
+Copy the config from `/etc/slurm/ and `/etc/containers/containers.conf`
+
+Some random things I've tried until it worked:
+
+```bash
+sudo dnf install lua-json
+cd /sys/fs/cgroup/system.slice/
+sudo mkdir slurmstepd.scope
+sudo chown -R slurm:slurm slurmstepd.scope/
+```
+
+Should be able to run and have different ID each time.
+
+```bash
+podman run centos /bin/sh -c 'echo $SLURM_JOB_ID'
+```
+
+```bash
+#!/bin/bash
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=16
+#SBATCH --time=10-00:00
+#SBATCH --job-name=test_job
+#SBATCH --output=%x-%j.out
+
+podman run --gpus=all -e SLURM_JOB_ID=$SLURM_JOB_ID ubuntu bash -c "nvidia-smi -lms 2000"
+```
+
 # Running jobs
 
 As users do not have root access on the Mamba Server, every project should be ran in a container. We recommend using [podman](https://podman.io/).
