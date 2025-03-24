@@ -268,6 +268,9 @@ Add the following cronjob to `sudo crontab -u root -e`:
 cat /etc/passwd | grep /bin/bash | awk -F: '{ print $1}' | while read user; do echo "Processing user $user..." && sudo -u $user -H bash -c "cd && podman system prune -af"; done
 ```
 
+22. OCI Runtime
+Follow [https://slurm.schedmd.com/containers.html](https://slurm.schedmd.com/containers.html)
+
 # Running jobs
 
 As users do not have root access on the Mamba Server, every project should be ran in a container. We recommend using [podman](https://podman.io/).
