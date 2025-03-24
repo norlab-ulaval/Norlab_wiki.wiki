@@ -110,8 +110,8 @@ This guide's purpose is to give a quick overview of how to install everything re
 	# Build Slurm RPM
 	sudo su
 	cd
-	wget https://download.schedmd.com/slurm/slurm-24.05.0-0rc1.tar.bz2
-	rpmbuild -ta slurm-24.05.0-0rc1.tar.bz2
+	wget https://download.schedmd.com/slurm/slurm-24.11.3.tar.bz2
+	rpmbuild -ta slurm-24.11.3.tar.bz2
 	cd rpmbuild/RPMS/x86_64/
 	dnf --nogpgcheck localinstall *.rpm -y
 	# To reinstall if you recompile
