@@ -269,7 +269,7 @@ cat /etc/passwd | grep /bin/bash | awk -F: '{ print $1}' | while read user; do e
 ```
 
 22. OCI Runtime
-Follow [https://slurm.schedmd.com/containers.html](https://slurm.schedmd.com/containers.html)
+Follow [https://slurm.schedmd.com/containers.html](https://slurm.schedmd.com/containers.html) and [https://slurm.schedmd.com/SLUG23/containers-slug23.pdf](https://slurm.schedmd.com/SLUG23/containers-slug23.pdf)
 
 Copy the config from `/etc/slurm/ and `/etc/containers/containers.conf`
 
