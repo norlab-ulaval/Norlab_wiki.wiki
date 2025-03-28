@@ -114,6 +114,7 @@
 * [[GPU Server]]
 * [[Mamba Server Setup]]
 * [[Servers]]
+* [[Link 2 NAS together]]
 
 ## [[Norlab's Recipes |Recipes]]
 
