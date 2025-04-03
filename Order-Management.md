@@ -17,7 +17,7 @@ For electronics:
 For hardware:
 - McMaster-Carr
 - Robotshop
-
+- Canadian tire vanier (doomlarouceh@hotmail.ca) 
 Others that we know of:
 - Amain Hobbies (for LiPo batteries)
 - Omer de Serres Place Ste-Foy 
@@ -55,3 +55,6 @@ Lorsque vous faites parvenir votre facture à payer, assurez-vous que celle-ci e
 * À noter que les documents suivants ne sont pas considérés comme des factures conformes et sont donc refusés : les avis de paiement, les soumissions, les factures pro forma, les confirmations de commande et les factures sans bon de commande.
 
 ** Ces informations sont importantes, car elles éviteront les délais de paiement inutiles.
+
+
+# Mail template in french: 
