@@ -58,3 +58,37 @@ Lorsque vous faites parvenir votre facture à payer, assurez-vous que celle-ci e
 
 
 # Mail template in french: 
+
+Bonjour, 
+
+Tels que discuté au téléphone, j'aurais besoin d'une soumission pour les items suivants: 
+
+Item1 : #009-0099-8
+Qty: 2
+
+Item 2:  #140-0066-0 
+Qty: 1 
+
+Pour être sur que la soumission passe au système des finances, il faut qu'elle contient les informations suivantes: 
+
+1) L'adresse de facturation:  
+      Université Laval  
+      Service des finances, 2345 allée des Bibliothèques,  
+      Québec QC G1V 0A6 Canada  
+2) L'adresse de Livraison:  
+      François Pomerleau  
+      1065, avenue de la Médecine,  
+      Pavillon AdrienPouliot, porte 18 Local 0902  
+      Québec QC G1V 0A6 Canada  
+3) Un numéro de soumission  
+4) La date actuelle
+5) Les taxes 
+6) Le coût de la livraison si la livraison n'est pas gratuite
+7) L'adresse complète de votre compagnie  
+8) La liste détaillé des items
+
+Merci beaucoup, 
+
+Nicolas Samson
+
+   
