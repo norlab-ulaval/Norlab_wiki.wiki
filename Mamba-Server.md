@@ -12,16 +12,15 @@ We describe here how to add volumes to avoid copying the data in the container.
 # Build the image
 buildah build --layers -t myproject .
 
-# Run docker image
-export CONFIG=path/to/config> # for example `config/segsdet.yaml`
+# Test variables
 export CUDA_VISIBLE_DEVICES=0 # or `0,1` for specific GPUs, will be automatically set by SLURM
 
-podman run --gpus all --rm -it --ipc host \
+# Run the image
+podman run --gpus=all -e SLURM_JOB_ID=$SLURM_JOB_ID -e CUDA_VISIBLE_DEVICES=$CUDA_VISIBLE_DEVICES
   -v .:/app/ \
   -v /app/data \
   -v ./data/coco/:/app/data/coco \
-  -v /dev/shm:/dev/shm \
-  myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
+  myproject bash -c "python3 tools/train.py --gpu $CUDA_VISIBLE_DEVICES"
 ```
 
 After you verified everything works on your machine, copy the code on the server and write a Slurm job script.
@@ -31,46 +30,18 @@ After you verified everything works on your machine, copy the code on the server
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=16
 #SBATCH --time=10-00:00
-#SBATCH --job-name=$NAME
+#SBATCH --job-name=job_name
 #SBATCH --output=%x-%j.out
 
 cd ~/myproject || exit
 buildah build --layers -t myproject .
 
-export CONFIG=path/to/config> # for example `config/segsdet.yaml`
-
-# Notice there is no -it option
-podman run --gpus all --rm --ipc host \
+# Run the image
+podman run --gpus=all -e SLURM_JOB_ID=$SLURM_JOB_ID -e CUDA_VISIBLE_DEVICES=$CUDA_VISIBLE_DEVICES
   -v .:/app/ \
   -v /app/data \
   -v ./data/coco/:/app/data/coco \
-  -v /dev/shm:/dev/shm \
-  myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
-```
-
-Then, you can queue the job using `sbatch job.sh` and see the queued jobs using `squeue`.
-For an easier experience, you can use [willGuimont/sjm](https://github.com/willGuimont/sjm).
-After you've verified this works, use the following code to kill the container when the slurm job stops.
-
-```bash
-# Notice the -d option to detach the process, and no -it option
-container_id=$(
-  podman run --gpus all --rm -d --ipc host \
-  -v .:/app/ \
-  -v /app/data \
-  -v ./data/coco/:/app/data/coco \
-  -v /dev/shm:/dev/shm \
-  myproject bash -c "python3 tools/train.py $CONFIG --gpu $CUDA_VISIBLE_DEVICES"
-)
-
-stop_container() {
-  podman logs $container_id
-  podman container stop $container_id
-}
-
-trap stop_container EXIT
-echo "Container ID: $container_id"
-podman wait $container_id
+  myproject bash -c "python3 tools/train.py --gpu $CUDA_VISIBLE_DEVICES"
 ```
 
 You can then run the job using:
@@ -84,6 +55,11 @@ And see the running jobs using:
 ```bash
 squeue
 ```
+
+# `sjm`
+
+For an easier experience, you can use [willGuimont/sjm](https://github.com/willGuimont/sjm).
+It allows to create temporary scripts easily and run them on a remote SLURM server.
 
 # Remote connection
 
