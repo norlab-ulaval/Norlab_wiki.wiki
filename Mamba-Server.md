@@ -20,7 +20,7 @@ podman run --gpus=all -e SLURM_JOB_ID=$SLURM_JOB_ID -e CUDA_VISIBLE_DEVICES=$CUD
   -v .:/app/ \
   -v /app/data \
   -v ./data/coco/:/app/data/coco \
-  myproject bash -c "python3 tools/train.py --gpu $CUDA_VISIBLE_DEVICES"
+  myproject bash -c "python3 train.py --gpu $CUDA_VISIBLE_DEVICES"
 ```
 
 After you verified everything works on your machine, copy the code on the server and write a Slurm job script.
@@ -41,7 +41,7 @@ podman run --gpus=all -e SLURM_JOB_ID=$SLURM_JOB_ID -e CUDA_VISIBLE_DEVICES=$CUD
   -v .:/app/ \
   -v /app/data \
   -v ./data/coco/:/app/data/coco \
-  myproject bash -c "python3 tools/train.py --gpu $CUDA_VISIBLE_DEVICES"
+  myproject bash -c "python3 train.py --gpu $CUDA_VISIBLE_DEVICES"
 ```
 
 You can then run the job using:
