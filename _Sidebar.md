@@ -111,7 +111,7 @@
 ## Nas & Server Information 
 
 * [[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
-* [[GPU Server]]
+* [[GPU Servers]]
 * [[Mamba Server Setup]]
 * [[Servers]]
 * [[Link 2 NAS together]]
