@@ -71,7 +71,7 @@
 * [[Odometry Stack]]
 
 ## Deep Learning
-* [[GPU Server]]
+* [[GPU Servers]]
 * [[Compute Canada Quickstart]]
 
 ## ROS
