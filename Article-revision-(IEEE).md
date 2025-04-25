@@ -66,7 +66,7 @@ Verify if it is the case for the paper you are submitting, but for TFR-2024, it 
 * Write the number of the comment, then the comments in bold after.
 * Write the number of the answer in the comment. 
 This should give something similar to that for each comment:
-![image](https://github.com/user-attachments/assets/783fbc8e-011c-41c6-a7c0-06011a792f02)
+//![image](https://github.com/user-attachments/assets/783fbc8e-011c-41c6-a7c0-06011a792f02)
 
 Here is a list of comments and advice for writing the answer: 
 * Avoid addressing the reviewer directly as it gives the impression that you know who he is, which is not supposed to happen.
