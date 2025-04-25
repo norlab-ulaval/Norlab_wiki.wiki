@@ -66,7 +66,7 @@ Verify if it is the case for the paper you are submitting, but for TFR-2024, it 
 * Write the number of the comment, then the comments in bold after.
 * Write the number of the answer in the comment. 
 This should give something similar to that for each comment:
-//![image](https://github.com/user-attachments/assets/783fbc8e-011c-41c6-a7c0-06011a792f02)
+![image](https://github.com/user-attachments/assets/783fbc8e-011c-41c6-a7c0-06011a792f02)
 
 Here is a list of comments and advice for writing the answer: 
 * Avoid addressing the reviewer directly as it gives the impression that you know who he is, which is not supposed to happen.
@@ -83,13 +83,13 @@ To obtain the diff follow the steps:
 3. Add this line in it:
 `$pdflatex = "latexdiff --graphics-markup=1 <old version of the main.tex> <new version of the main.tex> main-d.tex; pdflatex %O  main-d"`
 Here is an example: 
-![image](https://github.com/user-attachments/assets/386dccac-bf86-4910-b525-73320e207a7c)
+//![image](https://github.com/user-attachments/assets/386dccac-bf86-4910-b525-73320e207a7c)
 
 
 
 4. Recompile your documentation
 5. Verify the modifications are correct. The diff should look like that : 
-![image](https://github.com/user-attachments/assets/61aee767-5594-46e5-8a5f-9d0a9eb38ff5)
+//![image](https://github.com/user-attachments/assets/61aee767-5594-46e5-8a5f-9d0a9eb38ff5)
 6. To go back to a non-diff compile document just add a % in front of the line `$pdflatex = "latexdiff --graphics-markup=1 <old version of the main.tex> <new version of the main.tex> main-d.tex; pdflatex %O  main-d"`
 
 ***Adjustment of the figure updated
