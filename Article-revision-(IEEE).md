@@ -13,7 +13,7 @@ To obtain the diff follow the steps:
 3. Add this line in it:
 `$pdflatex = "latexdiff --graphics-markup=1 <old version of the main.tex> <new version of the main.tex> main-d.tex; pdflatex %O  main-d"`
 It should look like that : 
-![image](https://github.com/user-attachments/assets/c9c786b6-919c-4c36-9f83-9feb004ecc08)
+![image](https://github.com/user-attachments/assets/344a29b6-c28e-4d95-b9d2-6d0c05b797a1)
 
 
 4. Recompile your documentation
@@ -27,6 +27,5 @@ The --graphics-markup arg is use to control how the figure are updated there is 
 2. --graphics-markup=1 : The updated figures have a blue contour.
 3. --graphics-markup=2 : The old and the updated figures are presented. The old figure has a red X on it and is 50% the scale of the new figure that has a blue contour. **However, this method might destroy your alignment**. Folowing the documentation they do not have parameters to fix it. Thus, go back to --graphics-markup=1 instead. 
    
-![image](https://github.com/user-attachments/assets/344a29b6-c28e-4d95-b9d2-6d0c05b797a1)
 
 *** For more information you can look at this  [page](https://www.overleaf.com/learn/latex/Articles/How_to_use_latexdiff_on_Overleaf) or this [documentation](https://ctan.mirror.globo.tech/support/latexdiff/doc/latexdiff-man.pdf) for more advanced features.
