@@ -16,9 +16,10 @@ It should look like that :
 ![image](https://github.com/user-attachments/assets/344a29b6-c28e-4d95-b9d2-6d0c05b797a1)
 
 
+
 4. Recompile your documentation
 5. Verify the modifications are correct. The diff should look like that : 
-
+![image](https://github.com/user-attachments/assets/61aee767-5594-46e5-8a5f-9d0a9eb38ff5)
 6. To go back to a non-diff compile document just add a % in front of the line `$pdflatex = "latexdiff --graphics-markup=1 <old version of the main.tex> <new version of the main.tex> main-d.tex; pdflatex %O  main-d"`
 
 ***Adjustment of the figure updated
