@@ -37,11 +37,7 @@ Here is a list of comments and advice for writing the answer:
 * Avoid addressing the reviewer directly as it gives the impression that you know who he is, which is not supposed to happen.
 * Your answer is a TLDR explaining if you did the change or not, what change you made (TLDR), and where to find the change in the text (section). 
 
-
-
-
-
-
+If you want an example click on this [link](https://www.overleaf.com/4521814763gnnjkfdrpbcb#b6d154)
 
 ## Produce the diff-file 
 The describe technique is to modify the overleaf compiler temporarely to produce a diff when compiling your project.   
