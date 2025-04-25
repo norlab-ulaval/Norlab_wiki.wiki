@@ -1,3 +1,42 @@
+## Produce the Author response. 
+
+### Title
+For the title of your answer, add this code at the beginning of your document and replace the <manuscript number with your manuscript number>. 
+
+`\begin{minipage}{0.5\textwidth}
+	\begin{flushright} \large
+	\end{flushright}
+\end{minipage}\\
+\rule{\linewidth}{0.2 mm} \vspace{0.1mm} 
+
+\begin{centering}
+        {\Large \bfseries Revision of Manuscript ID <**Manuscripot ID**> } \\
+	\vspace{0.2 cm}\
+	\rule{\linewidth}{0.2 mm}\vspace{0.1mm}
+\end{centering}` 
+
+
+### Introduction paragraph 
+
+At the beginning of the author's response write a small paragraph to introduce the letter it should contain: 
+1. Adresse the editor (ex: Dear Prof. <Editor's name>)
+2. Recall the name of the manuscript, the journal/special edition.
+3. Thanks for the comments.
+4. Explain that each reviewer's comments are answered following the order you received them (reviewer one, then reviewer two).
+4. Add a TLDR summarizing the major changes between the precedent and current submission.
+
+### T-FR comments/answer section 
+Divide the answer into two sections: one for the first reviewer and the other for the second reviewer. 
+Verify if it is the case for the paper you are submitting, but for TFR-2024, it was necessary to write each comment, then write the answer to it.
+* Write the number of the comment, then the comments in bold after.
+* Write the number of the answer in the comment. 
+This should give something similar to that for each comment:
+![image](https://github.com/user-attachments/assets/783fbc8e-011c-41c6-a7c0-06011a792f02)
+
+Here is a list of comments and advice for writing the answer: 
+* Avoid addressing the reviewer directly as it gives the impression that you know who he is, which is not supposed to happen.
+* Your answer is a TLDR explaining if you did the change or not, what change you made (TLDR), and where to find the change in the text (section). 
+
 
 
 
