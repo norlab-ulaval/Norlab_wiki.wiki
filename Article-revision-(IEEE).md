@@ -12,8 +12,8 @@ To obtain the diff follow the steps:
 2. Create a file named latexmkrc in your overleaf project.   
 3. Add this line in it:
 `$pdflatex = "latexdiff --graphics-markup=1 <old version of the main.tex> <new version of the main.tex> main-d.tex; pdflatex %O  main-d"`
-It should look like that : 
-![image](https://github.com/user-attachments/assets/344a29b6-c28e-4d95-b9d2-6d0c05b797a1)
+Here is an example: 
+![image](https://github.com/user-attachments/assets/386dccac-bf86-4910-b525-73320e207a7c)
 
 
 
