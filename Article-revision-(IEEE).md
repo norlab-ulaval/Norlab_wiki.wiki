@@ -1,11 +1,11 @@
 ## General step of the process
 The steps for the article revision are: 
 1. Comments dissection 
-2. Deciding which comments will be answered and not answered. Note that for a journal you need to answer to all comments even if you made major modifications or no modifications. 
+2. Deciding which comments will be applied and which will not be applied. Note that for a journal, you need to respond to all comments, even if you made major modifications or no modifications. 
 3. Write the author's response
 4. Pass Grammarly on everything 
 5. Produce the diff if necessary. 
-6. Ask the coauthor's to re-read it.
+6. Ask the coauthors to re-read it.
 7. Once François/Philippe has given you the ok, submit.   
 
 ## Comments dissection
@@ -26,7 +26,13 @@ When introducing your figure in the text, do you:
 * Have sufficient spacing for each subpart of the figure. 
 This checkup can also be used for caption. 
 
-   
+To determine which comments are most important, look at: 
+1. Expressions like "Highly important" and other...
+2. "should", "could", "would"  
+
+Combine all the comments in one folder and rank them by priority. 
+Then estimate the work for applying the modification to each comment. 
+
 ## Produce the Author response. 
 
 ### Title
