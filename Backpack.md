@@ -1,29 +1,50 @@
-# SSH information
-**Wifi name:** backpack
-### Xavier
+# General
+
+**Main platform's maintainer: Olivier Gamache**
+
+The backpack is a wearable platform mostly used for data acquisition. A detailed description of the platform is provided in [this article](https://ieeexplore-ieee-org.acces.bibl.ulaval.ca/abstract/document/10982150).
+
+# Ethernet cards
+
+The backpack has 4 independent Ethernet cards. Here is a quick description of each one of them:
+
+* ETH0: Connected to the Doodle Labs Wearable radio
+> IP address: 10.223.8.100
+
+> Gateway: 255.255.0.0
+
+* ETH1: Connected to ...
+> IP address: ***
+
+* ETH2: Connected to ...
+> IP address: ***
+
+* ETH3: Connected to the backpack's external Ethernet port. Useful to connect to the Internet.
+> IP address: Automatic DHCP
+
+# Wireless connectivity
+
+First, to SSH into the backpack, download the config from the [Norlab ssh config file](https://github.com/norlab-ulaval/Norlab_wiki/wiki/SSH-Config)
+
+To connect to the Jetson Xavier AGX, use the wifi provided by the Doodle Labs Wearable radio. For now, no DHCP server is running on either the radio or the computer, meaning that you need to manually set your wifi IP address to the same subnet. Since the gateway is 16, you just have to select your IP address to be in the 10.223.<>.<> subnet.
 ```
-Username xavier: robot
-Hostname xavier: backpack-xavier
-IP address xavier: 10.42.0.1
+Wifi name: BackpackDoodleLabsWifi
+Static IP (for example, set your own in your configs): 10.223.8.55
 ```
 
-# Switch Configuration (Ubiquiti Lite 8 PoE)
-```
-Unifi switch  name: Backpack Switch
-Unifi account user: norlab
-Static IP address: 192.168.3.20
-```
-The static IP was set following [this site](https://community.ui.com/questions/How-to-set-a-specific-IP-for-a-new-switch/70253208-a293-4077-beba-65a110f69a0b).
+Once you are connected to the Wifi, you can either connect through SSH or by using NoMachine.
 
-## To connect to the switch, you need to:
-> 1. Use a Windows computer and install the following [Unifi Network application](https://www.ui.com/download/unifi/).
-> 1. Change your IP address to be on the same subnet as the switch (look at the beginning of the section).
-> 1. Start the Unifi Network application and click on "Launch a Browser to Manage the Network".
-> 1. You should see the switch under "Unifi Devices". It can be managed from there. 
+# Main code
 
-## VLANs and ports
-The switch has 2 VLANs configured to optimize the network flow between each camera and its network card on the Xavier. It was configured following [this guide](https://lazyadmin.nl/home-network/unifi-vlan-configuration/).
-  - VLAN 1 : eth1 (Port 8), Camera 1 (Port 1) and Lidar (Port 5) 
-  - VLAN 2 : eth0 (Port 7) and Camera 2 (Port 2)
+The backpack is still on ROS1 Melodic. The whole workspace is on GitHub in [this repository](https://github.com/norlab-ulaval/backpack_workspace).
 
-The port 6 is reserved for local access to the switch and network.
+# Collecting data
+
+If you wish to use the backpack to collect any modalities that are installed on it, you can directly use the two push buttons on the control panel:
+1. Push the left button (you should see a blue light on the button's head). This starts the sensors. On the LCD screen, the sensors' status should change to `IDLE` when each sensor is ready.
+2. Push the right button to start the recording. The sensors' status will change to `REC`.
+3. To stop the recording, just push again on the right button. The sensors' status will change to `IDLE`.
+4. Stop the sensors by pushing the left button. The sensors' status will change to `OFF`.
+5. To fetch the rosbag, I suggest plugging a SSD directly into the computer and mounting it manually. Then, the rosbags are saved in `/home/robot/data/`.
+
+If during the recording you see one the sensors' status changes to `ERR`, it means that there was a problem with the sensor.
