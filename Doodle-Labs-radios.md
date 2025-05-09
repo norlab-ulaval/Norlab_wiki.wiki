@@ -46,4 +46,4 @@ Number of Devices: 1 to 2
 
 To power the radios, you can directly use the provided battery. The batteries can be charged through a computer or any USB-C source.
 
-If you want to power the radios without a battery, this is more challenging. The radios can be powered from a USB-C source. A standard USB-C connection provides `5V` and `3A`. To send more power, there is a negotiation process between the charger and the hardware. We will need to have a USB-C power supply module that provides more power than a computer. Still looking on the best tool for the job, will update once we have a solution. 
+If you want to power the radios without a battery, this is more challenging. The radios can be powered from a USB-C source. A standard USB-C connection provides `5V` and `3A`. To send more power, there is a negotiation process between the charger and the hardware. We will need to have a USB-C power supply module that provides more power than a computer. Still looking for the best tool for the job, will update once we have a solution. 
