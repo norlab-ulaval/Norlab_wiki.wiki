@@ -252,6 +252,7 @@ This guide's purpose is to give a quick overview of how to install everything re
 ```bash
 sudo useradd -c 'Full name' -m <username> -G docker
 sudo passwd <username>
+sudo passwd --expire <username>
 ```
 
 We also recommend setting the following env variable in their `.bashrc`:
