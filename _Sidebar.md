@@ -93,7 +93,6 @@
 * [[Installing MT Manager (Ubuntu 22.04)]]
 * [[Setup a VLAN on a Linux network interface]]
 * [[NoMachine Setup for Headless Server]]
-* [[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
 
 ## Docker (work in progress)
 
@@ -115,6 +114,7 @@
 * [[Mamba Server Setup]]
 * [[Servers]]
 * [[Link 2 NAS together]]
+* [[NAS: Uploading photos]]
 
 ## [[Norlab's Recipes |Recipes]]
 
