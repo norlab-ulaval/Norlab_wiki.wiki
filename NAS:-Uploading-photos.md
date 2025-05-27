@@ -1,4 +1,4 @@
-Historically, Norlab media have been stored on Google Photos, for example [here](https://photos.google.com/share/AF1QipP_w660ZogdQjHV_puJfyOW6VGLto7Vt7nCukzldWNaVjT8IhUmtNnX7nIJt02ocw?key=dTd0ME1mWlZFNV9JR01rNG5rdlJ1M3YxMVVpaVNn). More recently, we use the [Yeti NAS](https://nas.norlab.ulaval.ca:5001/) together with the Synology Photos app. This guide describes how to upload and manage lab media on the photo platform.\
+Historically, Norlab media have been stored on Google Photos, for example [here](https://photos.google.com/share/AF1QipP_w660ZogdQjHV_puJfyOW6VGLto7Vt7nCukzldWNaVjT8IhUmtNnX7nIJt02ocw?key=dTd0ME1mWlZFNV9JR01rNG5rdlJ1M3YxMVVpaVNn). More recently, we use the [Yeti NAS](https://nas.norlab.ulaval.ca:5001/) together with the Synology Photos app. This guide describes how to upload and manage lab media on the photo platform.
 
 ### How to access photos on the NAS
 1. To access the platform, you need to be connected to the university network, either by being on campus or via [VPN](https://www.ulaval.ca/technologies-de-linformation/connexion-au-reseau-de-luniversite).
