@@ -1,5 +1,5 @@
 # Introduction 
-Here is an in depth comprehension of the Warthog's LED Boards, this page mainly focuses on the master iteration of the boards as the slave is nothing but a shell incorporating only the led control current sinks.
+Here is an in depth comprehension of the Warthog's LED Boards, this page mainly focuses on the master iteration of the boards as the slave is nothing but a shell incorporating only the led control current sinks. 
 
 # Photo reference 
 View of the chip side of the boards and port side.
@@ -7,6 +7,8 @@ View of the chip side of the boards and port side.
 ![LED Board chip side](https://github.com/user-attachments/assets/a71487c0-506c-412e-96ff-e2d3d7ce1651)
 ![LED Board ports size](https://github.com/user-attachments/assets/7435ce59-1210-4e3f-9c47-954b2ee4d40a)
 
+# Official Warthogs reference
+See the LED board's wiring configuration and bellow is referenced a photo of the MCU PCB.
 
 # PCB Details
 In depth analysis of the physical characteristics of the PCB.
