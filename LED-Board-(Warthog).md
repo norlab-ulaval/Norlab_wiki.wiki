@@ -8,7 +8,7 @@ View of the chip side of the boards and port side.
 ![LED Board ports size](https://github.com/user-attachments/assets/7435ce59-1210-4e3f-9c47-954b2ee4d40a)
 
 # Official Warthogs reference
-See the LED board's wiring configuration and bellow is referenced a photo of the MCU PCB.
+See the LED board's wiring configuration [here](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/warthog/user_manual_warthog/) and bellow is referenced a photo of the MCU PCB.
 
 # PCB Details
 In depth analysis of the physical characteristics of the PCB.
