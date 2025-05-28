@@ -60,7 +60,7 @@ The MPU 9250 is a 9 axis accelerometer, it's use isn't clear but the leading the
 
 # Logic details
 
-As seen in the PCB schematics the PWM controller can be controlled via Differential I2C, it controls the mosfets current sink linked to each RGB components of every LEDs. This setup allows full control on the brightness and color for the front and back side. Normaly the MCU PCB can control the state of these LED boards via the /cmd_lights Ros topic but zenoh's integration blocks this process. To recover full control on these boards without blocking the whole functionalities of E-stops a fork in the I2C connections will need to be implemented to redirect the bus to a customs systems directly linked to the upper level computer.
+As seen in the PCB schematics [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/LED%20boards.pdf) the PWM controller can be controlled via Differential I2C, it controls the mosfets current sink linked to each RGB components of every LEDs. This setup allows full control on the brightness and color for the front and back side. Normaly the MCU PCB can control the state of these LED boards via the /cmd_lights Ros topic but zenoh's integration blocks this process. To recover full control on these boards without blocking the whole functionalities of E-stops a fork in the I2C connections will need to be implemented to redirect the bus to a customs systems directly linked to the upper level computer.
 
 
 
