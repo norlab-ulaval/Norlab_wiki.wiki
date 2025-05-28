@@ -68,6 +68,9 @@ There are two cameras installed on the Warthog.
 
 > Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
 
+# LED Boards
+
+There is a page for LED Boards [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Warthog)).
 
 # Motor Controllers
 
