@@ -45,7 +45,7 @@ The clearpath's LED boards main chips and their datasheets are provided here:
 Following is the details on each of the main chip's role on the PCB.
 
 ### G5LE-1-VDDC12
-As seen on the PCB schematics here this relay is necessary to complete the loop for the 48 v supply to the Sevcon motor controler, it's enable pin is controlled by the motor's input signal linked to the clearpath custom MCU-PCB seen on the warthog's official documentation here. Without this motor enable 12v signal the Sevcon's 48v Can Bus isn't active, impeding the robot of any movement. 
+As seen on the PCB schematics [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/LED%20boards.pdf) this relay is necessary to complete the loop for the 48 v supply to the Sevcon motor controler, it's enable pin is controlled by the motor's input signal linked to the clearpath custom MCU-PCB seen on the warthog's official documentation here. Without this motor enable 12v signal the Sevcon's 48v Can Bus isn't active, impeding the robot of any movement. 
 
 ### PCA 9615
 The PCA 9615 is widely used in Differential I2C communication for it's two-way conversion application see bellow the usual configuration. As seen on the detailed view of the PCB the configuration used is of a receiver to convert the differential signal received from the MCU PCB
