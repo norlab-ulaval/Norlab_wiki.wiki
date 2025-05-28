@@ -8,6 +8,14 @@ A preliminary User Guide (only in French) was provided by Sysnergie and is avail
 
 > Note: If the link is not working, ask Jean-Michel Fortin.
 
+Here are the `status` of the BMS:
+* 0 = init
+* 1 = Standby
+* 2 = Active
+* 3 = Charging
+* 4 = Fault
+* 5 = Shautdown
+
 ## Overview 
 
 * The Warthog contains 16 battery modules of 48V all connected in parallel
