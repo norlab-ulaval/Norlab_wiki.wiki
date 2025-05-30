@@ -1,4 +1,4 @@
-This document outlines some general computer security guidelines intended to promote better practice and enhance the overall security of the lab. For any question about this document, contact William Guimont-Martin or David-Alexandre Duclos.
+This document outlines some general computer security guidelines intended to promote better practice and enhance the overall security of the lab. For any question about this document or security in general, contact William Guimont-Martin or David-Alexandre Duclos.
 # Passwords
 - We recommend the use of strong passwords everywhere
 	- At least 10 characters, with at least one lowercase, one uppercase and one digit
