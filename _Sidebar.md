@@ -45,6 +45,7 @@
 * [[Intellectual Property]]
 * [[Repository Guidelines]]
 * [[TF Cheatsheet]]
+* [[Security Guidelines]]
 
 ## Grants
 
