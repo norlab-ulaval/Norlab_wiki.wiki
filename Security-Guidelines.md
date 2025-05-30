@@ -4,17 +4,17 @@ This document outlines some general computer security guidelines intended to pro
 	- At least 10 characters, with at least one lowercase, one uppercase and one digit
 	- Avoid easy-to-guess passwords such as single dictionary words or common patterns (e.g., `Password123`)
 	- To enforce the rules at the OS-level, change the line starting with `password requisite` in `/etc/pam.d/common-password` to `password requisite pam_pwquality.so retry=3 minlen=10 difok=3 ucredit=-1 lcredit=-1 dcredit=-1`
-- You are responsible of your password on your work computer. It must remain confidential
+- You are responsible for your password on your work computer. It must remain confidential
 	- Do not write your password anywhere (e.g., Post-it notes, whiteboard, or share it verbally)
 - If you need to provide another student access to your machine:
 	- Never share your own credentials
 	- Create a new account and let them choose a strong password
 	- This way, there will be logs of who did what on what computer
 	- `sudo useradd -c 'Name of the student' -m username`
-	- `sudo passwd username` and put an unique password
+	- `sudo passwd username` and put a unique password
 	- `sudo passwd --expire username` to force the student to change the password next time they log in.
 - Use a password manager to generate and store unique, strong passwords for all services.
-- Enable multi-factor authentication (MFA) wherever available to add an extra layer of security.
+- Enable multifactor authentication (MFA) wherever available to add an extra layer of security.
 - Use 1Password for lab-wide or admin-level accounts (e.g., purchasing, shared services).
 	- To request or add credentials, contact a lab member with 1Password access.
 
@@ -22,11 +22,11 @@ This document outlines some general computer security guidelines intended to pro
 - Remote access to lab computers must be done securely to prevent unauthorized intrusion.
 - **Avoid using peer-to-peer LAN/VPN tools** such as `zerotier`, `hamachi`, or similar software
 	- These introduce unmanaged external network exposure and bypass institutional security controls.
-	- You can check if it running on your computer using `ps aux | grep zero`
+	- You can check if it is running on your computer using `ps aux | grep zero`
 	- You should only see the `grep` process; if `zerotier-one` or similar appears, disable and remove it.
 - Use Université Laval's VPN to securely access internal resources:
 	- `sudo openconnect vpn.ulaval.ca`
-	- [Windows and MacOS](https://aide.script.ulaval.ca/help/fr-ca/18-vpn-de-l-universite-laval)
+	- [Windows and macOS](https://aide.script.ulaval.ca/help/fr-ca/18-vpn-de-l-universite-laval)
 - **For remote desktop access**, prefer **RustDesk** or **TeamViewer** with proper security configurations:
 	- **Always set a strong, custom access password**. Do not rely on default or temporary PINs. See the password section above for guidelines.
 	- **Enable two-factor authentication (2FA)** where supported.
