@@ -26,6 +26,7 @@ This document outlines some general computer security guidelines intended to pro
 	- You should only see the `grep` process; if `zerotier-one` or similar appears, disable and remove it.
 - Use Université Laval's VPN to securely access internal resources:
 	- `sudo openconnect vpn.ulaval.ca`
+	- [Windows and MacOS](https://aide.script.ulaval.ca/help/fr-ca/18-vpn-de-l-universite-laval)
 - **For remote desktop access**, prefer **RustDesk** or **TeamViewer** with proper security configurations:
 	- **Always set a strong, custom access password**. Do not rely on default or temporary PINs. See the password section above for guidelines.
 	- **Enable two-factor authentication (2FA)** where supported.
