@@ -34,13 +34,18 @@ You should see transfer speeds of about 1.2GB/s.
 2. Connect the adaptor to your pc
 3. Select your ethernet configuration
 4. Create a folder /mnt/bigfoot
+5. Install `nfs-common` if not already on your computer
+```
+sudo apt install nfs-common
+```
 5. Then in your terminal, mount the folder that was define as a share folder: 
-
+```
 sudo mount -t nfs 192.168.1.10:/volume1/FoMo /mnt/bigfoot
-
+```
 PS: The command needs to be executed each time your connecting. To make it automatically boot when you power on your computer you need to modify the file /etc/fstab and add the following line: 
-
+```
 192.168.1.10:/volume1/FoMo /mnt/bigfoot nfs defaults 0 0
+```
 
 # How to add an ip adresse to a share folder
 This section aims at explaining how to add an ipadresse to a share folder on the nas so that you can connect to it using the sudo mount technic. 
