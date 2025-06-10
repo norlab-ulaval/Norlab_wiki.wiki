@@ -58,7 +58,14 @@ The PCA9685 is a 16-channel I²C-addressed PWM controller. It serves here to con
 The MPU9250 is a 9-axis accelerometer. Its use isn't clear, but the leading theory is that it serves as a transform publisher for the swiveling of each side of the Warthog.  
 
 # Logic Details  
-As seen in the PCB schematics [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/LED%20boards.pdf), the PWM controller can be controlled via differential I²C. It controls the MOSFETs' current sinks linked to each RGB component of every LED. This setup allows full control over the brightness and color for the front and back sides. Normally, the MCU PCB can control the state of these LED boards via the `/cmd_lights` ROS topic, but Zenoh's integration blocks this process. To recover full control over these boards without blocking the whole functionalities of E-stops, a fork in the I²C connections will need to be implemented to redirect the bus to a custom system directly linked to the upper-level computer.  
+
+##LED control
+As seen in the PCB schematics [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/LED%20boards.pdf), the PWM controller can be controlled via differential I²C. It controls the MOSFETs' current sinks linked to each RGB component of every LED. This setup allows full control over the brightness and color for the front and back sides. 
+
+##E-stop
+When the E-stop chain is broken the direct power to the  sevcon unit is cut but to ensure proper Can-bus shutdown a second logic layer is implemented via the G5LE-1-VDDC12 relay. When the E-stop loop is broken the 12 motor enable signal is cut via the mcu which in turn will power of the Can-bus' 48v power supply and start the blinking lights.  
+
+
 
 
 
