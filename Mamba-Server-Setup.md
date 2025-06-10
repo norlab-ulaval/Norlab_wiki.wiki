@@ -247,20 +247,6 @@ This guide's purpose is to give a quick overview of how to install everything re
        ```
 20. Install a docker version that supports buildx plugin: [Install docker on fedora](https://docs.docker.com/engine/install/fedora/)
 
-# Add a new user
-
-```bash
-sudo useradd -c 'Full name' -m <username> -G docker
-sudo passwd <username>
-sudo passwd --expire <username>
-```
-
-We also recommend setting the following env variable in their `.bashrc`:
-
-```bash
-export SQUEUE_FORMAT="%.18i %.9P %.25j %.8u %.2t %.10M %.6D %.20e %b %.8c"
-```
-
 21. Cronjob to clean podman cache
 
 Add the following cronjob to `sudo crontab -u root -e`:
@@ -298,6 +284,20 @@ podman run centos /bin/sh -c 'echo $SLURM_JOB_ID'
 #SBATCH --output=%x-%j.out
 
 podman run --gpus=all -e SLURM_JOB_ID=$SLURM_JOB_ID ubuntu bash -c "nvidia-smi -lms 2000"
+```
+
+# Add a new user
+
+```bash
+sudo useradd -c 'Full name' -m <username> -G docker
+sudo passwd <username>
+sudo passwd --expire <username>
+```
+
+We also recommend setting the following env variable in their `.bashrc`:
+
+```bash
+export SQUEUE_FORMAT="%.18i %.9P %.25j %.8u %.2t %.10M %.6D %.20e %b %.8c"
 ```
 
 # Running jobs
