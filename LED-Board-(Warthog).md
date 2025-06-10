@@ -59,10 +59,10 @@ The MPU9250 is a 9-axis accelerometer. Its use isn't clear, but the leading theo
 
 # Logic Details  
 
-##LED control
+## LED control
 As seen in the PCB schematics [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/LED%20boards.pdf), the PWM controller can be controlled via differential I²C. It controls the MOSFETs' current sinks linked to each RGB component of every LED. This setup allows full control over the brightness and color for the front and back sides. 
 
-##E-stop
+## E-stop
 When the E-stop chain is broken the direct power to the  sevcon unit is cut but to ensure proper Can-bus shutdown a second logic layer is implemented via the G5LE-1-VDDC12 relay. When the E-stop loop is broken the 12 motor enable signal is cut via the mcu which in turn will power of the Can-bus' 48v power supply and start the blinking lights.  
 
 
