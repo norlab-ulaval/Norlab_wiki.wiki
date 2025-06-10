@@ -289,7 +289,7 @@ podman run --gpus=all -e SLURM_JOB_ID=$SLURM_JOB_ID ubuntu bash -c "nvidia-smi -
 # Add a new user
 
 ```bash
-sudo useradd -c 'Full name' -m <username> -G docker
+sudo useradd -c 'Full name' -m <username> # -G docker
 sudo passwd <username>
 sudo passwd --expire <username>
 ```
