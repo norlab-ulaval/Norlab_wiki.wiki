@@ -24,6 +24,12 @@ The MCU is a custom stm 32 plateform designed by ClearPath to fit in the DDR3 ra
 ///////////////////place holder
 
 
+
+## Norlab custom monitoring system
+
+
+//// place holder for photo
+
 ## Low Level Computer
 Transforms the velocity commands to Can Bus signals. see Data sheet and configurations.
 
