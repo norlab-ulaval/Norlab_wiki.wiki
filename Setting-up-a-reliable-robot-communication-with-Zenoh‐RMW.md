@@ -32,7 +32,7 @@ ros2 run demo_nodes_cpp listener
 ```
 You should see now messages going through the network from one node to another.
 #### System setup
-We will now create a `systemctl` service that starts `rmw_zenohd` automatically on startup. Create a file `/etc/systemctl/systemd/launch-zenoh.service` with the following content:
+We will now create a `systemctl` service that starts `rmw_zenohd` automatically on startup. Create a file `/etc/systemd/system/launch-zenoh.service` with the following content:
 ```text
 [Unit]
 Description=Eclipse Zenoh RMW Router
