@@ -110,9 +110,22 @@ in `norlab_robot/scripts/bash/env.sh`.
 If you wanna be able to access the topics and nodes published on Castor's computer, you can again `sudo apt install ros-$ROS_DISTRO-rmw-zenoh-cpp`. In your `zenoh_router.json5`, specify Castor computer's IP address:
 ```json5
 {
-  connect: {
-/// assuming you are connected to the wifi network castor_norlab
-    endpoints: ["tcp/192.168.4.2:7447"],
+    connect: {
+    timeout_ms: { router: -1, peer: -1, client: 0 },
+    endpoints: 
+      {
+        /// assuming you are connected to the wifi network castor_norlab
+        router: ["tcp/192.168.4.2:7447"], 
+        peer: [],
+        client: [],
+    },
+
+    exit_on_failure: { router: false, peer: false, client: true },
+    retry: {
+      period_init_ms: 1000,
+      period_max_ms: 4000,
+      period_increase_factor: 2,
+    },
   },
 }
 ```
