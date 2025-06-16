@@ -74,7 +74,7 @@ There is a page for LED Boards [here](https://github.com/norlab-ulaval/Norlab_wi
 
 # Motor Controllers
 
-The motor controllers in the Warthog are Sevcon Gen4 size 2 ([User Manual](https://electricdriveengineering.com.au/wp-content/uploads/2023/04/Gen4-Size-2-6-Product-Manual.pdf)) and its wiring looks similar to this (should make a better version):
+The motor controllers in the Warthog are Sevcon Gen4 size 2 ([User Manual](https://www.thunderstruck-ev.com/images/Gen4%20Product%20Manual%20V3%204.pdf)) and its wiring looks similar to this (should make a better version):
 
 ![image](https://github.com/user-attachments/assets/c8169101-a9a3-467d-80f1-131b91745191)
 
