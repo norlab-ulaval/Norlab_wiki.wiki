@@ -30,6 +30,7 @@
 * [[Zenoh‐DDS bridge]]
 * [[Setting up a reliable robot communication with Zenoh‐RMW]]
 * [[Zenoh Router parameters and example]]
+* [[Zenoh Session parameters and example]]
 
 ## Templates
 
