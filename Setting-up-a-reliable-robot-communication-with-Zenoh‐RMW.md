@@ -150,3 +150,4 @@ Even though a small message, such as `/joy` or `/chatter`, passed on Ubuntu 22, 
 
 ### Basic examples and Parameters table
 - [Router](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Zenoh-Router-parameters-and-example)
+- [Session](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Zenoh-Session-parameters-and-example)
