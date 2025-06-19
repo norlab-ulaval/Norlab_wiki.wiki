@@ -14,7 +14,7 @@ wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/zeno
 wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/zenoh_session.json5
 ```
 ## 4. Add the sourcing for the configuration files in your `.bashrc`
-Add those lines your `.bashrc`:
+Add those lines your `.bashrc` or `.zshrc`:
 ```shell
 export RMW_IMPLEMENTATION=rmw_zenoh_cpp
 export ZENOH_ROUTER_CONFIG_URI=~/zenoh/zenoh_router.json5
@@ -24,12 +24,12 @@ export ZENOH_SESSION_CONFIG_URI=~/zenoh/zenoh_session.json5
 ## 5. Set up the environnment 
 ```shell
 pkill -9 -f ros && ros2 daemon stop
-source ~/.bashrc
+source ~/.bashrc  # or ~/.zshrc
 ```
 ## 6. Launch zenoh script
 ```shell
 chmod +x ~/zenoh/launch-zenoh.sh
-bash ~/zenoh/launch-zenoh.sh
+~/zenoh/launch-zenoh.sh
 ```
 ## 7. Finally test that everything is working
 Open one terminal and paste
