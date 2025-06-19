@@ -16,32 +16,28 @@ wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/zeno
 ## 4. Add the sourcing for the configuration files in your `.bashrc`
 Add those lines your `.bashrc`:
 ```shell
+export RMW_IMPLEMENTATION=rmw_zenoh_cpp
 export ZENOH_ROUTER_CONFIG_URI=~/zenoh/zenoh_router.json5
 export ZENOH_SESSION_CONFIG_URI=~/zenoh/zenoh_session.json5
 ```
 
-## 5. Set up the environnment (Kill  old rmw, source `ros` and `zenoh_rmw`) 
+## 5. Set up the environnment 
 ```shell
 pkill -9 -f ros && ros2 daemon stop
-source /opt/ros/$ROS_DISTRO/local_setup.bash
-export RMW_IMPLEMENTATION=rmw_zenoh_cpp
-cd ~/zenoh
-chmod +x launch-zenoh.sh
+source ~/.bashrc
 ```
 ## 6. Launch zenoh script
 ```shell
-cd ~/zenoh
-bash launch-zenoh.sh
+chmod +x ~/zenoh/launch-zenoh.sh
+bash ~/zenoh/launch-zenoh.sh
 ```
 ## 7. Finally test that everything is working
 Open one terminal and paste
 ```shell
-export RMW_IMPLEMENTATION=rmw_zenoh_cpp
 ros2 run demo_nodes_cpp talker
 ```
 Open a second terminal and paste
 ```shell
-export RMW_IMPLEMENTATION=rmw_zenoh_cpp
 ros2 run demo_nodes_cpp listener
 ```
 You should see `Hello World` in both terminals. :tada:
