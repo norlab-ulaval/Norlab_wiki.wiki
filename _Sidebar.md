@@ -28,7 +28,7 @@
 * [[IP forwarding]]
 * [[Emlid Data Postprocessing (PPK)]]
 * [[Zenoh Installation]]
-* [[Setting up a reliable robot communication with Zenoh‐RMW]]
+* [[Zenoh Robot Setup]]
 * [[Zenoh‐DDS bridge]]
 
 
