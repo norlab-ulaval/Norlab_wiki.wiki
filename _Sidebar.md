@@ -27,10 +27,10 @@
 * [[How to use a CB Radio when going in the forest]]
 * [[IP forwarding]]
 * [[Emlid Data Postprocessing (PPK)]]
-* [[Zenoh‐DDS bridge]]
+* [[Zenoh Installation]]
 * [[Setting up a reliable robot communication with Zenoh‐RMW]]
-* [[Zenoh Router]]
-* [[Zenoh Session]]
+* [[Zenoh‐DDS bridge]]
+
 
 ## Templates
 
