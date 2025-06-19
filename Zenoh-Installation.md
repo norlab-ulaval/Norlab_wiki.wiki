@@ -9,9 +9,9 @@ mkdir ~/zenoh
 ## 3. Add the [router](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Zenoh-Router-parameters-and-example), [session](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Zenoh-Session-parameters-and-example) Zenoh configuration files and launch file :
 ```shell
 cd ~/zenoh
-wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/launch-zenoh.sh
-wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/zenoh_router.json5
-wget https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Tutorials/zenoh/zenoh_session.json5
+wget https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/refs/heads/main/Tutorials/zenoh/launch-zenoh.sh
+wget https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/refs/heads/main/Tutorials/zenoh/zenoh_router.json5
+wget https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/refs/heads/main/Tutorials/zenoh/zenoh_session.json5
 ```
 ## 4. Add the sourcing for the configuration files in your `.bashrc`
 Add those lines your `.bashrc` or `.zshrc`:
