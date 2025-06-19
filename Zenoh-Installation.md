@@ -48,14 +48,16 @@ You should see `Hello World` in both terminals. :tada:
 
 ---
 
-## Connection example: connect to `castor`
-Change the ip in the `zenoh_router.json5` config file for castor ip
+## Connection example: connect to `Castor`
+Make sure the robot is set up using [Zenoh Robot Setup](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Zenoh-Robot-Setup).
+
+Change the IP in your `zenoh_router.json5` config file for Castor IP.
 ```json5
   connect: {
     timeout_ms: { router: -1, peer: -1, client: 0 },
     endpoints: 
       {
-        /// connect to castor_norlab WiFi Network and put here castor ip (192.168.4.2)
+        /// connect to castor_norlab WiFi Network and put here Castor IP (192.168.4.2)
         router: ["tcp/192.168.4.2:7447"], 
         peer: [],
         client: [],
@@ -69,7 +71,7 @@ Change the ip in the `zenoh_router.json5` config file for castor ip
     },
   },
 ```
-Set the `$ROS_DOMAIN_ID` to castor and launch Zenoh
+Set the `$ROS_DOMAIN_ID` to Castor and launch Zenoh.
 ```shell
 export ROS_DOMAIN_ID=4
 bash ~/zenoh/launch-zenoh.sh
