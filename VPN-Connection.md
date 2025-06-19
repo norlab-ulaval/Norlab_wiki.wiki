@@ -1,3 +1,5 @@
+There's a detailed description for other OS than Linux [here](https://www.ulaval.ca/technologies-de-linformation/connexion-au-reseau-de-luniversite).
+
 ## 1. Install `openconnect`
 ```
 sudo apt install openconnect
