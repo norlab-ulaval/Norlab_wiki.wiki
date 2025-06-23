@@ -113,6 +113,7 @@
 ## Nas & Server Information 
 
 * [[VPN Connection]]
+* [[Mount Bigfoot on your computer]]
 * [[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
 * [[GPU Servers]]
 * [[Mamba Server Setup]]
