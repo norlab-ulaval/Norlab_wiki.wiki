@@ -331,16 +331,16 @@ This is a clean example of a Zenoh router configuration file. While you can furt
 
 ##### `transport.link.tx.queue.size`
 
-| Priority Queue        | Default | Description |
-|----------------------|---------|-------------|
-| `control`            | `2`     | Control message queue size. |
-| `real_time`          | `2`     | Real-time message queue size. |
-| `interactive_high`   | `2`     | High-priority interactive queue. |
-| `interactive_low`    | `2`     | Low-priority interactive queue. |
-| `data_high`          | `2`     | High-priority data queue. |
-| `data`               | `2`     | Default data queue. |
-| `data_low`           | `2`     | Low-priority data queue. |
-| `background`         | `2`     | Background queue. |
+| Priority Queue        | Default | Description | Interval |
+|----------------------|---------|-------------| -------------|
+| `control`            | `2`     | Control message queue size. | 1 and 16. Different values will result in an error. |
+| `real_time`          | `2`     | Real-time message queue size. |1 and 16. Different values will result in an error. |
+| `interactive_high`   | `2`     | High-priority interactive queue. |1 and 16. Different values will result in an error. |
+| `interactive_low`    | `2`     | Low-priority interactive queue. |1 and 16. Different values will result in an error. |
+| `data_high`          | `2`     | High-priority data queue. |1 and 16. Different values will result in an error. |
+| `data`               | `2`     | Default data queue. |1 and 16. Different values will result in an error. |
+| `data_low`           | `2`     | Low-priority data queue. |1 and 16. Different values will result in an error. |
+| `background`         | `2`     | Background queue. |1 and 16. Different values will result in an error. |
 
 ##### `transport.link.tx.queue.congestion_control`
 
