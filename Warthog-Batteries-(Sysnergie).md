@@ -101,7 +101,7 @@ We use the same PEAK PCAN-USB adapter for debugging. An ethernet cable is availa
 
 In Linux, you can use can-utils to debug the CAN-Bus. Install it with:
 ```
-sudo apt install can-utils
+sudo apt install can-utils python-can
 ```
 
 To check that the driver is working properly, you can print raw CAN messages in the terminal using:
