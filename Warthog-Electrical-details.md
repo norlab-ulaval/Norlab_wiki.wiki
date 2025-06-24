@@ -26,12 +26,20 @@ The MCU is a custom stm 32 plateform designed by ClearPath to fit in the DDR3 ra
 ![image](https://github.com/user-attachments/assets/343801e4-785c-4a02-9cf8-aac4677d52be)
 
 
+## Norlab custom Led management system
+
+The box on the image bellow contains the following components:
+- [Arduino Uno](https://www.digikey.ca/en/products/detail/arduino/A000073/3476357?gclsrc=aw.ds&gad_source=1&gad_campaignid=20282404290&gclid=CjwKCAjwmenCBhA4EiwAtVjzmvHRqOVuEDY7C_IWY5mMr7xXWXpXWVkdA8sKjMyyFLMGODoBQC546xoCdVYQAvD_BwE)
+- [Arduino canbus hat](https://www.digikey.ca/en/products/detail/seeed-technology-co-ltd/103030215/7650467?gclsrc=aw.ds&gad_source=1&gad_campaignid=20282404290&gclid=CjwKCAjwmenCBhA4EiwAtVjzmvBJRNFXKthv78cr6xuHbQK_Oj8M_6lKFLHTgBiEvT-Ue_tuudsyCBoCKQUQAvD_BwE)
+- [Spark fun differential I²C breakout board](https://www.digikey.ca/en/products/detail/sparkfun-electronics/16988/13998111?gclsrc=aw.ds&gad_source=1&gad_campaignid=20282404290&gclid=CjwKCAjwmenCBhA4EiwAtVjzmptk5xkZQ1PVHAsQ-kfe0OdGPLCkeyLze4AY2Hdg56kiXJmB9KyhFxoCcPIQAvD_BwE)
+
+The Arduino serves as a replacement to the clearpath mcu to control the led behavior as well as monitoring the state of the battery over can bus. To send data from the Arduino over the differential I²C bus a fork has been made directly on the board's multi signal connectors seen in the breakout PCB section.
+
+ See here the code running on the Arduino as well as code examples of ROS color control. 
 
 
-## Norlab custom monitoring system
 
-
-//// place holder for photo
+![image](https://github.com/user-attachments/assets/2701c4f2-5f63-43eb-a220-b2a1fa2acc9d)
 
 ## Low Level Computer
 Transforms the velocity commands to Can Bus signals. see Data sheet and configurations.
