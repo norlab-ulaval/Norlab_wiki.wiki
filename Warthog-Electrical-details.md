@@ -2,8 +2,10 @@
 This page aims to clarify the low level electronic functions of the warthog robot
 # overview
 
-A detailed chart of the electrical components and their wiring inside the warthog platform
-![warthog drawio](https://github.com/user-attachments/assets/1b1e4a46-5d6a-4b8e-84ee-4c75ddab5460)
+An intuitive view of the inner workings and wiring of the warthog's hardware
+
+
+![basic_warthog_diagram drawio](https://github.com/user-attachments/assets/6777d2ab-e534-488e-9ba6-4e42f92eb1fd)
 
 
 # piece by piece
@@ -18,10 +20,11 @@ For further information on the modifications of the breakout board see the modif
 
 ## Micro Controller Unit (Legacy component)
 
-The MCU is a custom stm 32 plateform designed by ClearPath to fit in the DDR3 ram slot on the breakout PCB. It used to provide a link from the LLC to the LED board via micro ROS, to monitor battery state via a current loop sensor, interface with the Rc controller, correctly powering of and starting E-stop procedure as well as initiate a boot sequence for the DC DC converter. Before it's replacement, see modification section bellow, the last features still in place were to initialize the DC DC boot sequence and allow the LED to light solid red.
+The MCU is a custom stm 32 plateform designed by ClearPath to fit in the DDR3 ram slot on the breakout PCB. It used to provide a link from the LLC to the LED board via micro ROS, to monitor battery state via a current loop sensor, interface with the Rc controller, correctly powering off and starting E-stop procedure as well as initiate a boot sequence for the DC DC converter. It's only remaining function before retiring was to insure the proper functioning of the Estop.
 
 
-///////////////////place holder
+![image](https://github.com/user-attachments/assets/343801e4-785c-4a02-9cf8-aac4677d52be)
+
 
 
 
@@ -40,37 +43,28 @@ Click [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Wartho
 
 The 24 V bilge pumps situated in the bottom part of each rocker are comprised of two main parts the water sensor and the main pump. The pump is self managed, per Clearpath the water sensors activates every two minutes to detect water if water is detected the water sensor will close a relay which will connect the main pump to 24v and start to evacuate water until the water level is bellow the accepted threshold.
 
-
-![20250604_092919](https://github.com/user-attachments/assets/21d9d856-4572-4e4a-9f1b-975389cec3c9)
+<p float="left">
+  <img src="https://github.com/user-attachments/assets/8362e1c0-185c-47de-a7e2-089b42f4b234" width="45%" style="margin-right: 5%;">
+  <img src="https://github.com/user-attachments/assets/148f637a-405f-401b-a2b6-4b1b24ea23bc" width="45%">
+</p>
 
 See bellow the relay controled by the water sensor.
 
 
 
-///////place holder
-
 ## Estop and Remote Estop
 
 The E-stop circuit is composed of four physical buttons in "normally" closed configuration and a remote fork in series. With this configuration when the circuit is opened by pushing on a physical button or via the remote fork the 12v E-stop circuit is opened which at first cuts the main power source of the motor and subsequently cuts the 12v motor enable signal to shutdown the canbus modules via the LED boards relay. See bellow a simplified electrical circuit of the E-stop.
 
-![image](https://github.com/user-attachments/assets/ffb68cf4-1571-4654-b138-9a4e859e3efd)
-
-
 
 ## Sevcon
 
-The Sevcon is the 48V Can Bus brushless motor controller it enables precise control and conversion of the encoder data to Can Bus see here the available configuration. The motor controller has two 48 components that have their separate power source hence why two relays are necessary two ensure proper shutdown. As it was previously mentioned in the E-stop diagram the main 48v power is cut to stop the motor directly and activate the passive brake and the smaller relay on the LED boards cuts the power to the can bus module. 
+The Sevcon is the 48V Can Bus brushless motor controller it enables precise control and conversion of the encoder data to canbus see here the available configuration. The motor controller draws it's power from the main 48v relay and the canbus module is separately powered via the 48v on the LED-master board.
 
+![warthog_bay drawio](https://github.com/user-attachments/assets/b9d4a366-5dbc-46e2-a9ac-bd9804207d56)
 
-//////place holder for the sevcon photo
-
-
-
-
- 
 ## Sysnergie BMS and charger
 
-
-
+The sysnergie battery pack and BMS has replaced the original power supply provided by clearpath see here the datasheet and deticated page. To see the different LED related state of the battery pack see the LED board page here.
 
 # modifications
