@@ -104,6 +104,11 @@ In Linux, you can use can-utils to debug the CAN-Bus. Install it with:
 sudo apt install can-utils python-can
 ```
 
+Make sure the interface is started (adjust port and bitrate as needed):
+```
+sudo ip link set can32 up type can bitrate 250000
+```
+
 To check that the driver is working properly, you can print raw CAN messages in the terminal using:
 ```
 candump -x can32 | grep RX
