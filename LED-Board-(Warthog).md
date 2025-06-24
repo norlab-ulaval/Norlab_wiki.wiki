@@ -1,5 +1,23 @@
 # Introduction  
-Here is an in-depth comprehension of the Warthog's LED Boards. This page mainly focuses on the master iteration of the boards, as the slave is nothing but a shell incorporating only the LED control current sinks.  
+Here is an in-depth comprehension of the Warthog's LED Boards and their behavior. This page mainly focuses on the master iteration of the boards, as the slave is nothing but a shell incorporating only the LED control current sinks. 
+
+# LED behavior
+| State        | Logic trigger               | Behavior                                |
+|--------------|----------------------------|------------------------------------------|
+| Charging     | BMS state 3                | pulsing following soc color gradient     |
+| Charged      | BMS state 8                | steady soc full color                    |
+| Low battery  | BMS soc below 30           | blinking rapidly soc empty color         |
+| E-stop       | Estop state low            | blinking current soc color               |
+| ROS          | ros message received       | solid color determined by user           |
+| Stand-by     | no higher priority behavior| current soc color                        |
+
+## BMS state of charge(soc) color gradient
+
+Empty ---------------------------> Full
+
+🟥 🟥 🟧 🟧 🟨 🟨 🟩 🟩 🟩 🟩
+
+
 
 # Photo Reference  
 View of the chip side of the boards and port side.  
@@ -31,7 +49,7 @@ Linked to the embedded boards, this connection provides the differential I²C to
 These two ports each serve as an enable line to the Main connector when they are respectively enabled. As the pump activates, the 24V signal is read by the MCU, and when the E-Stop loop is opened by a user, the MCU can detect the change to cut the enable motor line to the K1 relay.  
 
 ### Rear  
-Links to the slave PCB on the back end of the robot to communicate its RGB state on three independent data lines, in addition to providing power and ground reference.  
+Links to the slave PCB on the back end of the robot to communicate its RGB state on three independent PWM lines, in addition to providing power and ground reference.  
 
 ### 48V / GND  
 Power supply and earth reference.  
@@ -55,7 +73,7 @@ The PCA9615 is widely used in differential I²C communication for its two-way co
 The PCA9685 is a 16-channel I²C-addressed PWM controller. It serves here to control the intensity of each RGB component of the LED board on the front and rear of each side of the Warthog.  
 
 ### MPU9250  
-The MPU9250 is a 9-axis accelerometer. Its use isn't clear, but the leading theory is that it serves as a transform publisher for the swiveling of each side of the Warthog.  
+The MPU9250 is a 9-axis accelerometer. Further development could implement a transform link for the orientation of each rocker.
 
 # Logic Details  
 
@@ -63,7 +81,7 @@ The MPU9250 is a 9-axis accelerometer. Its use isn't clear, but the leading theo
 As seen in the PCB schematics [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/LED%20boards.pdf), the PWM controller can be controlled via differential I²C. It controls the MOSFETs' current sinks linked to each RGB component of every LED. This setup allows full control over the brightness and color for the front and back sides. 
 
 ## E-stop
-When the E-stop chain is broken the direct power to the  sevcon unit is cut but to ensure proper Can-bus shutdown a second logic layer is implemented via the G5LE-1-VDDC12 relay. When the E-stop loop is broken the 12 motor enable signal is cut via the mcu which in turn will power of the Can-bus' 48v power supply and start the blinking lights.  
+The estop loop is directly linked to the breakout pcb in the warthog's center bay when it switches from state high to low the motor enable signal is cut which will in turn cut power to the sevcon canbus module and subsequently open the sevcon's main power relay. 
 
 
 
