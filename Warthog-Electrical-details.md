@@ -76,3 +76,7 @@ The Sevcon is the 48V Can Bus brushless motor controller it enables precise cont
 The sysnergie battery pack and BMS has replaced the original power supply provided by clearpath see here the datasheet and deticated page. To see the different LED related state of the battery pack see the LED board page here.
 
 # modifications
+
+As a part of porting the system to Zenoh, the MCU stopped responding to the LLC, which triggered unintended behavior like constant solid red lights. To remediate the problem, the Arduino setup was added to replace the function occupied by the MCU and enhance the diagnostic experience for the user. To remove the MCU, a few modifications were made to allow the DC-DC converter to turn on and to allow the e-stop to function independently of the MCU.
+
+
