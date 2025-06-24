@@ -56,8 +56,7 @@ The 24 V bilge pumps situated in the bottom part of each rocker are comprised of
   <img src="https://github.com/user-attachments/assets/148f637a-405f-401b-a2b6-4b1b24ea23bc" width="45%">
 </p>
 
-See bellow the relay controled by the water sensor.
-
+See in the sevcon section the relay controled by the water level sensor
 
 
 ## Estop and Remote Estop
