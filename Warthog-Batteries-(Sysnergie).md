@@ -102,6 +102,7 @@ We use the same PEAK PCAN-USB adapter for debugging. An ethernet cable is availa
 In Linux, you can use can-utils to debug the CAN-Bus. Install it with:
 ```
 sudo apt install can-utils python-can
+pip3 install cantools
 ```
 
 Make sure the interface is started:
@@ -117,4 +118,9 @@ candump -x can32 | grep RX
 With `python-can` installed, you can display the CANBus messages using the following command:
 ```
 can_viewer -c "can32" -i "socketcan"
+```
+
+To decode the messages in real-time, run this (you need the .dbc file, see [here](https://ulavaldti-my.sharepoint.com/:f:/r/personal/jmfor48_ulaval_ca/Documents/Documents/Norlab/Warthog/Batteries%20Sysnergie?csf=1&web=1&e=1TfOtm)): 
+```
+candump can32 | python3 -m cantools decode ./SysNergie_BMS_CAN_DB_V1_0_0.dbc
 ```
