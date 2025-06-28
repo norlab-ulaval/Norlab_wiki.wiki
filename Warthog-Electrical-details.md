@@ -34,12 +34,12 @@ The box on the image bellow contains the following components:
 
 The Arduino serves as a replacement to the clearpath mcu to control the led behavior as well as monitoring the state of the battery over can bus. To send data from the Arduino over the differential I²C bus a fork has been made directly on the board's multi signal connectors seen in the breakout PCB section.
 
- See here the code running on the Arduino as well as code examples of ROS color control. 
+ See [here](https://github.com/norlab-ulaval/LED-Norlab-Arduino) the code running on the Arduino as well as code examples of ROS color control. 
 
 ![image](https://github.com/user-attachments/assets/2701c4f2-5f63-43eb-a220-b2a1fa2acc9d)
 
 ## Low Level Computer
-Transforms the velocity commands to Can Bus signals. see Data sheet and configurations.
+Transforms the velocity commands to Can Bus signals. see Data sheet and configurations [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Low%E2%80%90Level-Setup).
 
 ## LED Boards
 Click [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Warthog)) to see the detailed overview of each components and logic functions of the LED boards.
@@ -61,28 +61,28 @@ See in the sevcon section the relay controled by the water level sensor
 The E-stop circuit is composed of four physical buttons in "normally" closed configuration and a remote fork in series. With this configuration when the circuit is opened by pushing on a physical button or via the remote fork the 12v E-stop circuit is opened which at first cuts the main power source of the motor and subsequently cuts the 12v motor enable signal to shutdown the canbus modules via the LED boards relay. See bellow a simplified electrical circuit of the E-stop and the different connection to the breakout pcb.
 
 
-![Schematic_personal_2025-06-28](https://github.com/user-attachments/assets/845efcc8-acc0-4d88-b81e-a9771d02e28c)
+![Schematic_personal_2025-06-28](https://github.com/user-attachments/assets/4496df77-915a-47a8-8143-76a78491b725)
+
 
 
 
 ## Sevcon
 
-The Sevcon is the 48V Can Bus brushless motor controller it enables precise control and conversion of the encoder data to canbus see here the available configuration. The motor controller draws it's power from the main 48v relay and the canbus module is separately powered via the 48v on the LED-master board.
+The Sevcon is the 48V Can Bus brushless motor controller it enables precise control and conversion of the encoder data to canbus see [here](https://github.com/norlab-ulaval/warthog_sevcon_fix) norlab's patch node. The motor controller draws it's power from the main 48v relay and the canbus module is separately powered via the 48v on the LED-master board.
 
 ![warthog_bay drawio](https://github.com/user-attachments/assets/b9d4a366-5dbc-46e2-a9ac-bd9804207d56)
 
 ## Sysnergie BMS and charger
 
-The sysnergie battery pack and BMS has replaced the original power supply provided by clearpath see here the datasheet and deticated page. To see the different LED related state of the battery pack see the LED board page here.
+The sysnergie battery pack and BMS has replaced the original power supply provided by clearpath see here the datasheet and deticated page. To see the different LED related state of the battery pack see the LED board page [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)).
 
 # modifications
 
 As a part of porting the system to Zenoh, the MCU stopped responding to the LLC, which triggered unintended behavior like constant solid red lights. To remediate the problem, the Arduino setup was added to replace the function occupied by the MCU and enhance the diagnostic experience for the user. To remove the MCU it's remaining function had to be emulated the three remaining functions being the LED commands, the estop circuit logic and the DC-DC converter startup. To emulate the later functions electrical modifications had to be made on the breakout board. As seen on the E-stop electrical diagram the Omron G9L-1F 12v relay is controled by both the Estop loop connection and the mcu. A simple bypass of this relay enables the Estop loop to manage itself without the need of the mcu booting to allow the E-stop loop to control the Sevcon motor controler. The second electrical bypass relates to the DC-DC converter the model chosen by Clearpath incorporates an enable pin that needs to be shorted to ground to allow proper operation see picture bellow for details.
 
 
+![Schematic_personal_2025-06-28](https://github.com/user-attachments/assets/63cc67a7-74b2-44f4-bce5-fdbcc9eb7f38)
 
-
-![Schematic_personal_2025-06-28](https://github.com/user-attachments/assets/43403175-a3c6-4ceb-9052-97e83a6c9418)
 
 
 
