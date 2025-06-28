@@ -76,6 +76,6 @@ The sysnergie battery pack and BMS has replaced the original power supply provid
 
 # modifications
 
-As a part of porting the system to Zenoh, the MCU stopped responding to the LLC, which triggered unintended behavior like constant solid red lights. To remediate the problem, the Arduino setup was added to replace the function occupied by the MCU and enhance the diagnostic experience for the user. To remove the MCU, a few modifications were made to allow the DC-DC converter to turn on and to allow the e-stop to function independently of the MCU. On the 24v and 12v bucks the enable pin has been shorted to ground to allow for automatic operation on start-up and as for the E-stop as seen on the picture bellow a small relay was bypassed to disable the MCU controlled enable pin
+As a part of porting the system to Zenoh, the MCU stopped responding to the LLC, which triggered unintended behavior like constant solid red lights. To remediate the problem, the Arduino setup was added to replace the function occupied by the MCU and enhance the diagnostic experience for the user. To remove the MCU it's remaining function had to be emulated the three remaining functions being the LED commands, the estop circuit logic and the DC-DC converter startup. To emulate the later functions electrical modifications had to be made on the breakout board. As seen on the E-stop electrical diagram the Omron G9L-1F 12v relay is controled by both the Estop loop connection and the mcu. A simple bypass of this relay enables the Estop loop to manage itself.  
 
 
