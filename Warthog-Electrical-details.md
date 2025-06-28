@@ -17,10 +17,9 @@ As seen on the following figure the breakout pcb is the cross road of every sign
 
 For further information on the modifications of the breakout board see the modification section bellow.
 
-
 ## Micro Controller Unit (Legacy component)
 
-The MCU is a custom stm 32 plateform designed by ClearPath to fit in the DDR3 ram slot on the breakout PCB. It used to provide a link from the LLC to the LED board via micro ROS, to monitor battery state via a current loop sensor, interface with the Rc controller, correctly powering off and starting E-stop procedure as well as initiate a boot sequence for the DC DC converter. It's only remaining function before retiring was to insure the proper functioning of the Estop.
+The MCU is a custom stm 32 plateform designed by ClearPath to fit in the DDR3 ram slot on the breakout PCB. It used to provide a link from the LLC to the LED board via micro ROS, to monitor battery state via a current loop sensor, interface with the Rc controller, complete the estop loop and manage the powering sequence of the dc-dc converters.
 
 
 ![image](https://github.com/user-attachments/assets/343801e4-785c-4a02-9cf8-aac4677d52be)
@@ -36,8 +35,6 @@ The box on the image bellow contains the following components:
 The Arduino serves as a replacement to the clearpath mcu to control the led behavior as well as monitoring the state of the battery over can bus. To send data from the Arduino over the differential I²C bus a fork has been made directly on the board's multi signal connectors seen in the breakout PCB section.
 
  See here the code running on the Arduino as well as code examples of ROS color control. 
-
-
 
 ![image](https://github.com/user-attachments/assets/2701c4f2-5f63-43eb-a220-b2a1fa2acc9d)
 
@@ -61,7 +58,11 @@ See in the sevcon section the relay controled by the water level sensor
 
 ## Estop and Remote Estop
 
-The E-stop circuit is composed of four physical buttons in "normally" closed configuration and a remote fork in series. With this configuration when the circuit is opened by pushing on a physical button or via the remote fork the 12v E-stop circuit is opened which at first cuts the main power source of the motor and subsequently cuts the 12v motor enable signal to shutdown the canbus modules via the LED boards relay. See bellow a simplified electrical circuit of the E-stop.
+The E-stop circuit is composed of four physical buttons in "normally" closed configuration and a remote fork in series. With this configuration when the circuit is opened by pushing on a physical button or via the remote fork the 12v E-stop circuit is opened which at first cuts the main power source of the motor and subsequently cuts the 12v motor enable signal to shutdown the canbus modules via the LED boards relay. See bellow a simplified electrical circuit of the E-stop and the different connection to the breakout pcb.
+
+
+![Schematic_personal_2025-06-28](https://github.com/user-attachments/assets/845efcc8-acc0-4d88-b81e-a9771d02e28c)
+
 
 
 ## Sevcon
@@ -76,6 +77,15 @@ The sysnergie battery pack and BMS has replaced the original power supply provid
 
 # modifications
 
-As a part of porting the system to Zenoh, the MCU stopped responding to the LLC, which triggered unintended behavior like constant solid red lights. To remediate the problem, the Arduino setup was added to replace the function occupied by the MCU and enhance the diagnostic experience for the user. To remove the MCU it's remaining function had to be emulated the three remaining functions being the LED commands, the estop circuit logic and the DC-DC converter startup. To emulate the later functions electrical modifications had to be made on the breakout board. As seen on the E-stop electrical diagram the Omron G9L-1F 12v relay is controled by both the Estop loop connection and the mcu. A simple bypass of this relay enables the Estop loop to manage itself.  
+As a part of porting the system to Zenoh, the MCU stopped responding to the LLC, which triggered unintended behavior like constant solid red lights. To remediate the problem, the Arduino setup was added to replace the function occupied by the MCU and enhance the diagnostic experience for the user. To remove the MCU it's remaining function had to be emulated the three remaining functions being the LED commands, the estop circuit logic and the DC-DC converter startup. To emulate the later functions electrical modifications had to be made on the breakout board. As seen on the E-stop electrical diagram the Omron G9L-1F 12v relay is controled by both the Estop loop connection and the mcu. A simple bypass of this relay enables the Estop loop to manage itself without the need of the mcu booting to allow the E-stop loop to control the Sevcon motor controler. The second electrical bypass relates to the DC-DC converter the model chosen by Clearpath incorporates an enable pin that needs to be shorted to ground to allow proper operation see picture bellow for details.
+
+
+
+
+![Schematic_personal_2025-06-28](https://github.com/user-attachments/assets/43403175-a3c6-4ceb-9052-97e83a6c9418)
+
+
+
+ 
 
 
