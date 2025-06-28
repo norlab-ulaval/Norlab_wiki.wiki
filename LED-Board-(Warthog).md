@@ -2,7 +2,9 @@
 Here is an in-depth comprehension of the Warthog's LED Boards and their behavior. This page mainly focuses on the master iteration of the boards, as the slave is nothing but a shell incorporating only the LED control current sinks. 
 
 # LED behavior
-| State        | Logic trigger               | Behavior                                |
+
+ Priority ranked LED behavior 
+| State        | Logic trigger              | Behavior                                 |
 |--------------|----------------------------|------------------------------------------|
 | Charging     | BMS state 3                | pulsing following soc color gradient     |
 | Charged      | BMS state 8                | steady soc full color                    |
