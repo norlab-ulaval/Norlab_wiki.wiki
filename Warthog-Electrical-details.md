@@ -1,6 +1,6 @@
 
 This page aims to clarify the low level electronic functions of the warthog robot
-# overview
+# Overview
 
 An intuitive view of the inner workings and wiring of the warthog's hardware
 
@@ -8,10 +8,10 @@ An intuitive view of the inner workings and wiring of the warthog's hardware
 ![basic_warthog_diagram drawio](https://github.com/user-attachments/assets/6777d2ab-e534-488e-9ba6-4e42f92eb1fd)
 
 
-# piece by piece
+# Piece by piece
 
 ## Clear Path breakout PCB
-As seen on the following figure the breakout pcb is the cross road of every signal communication between the center platform and each rocker. It notably serve's as a pass through for the Can Bus and an rs 232 serial connection to the high level I/O, as a power board providing both 24v and 12v in addition to being the legacy micro controller interface between the electrical system and the LLC.
+As seen on the following figure the breakout PCB is the cross road of every signal communication between the center platform and each rocker. It notably serve's as a pass through for the Can Bus and an rs 232 serial connection to the high level I/O, as a power board providing both 24v and 12v in addition to being the legacy micro controller interface between the electrical system and the LLC.
 
 ![breakout drawio](https://github.com/user-attachments/assets/b0a7c070-5e4f-470b-9aa4-590f558d2b6e)
 
@@ -19,7 +19,7 @@ For further information on the modifications of the breakout board see the modif
 
 ## Micro Controller Unit (Legacy component)
 
-The MCU is a custom stm 32 plateform designed by ClearPath to fit in the DDR3 ram slot on the breakout PCB. It used to provide a link from the LLC to the LED board via micro ROS, to monitor battery state via a current loop sensor, interface with the Rc controller, complete the estop loop and manage the powering sequence of the dc-dc converters.
+The MCU is a custom STM 32 platform designed by ClearPath to fit in the DDR3 RAM slot on the breakout PCB. It used to provide a link from the LLC interface to the LED board via micro ROS, to monitor battery state via a current loop sensor, interface with the RC controller, complete the estop loop and manage the powering sequence of the dc-dc converters.
 
 
 ![image](https://github.com/user-attachments/assets/343801e4-785c-4a02-9cf8-aac4677d52be)
@@ -42,7 +42,7 @@ The Arduino serves as a replacement to the clearpath mcu to control the led beha
 Transforms the velocity commands to Can Bus signals. see Data sheet and configurations [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Low%E2%80%90Level-Setup).
 
 ## LED Boards
-Click [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Warthog)) to see the detailed overview of each components and logic functions of the LED boards.
+Click [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Warthog)) to see the LED behaviors, detailed overview of each components and logic functions of the LED boards.
 
 ## Bilge Pump
 
@@ -84,7 +84,7 @@ The Sevcon is the 48V Can Bus brushless motor controller it enables precise cont
 
 The sysnergie battery pack and BMS has replaced the original power supply provided by clearpath see here the datasheet and deticated page. To see the different LED related state of the battery pack see the LED board page [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)).
 
-# modifications
+# Modifications
 
 As a part of porting the system to Zenoh, the MCU stopped responding to the LLC, which triggered unintended behavior like constant solid red lights. To remediate the problem, the Arduino setup was added to replace the function occupied by the MCU and enhance the diagnostic experience for the user. To remove the MCU it's remaining function had to be emulated the three remaining functions being the LED commands, the estop circuit logic and the DC-DC converter startup. To emulate the later functions electrical modifications had to be made on the breakout board. As seen on the E-stop electrical diagram the Omron G6L-1F 12v relay is controled by both the Estop loop connection and the mcu. A simple bypass of this relay enables the Estop loop to manage itself without the need of the mcu booting to allow the E-stop loop to control the Sevcon motor controler. The second electrical bypass relates to the DC-DC converter the model chosen by Clearpath incorporates an enable pin that needs to be shorted to ground to allow proper operation see picture bellow for details.
 
