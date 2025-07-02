@@ -49,6 +49,13 @@ sudo modprobe exfat
 sudo lsmod | grep exfat
 # You should see something in the output, if not, its not properly loaded
 ```
+10. Reboot and make sure it is still loaded
+```bash
+sudo reboot
+# Once rebooted
+sudo lsmod | grep exfat
+# You should see something in the output, if not, its not properly loaded
+```
 
 ## More informations
 
