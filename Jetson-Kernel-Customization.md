@@ -12,10 +12,11 @@ sudo apt update && sudo apt upgrade -y
 2. Clone this repo from jetsonhacks
 ```bash
 git clone https://github.com/jetsonhacks/jetson-orin-kernel-builder.git
+cd jetson-orin-kernel-builder
 ```
 3. Run a script to download the sources for the current Jetson version. They will be downloaded to `/usr/src/kernel`. It will also copy the current kernel config from the jetson in `zcat /proc/config.gz`
 ```bash
-cd jetson-orin-kernel-builder/scripts
+cd scripts
 ./get_kernel_sources.sh
 ```
 4. Edit the config for your specific use case in the `make menuconfig`.
@@ -48,3 +49,8 @@ sudo modprobe exfat
 sudo lsmod | grep exfat
 # You should see something in the output, if not, its not properly loaded
 ```
+
+## More informations
+
+- Read the [README](https://github.com/jetsonhacks/jetson-orin-kernel-builder/tree/main) for the jetsonhacks repo
+- See the [supporting video](https://www.youtube.com/watch?v=7P6I2jeJNYo)
