@@ -17,6 +17,8 @@ All the component here are ClearPath component, expect the customs one *.
 
 ### [LED Control](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab-LED-Control)*
 
+### [LED Boards](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Warthog))
+
 ### [Water Pump (Bilge)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Water-Pump-(Bilge))
 
 ### [E-Stop](https://github.com/norlab-ulaval/Norlab_wiki/wiki/E%E2%80%90Stop-and-remote-E%E2%80%90Stop)
