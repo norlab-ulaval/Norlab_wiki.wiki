@@ -52,19 +52,17 @@ The Warthog uses [zenoh-rmw](https://github.com/norlab-ulaval/Norlab_wiki/wiki/S
 # Router
 The router's model is RouterBOARD 962UiGS-5HacT2HnT, equipped with 5 1 Gb/s ports. [Specifications](https://mikrotik.com/product/RB962UiGS-5HacT2HnT#fndtn-specifications)
 
-# Batteries
-
-A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries.
-
-Based on empirical testing, the batteries should never go lower than `34 V`, otherwise the `low-level` computer will turn off. 
-
 # Electrical Details
 
-A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Electrical-details) is dedicated to the Warthog Electrical details.
-
-# LED Boards
-
-A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Warthog)) is dedicated to the Warthog LED Boards.
+A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Electrical-details) is dedicated to the Warthog Electrical details containing the informations for the following:
+* Breakout PCB
+* MCU (Micro Controller Unit)
+* LED Control
+* LED Boards
+* Water Pump (Bilge)
+* E-Stop
+* Sevcon
+* Batteries (Sysnergie)
 
 # Motor Controllers
 
