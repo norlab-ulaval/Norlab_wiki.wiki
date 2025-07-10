@@ -47,7 +47,7 @@ Schematic of the connections in the Low-Level ([draw.io version](https://github.
 * The GPIO pinout can be found [here](https://jetsonhacks.com/nvidia-jetson-agx-orin-gpio-header-pinout/). There a confusion in the I2C bus naming convention. SCK/SCL pin corresponds to I2C5_CLK and the SDI/SDA to I2C5_DAT.
 
 # ROS comm
-We use `zenoh` for inter-computer communication on the Warthog. The full description is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Setting-up-a-reliable-robot-communication-with-Zenoh%E2%80%90RMW).
+The Warthog uses [zenoh-rmw](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Setting-up-a-reliable-robot-communication-with-Zenoh%E2%80%90RMW) for inter-computer communication.
 
 # Router
 The router's model is RouterBOARD 962UiGS-5HacT2HnT, equipped with 5 1 Gb/s ports. [Specifications](https://mikrotik.com/product/RB962UiGS-5HacT2HnT#fndtn-specifications)
@@ -56,33 +56,21 @@ The router's model is RouterBOARD 962UiGS-5HacT2HnT, equipped with 5 1 Gb/s port
 
 A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie)) is dedicated to the Warthog batteries.
 
-Based on empirical testing, the batteries should never go lower than 34 V, otherwise the low-level computer will turn off. 
+Based on empirical testing, the batteries should never go lower than `34 V`, otherwise the `low-level` computer will turn off. 
 
-# Cameras
+# Electrical Details
 
-There are two cameras installed on the Warthog.
-
-* The **front** one is a [ZED X Stereo camera](https://www.stereolabs.com/products/zed-x), which is oriented 15 degrees downward and connected via a GMSL2 link to the Jetson Orin AGX.
-
-* The **rear** one is a [Basler A2a1920-51gcpro](https://www.baslerweb.com/en/shop/a2a1920-51gcpro/) with a [Theia Technologies MY125M lens](https://www.theiatech.com/lenses/ultra-wide-low-distortion-sy125my125/?lens=SY125M&gad_source=1&gclid=Cj0KCQiAtaOtBhCwARIsAN_x-3J6hF2iVK_2gtSMiaTWtKpykVlFGm2z3gXRb_8EyE1mJyhds9ftnfQaAmkrEALw_wcB), also angled 15 degrees downward and connected through an ethernet cable to the high-level computer. Jumbo packets should be enabled to increase the FPS capabilities.
-
-> Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
+A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Electrical-details) is dedicated to the Warthog Electrical details.
 
 # LED Boards
 
-There is a page for LED Boards [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Warthog)).
+A [wiki page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Warthog)) is dedicated to the Warthog LED Boards.
 
 # Motor Controllers
 
 The motor controllers in the Warthog are Sevcon Gen4 size 2 ([User Manual](https://www.thunderstruck-ev.com/images/Gen4%20Product%20Manual%20V3%204.pdf)) and its wiring looks similar to this (should make a better version):
 
 ![image](https://github.com/user-attachments/assets/c8169101-a9a3-467d-80f1-131b91745191)
-
-
-# E-Stops
-
-(From Warthog's User Manual) _Pressing down one of the 4 red mushroom Stop buttons around the Warthog will disable power to the motor controller SEVCON devices (Key switch input on PIN 1). This disables the large contactors and also enables the brakes (passive, spring activated when not powered). The status indicator lights around the Warthog will flash red. To reset a Stop button, the top of the button should be twisted until the button pops out again. The GO button on Wireless remote must then pressed. The Warthog is fully enabled once a relay click is heard, and the front lights change to white._
-
 
 # Mechanical Details
 
@@ -138,6 +126,16 @@ roslaunch warthog_teleop_twist_joy teleop.launch
 ```
 
 2. Just reboot the whole computer by powering off the Warthog and reboot it.
+
+# Cameras
+
+There are two cameras installed on the Warthog.
+
+* The **front** one is a [ZED X Stereo camera](https://www.stereolabs.com/products/zed-x), which is oriented 15 degrees downward and connected via a GMSL2 link to the Jetson Orin AGX.
+
+* The **rear** one is a [Basler A2a1920-51gcpro](https://www.baslerweb.com/en/shop/a2a1920-51gcpro/) with a [Theia Technologies MY125M lens](https://www.theiatech.com/lenses/ultra-wide-low-distortion-sy125my125/?lens=SY125M&gad_source=1&gclid=Cj0KCQiAtaOtBhCwARIsAN_x-3J6hF2iVK_2gtSMiaTWtKpykVlFGm2z3gXRb_8EyE1mJyhds9ftnfQaAmkrEALw_wcB), also angled 15 degrees downward and connected through an ethernet cable to the high-level computer. Jumbo packets should be enabled to increase the FPS capabilities.
+
+> Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
 
 # Teach and Repeat
 
