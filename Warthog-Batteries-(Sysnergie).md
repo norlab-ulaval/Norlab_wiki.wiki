@@ -124,3 +124,7 @@ To decode the messages in real-time, run this (you need the .dbc file, see [here
 ```
 candump can32 | python3 -m cantools decode ./SysNergie_BMS_CAN_DB_V1_0_0.dbc
 ```
+
+## Note
+
+Based on empirical testing, the batteries should never go lower than `34 V`, otherwise the `low-level` computer will turn off. 
