@@ -27,7 +27,7 @@ All the component here are ClearPath component, expect the customs one *.
 
 ### [Batteries (Sysnergie)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie))*
 
-
+### [Motors and Encoders](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Motors-and-Encoders-(Warthog))
 
  
 
