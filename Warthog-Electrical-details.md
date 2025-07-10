@@ -23,7 +23,7 @@ All the component here are ClearPath component, expect the customs one *.
 
 ### [Sevcon](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Sevcon)
 
-### [Batteries (Sysnergie))](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie))*
+### [Batteries (Sysnergie)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie))*
 
 
 
