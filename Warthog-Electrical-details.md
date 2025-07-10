@@ -23,7 +23,7 @@ All the component here are ClearPath component, expect the customs one *.
 
 ### [E-Stop](https://github.com/norlab-ulaval/Norlab_wiki/wiki/E%E2%80%90Stop-and-remote-E%E2%80%90Stop)
 
-### [Sevcon](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Sevcon)
+### [Sevcon Motor Controllers](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Sevcon)
 
 ### [Batteries (Sysnergie)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Batteries-(Sysnergie))*
 
