@@ -2,4 +2,4 @@ As seen on the following figure the breakout PCB is the cross road of every sign
 
 ![breakout drawio](https://github.com/user-attachments/assets/b0a7c070-5e4f-470b-9aa4-590f558d2b6e)
 
-For further information on the modifications of the breakout board see the modification section bellow.
+For further information on the modifications of the breakout board see the modification section [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/E%E2%80%90Stop-and-remote-E%E2%80%90Stop).
