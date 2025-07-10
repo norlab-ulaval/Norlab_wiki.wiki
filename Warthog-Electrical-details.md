@@ -15,7 +15,7 @@ All the component here are ClearPath component, expect the customs one *.
 
 ### [MCU (Micro Controller Unit)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/ClearPath-MCU-(Micro-Controller-Unit))
 
-### [LED System*](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab-LED-System)
+### [LED System](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Norlab-LED-System)*
 
 ### [Water Pump (Bilge)](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Water-Pump-(Bilge))
 
