@@ -1,4 +1,4 @@
-There's a detailed description for other OS than Linux [here](https://www.ulaval.ca/technologies-de-linformation/connexion-au-reseau-de-luniversite).
+There's a detailed description for other OS than Linux [here](https://www.ulaval.ca/technologies-de-linformation/connexion-au-reseau-de-luniversite) and [AnyConnect](https://vpncampus1.ulaval.ca/+CSCOE+/portal.html).
 
 ## 1. Install `openconnect`
 ```
