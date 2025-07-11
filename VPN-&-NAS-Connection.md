@@ -14,4 +14,4 @@ Go to [Microsoft Sign-In](https://mysignins.microsoft.com/security-info) and mak
 
 ![image](https://github.com/user-attachments/assets/eb12f506-9120-4ab5-99f9-f6592b5d6b88)
 
-## 4. Connect to the NAS of your choice: [bucheron](https://nas-bucheron.norlab.ulaval.ca/), [yeti](https://nas-yeti.norlab.ulaval.ca/) or [bigfoot](https://nas-bigfoot.norlab.ulaval.ca/).
+## 4. Connect to the NAS of your choice: [bucheron](https://nas-bucheron.norlab.ulaval.ca/), [yeti](https://nas-yeti.norlab.ulaval.ca/) or [bigfoot](https://nas-bigfoot.norlab.ulaval.ca/) using your assigned credentials.
