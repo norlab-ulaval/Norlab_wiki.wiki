@@ -1,4 +1,5 @@
-As seen on the following figure the breakout PCB is the cross road of every signal communication between the center platform and each rocker. It notably serve's as a pass through for the Can Bus and an rs 232 serial connection to the high level I/O, as a power board providing both 24v and 12v in addition to being the legacy micro controller interface between the electrical system and the LLC.
+The breakout PCB serves's as a hardware hub between the LLC and the electrical components of the warthog. It house's the DC step down converter to produce 24v and 12v output for the different I/O. It used to provide a physical interface between the LLC and the Micro controller unit(MCU), see [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/ClearPath-MCU-(Micro-Controller-Unit)) for more, through the ddr3 ram slot before the modifications to the warthog's lights interface, see detailed modification logs [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/E%E2%80%90Stop-and-remote-E%E2%80%90Stop). 
+
 
 ![breakout drawio](https://github.com/user-attachments/assets/b0a7c070-5e4f-470b-9aa4-590f558d2b6e)
 
