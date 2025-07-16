@@ -1,6 +1,8 @@
 # Introduction  
 Here is an in-depth comprehension of the Warthog's LED Boards and their behavior. This page mainly focuses on the master iteration of the boards, as the slave is nothing but a shell incorporating only the LED control current sinks. 
 
+See the full pcb schematic [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/LED%20boards.pdf).
+
 # LED behavior
 
  Priority ranked LED behavior 
