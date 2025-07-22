@@ -120,7 +120,16 @@ roslaunch warthog_teleop_twist_joy teleop.launch
 
 2. Just reboot the whole computer by powering off the Warthog and reboot it.
 
-# Cameras
+# Sensors
+
+RSlidar and Navtech radar have a web interface. To access from your computer (not warthog's high level), go to:
+- http://192.168.0.3:30000/ for the lidar
+- https://192.168.0.3:30001/ for the radar
+
+More information can be found [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/IP-forwarding).
+
+
+## Cameras
 
 There are two cameras installed on the Warthog.
 
