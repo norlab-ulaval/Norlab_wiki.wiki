@@ -63,7 +63,7 @@ Lorsque vous faites parvenir votre facture à payer, assurez-vous que celle-ci e
 
 Bonjour, 
 
-Tels que discuté au téléphone, j'aurais besoin d'une soumission pour les items suivants: 
+Je suis un chercheur à l'Université Laval et  j'aurais besoin d'une soumission pour pouvoir commander les items suivants :
 
 Item1 : #009-0099-8
 Qty: 2
