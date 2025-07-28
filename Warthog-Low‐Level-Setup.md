@@ -65,6 +65,6 @@ The CAN bus is necessary to communicate with the motor controllers. To give the 
 sudo usermod -aG dialout <user>
 ```
 
-When the `sevcon_traction` node is launched, is you get heartbeat errors, make sure to remove the E-Stop on the robot and the remote to allow the MCU to communicate with the motor controllers.
+When the `sevcon_traction` node is launched, is you get heartbeat errors, make sure to remove the E-Stop on the robot and the remote to allow the low-level computer to communicate with the motor controllers.
 
 The configuration of the CAN bus for the batteries is detailed in [[Warthog Batteries (Sysnergie)]]
