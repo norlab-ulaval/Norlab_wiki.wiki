@@ -37,3 +37,16 @@ Pyenv is very useful to manage the Python version installed on your computer. It
 ### Github
 GitHub is used to deal with code versioning and development. GitHub has multiple [tutorials](https://docs.github.com/en/get-started/git-basics) for learning git. GitHub is one of the cloud-based service that host git. Git is the tool used for version control.  
 
+### Code editor 
+Visual Studio Code is used by most of the students in the lab. You can download multiple extensions to improve your workflow. 
+
+1. Black formatter
+2. Dev Containers
+3. Docker 
+4. Gith graph 
+5. Github copilot
+6. Python, Pylance, Python Debugger, Python environements. 
+7. Remote ssh, Remote explorer
+
+### Screen 
+
