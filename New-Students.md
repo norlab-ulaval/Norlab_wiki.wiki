@@ -134,6 +134,9 @@ We use the package for abreviations  `\usepackage{acronym}`
 
 
 
+## The different tools to learn
+
+The page [Roboticist-usefull-tools](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Roboticist-usefull-tools) contains a brief summary of the different tools used in the lab, with tutorials to learn them. This page is new, so the tutorial may not always be the most up-to-date. Do not hesitate to change them if they cannot help you. 
 
 
 
