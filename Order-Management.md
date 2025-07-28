@@ -17,7 +17,7 @@ For electronics:
 For hardware:
 - McMaster-Carr
 - Robotshop
-- Canadian tire vanier (doomlarouceh@hotmail.ca) 
+- Canadian tire vanier (doomlarouche@hotmail.ca) 
 Others that we know of:
 - Amain Hobbies (for LiPo batteries)
 - Omer de Serres Place Ste-Foy 
