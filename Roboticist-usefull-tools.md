@@ -21,7 +21,17 @@ Tutorial link: [Ros2 tutorial](https://docs.ros.org/en/humble/Tutorials.html)
 ### Mathematics 
 The mathematic that are used by everybody in the lab are presented in François' class [percep3d](https://www.ulaval.ca/etudes/cours/glo-7007-perception-3d-pour-vehicules-autonomes). The class is only given in the summer (May to June). However, the github containing all the exercises and classes are in the following [github](https://github.com/norlab-ulaval/percep3d_students). The idea is, if you want to do François' class not at spring, you clone the repo, do all the exercise locally and then, when the class start you can just upload what you did earlier in the year. To have feedback, you can ask Nicolas Samson, William Dubois, or Olivier Gamache.
 
-### Github
+### Python 
+Python is the programming language used to develop:
 
+1. Ros2 nodes (unless more speed is required)
+2. Graphic ([matplotlib.pyplot](https://matplotlib.org/3.5.3/tutorials/introductory/usage.html#sphx-glr-tutorials-introductory-usage-py))
+3. Linear Algebra ([numpy](https://numpy.org/doc/stable/user/absolute_beginners.html))
+4. Data analysis ([pandas](https://pandas.pydata.org/docs/getting_started/intro_tutorials/))
+5. Rotation and transformation [scipy.spatial](https://docs.scipy.org/doc/scipy-1.16.0/reference/spatial.transform.html#module-scipy.spatial.transform)
+6. Signal processing and other advanced mathematical [scipy](https://docs.scipy.org/doc/scipy-1.16.0/tutorial/index.html)
+
+
+### Github
 GitHub is used to deal with code versioning and development. GitHub has multiple [tutorials](https://docs.github.com/en/get-started/git-basics) for learning git. GitHub is one of the cloud-based service that host git. Git is the tool used for version control.  
 
