@@ -4,6 +4,9 @@ The idea is to divide them into levels from essential to advanced tools.
 ## Essential tools
 These tools are used by everyone in the lab and are used in everybody's research with the robots. 
 
+### Using the command line interface
+To launch things in the robot, we use commands in a terminal. This tutorial will help you learn the basics.  [Terminal tutorial](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)
+
 ### ROS 2
 
 Ros 2 is a middleware that is used to build the architecture of the robots. It is used to launch and coordinates the codes that are responsible for the different part of autonomous navigation. It is used to : 
@@ -35,7 +38,7 @@ Python is the programming language used to develop:
 Pyenv is very useful to manage the Python version installed on your computer. It eases the process of selecting a Python version for a given project. [pyenv documentation](https://github.com/pyenv/pyenv)
 
 ### Github
-GitHub is used to deal with code versioning and development. GitHub has multiple [tutorials](https://docs.github.com/en/get-started/git-basics) for learning git. GitHub is one of the cloud-based service that host git. Git is the tool used for version control.  
+GitHub is used to deal with code versioning and development. GitHub has multiple [tutorials](https://learngitbranching.js.org/?locale=fr_FR) for learning git. GitHub is one of the cloud-based service that host git. Git is the tool used for version control.  
 
 ### Code editor 
 Visual Studio Code is used by most of the students in the lab. You can download multiple extensions to improve your workflow. 
