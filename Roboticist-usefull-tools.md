@@ -1,0 +1,27 @@
+The goal of this page is to regroup the useful programming tools so that a new person from the lab who arrives without a robotic background can learn them in their downtime. 
+The idea is to divide them into levels from essential to advanced tools.   
+
+## Essential tools
+These tools are used by everyone in the lab and are used in everybody's research with the robots. 
+
+### ROS 2
+
+Ros 2 is a middleware that is used to build the architecture of the robots. It is used to launch and coordinates the codes that are responsible for the different part of autonomous navigation. It is used to : 
+
+1. Launch the sensor  
+2. Launch the mapping/localization pipeline
+3. Launch the controller
+4. Launch the teach and repeat pipeline
+
+The essential part to do is the Python tutorial in the Beginner sections of the tutorial pages. 
+Tutorial link: [Ros2 tutorial](https://docs.ros.org/en/humble/Tutorials.html)
+
+<img width="1672" height="1118" alt="image" src="https://github.com/user-attachments/assets/b3cbd54e-3499-4251-a677-8779e6c5ef65" />
+
+### Mathematics 
+The mathematic that are used by everybody in the lab are presented in François' class [percep3d](https://www.ulaval.ca/etudes/cours/glo-7007-perception-3d-pour-vehicules-autonomes). The class is only given in the summer (May to June). However, the github containing all the exercises and classes are in the following [github](https://github.com/norlab-ulaval/percep3d_students). The idea is, if you want to do François' class not at spring, you clone the repo, do all the exercise locally and then, when the class start you can just upload what you did earlier in the year. To have feedback, you can ask Nicolas Samson, William Dubois, or Olivier Gamache.
+
+### Github
+
+GitHub is used to deal with code versioning and development. GitHub has multiple [tutorials](https://docs.github.com/en/get-started/git-basics) for learning git. GitHub is one of the cloud-based service that host git. Git is the tool used for version control.  
+
