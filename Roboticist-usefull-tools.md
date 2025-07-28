@@ -49,4 +49,8 @@ Visual Studio Code is used by most of the students in the lab. You can download 
 7. Remote ssh, Remote explorer
 
 ### Screen 
+Screen is a terminal multiplexer. We use it to start all the differents ros2 nodes in different terminal on the robot itself. The biggest benefit is that even if the connection between the robot and the computer you use to connect to the robot dies, the node will continue to run in the screens on the robot. 
+
+Here is a terminal : [Screen terminal](https://www.hostinger.com/tutorials/how-to-install-and-use-linux-screen#:~:text=Linux%20Screen%20is%20a%20command,continue%20where%20they%20left%20off.)
+
 
