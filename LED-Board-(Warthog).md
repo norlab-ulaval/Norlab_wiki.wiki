@@ -1,7 +1,7 @@
 # Introduction  
 Here is an in-depth comprehension of the Warthog's LED Boards and their behavior. This page mainly focuses on the master iteration of the boards, as the slave is nothing but a shell incorporating only the LED control current sinks. 
 
-See the full pcb schematic [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/LED%20boards.pdf).
+See the full pcb schematic [here](https://ulavaldti.sharepoint.com/:b:/r/sites/Clearpath-Partage/Documents%20partages/General/LED%20boards.pdf?csf=1&web=1&e=cu4Ndl).
 
 # LED behavior
 
@@ -82,7 +82,7 @@ The MPU9250 is a 9-axis accelerometer. Further development could implement a tra
 # Logic Details  
 
 ## LED control
-As seen in the PCB schematics [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/LED%20boards.pdf), the PWM controller can be controlled via differential I²C. It controls the MOSFETs' current sinks linked to each RGB component of every LED. This setup allows full control over the brightness and color for the front and back sides. 
+As seen in the PCB schematics, the PWM controller can be controlled via differential I²C. It controls the MOSFETs' current sinks linked to each RGB component of every LED. This setup allows full control over the brightness and color for the front and back sides. 
 
 ## E-stop
 The estop loop is directly linked to the breakout pcb in the warthog's center bay when it switches from state high to low the motor enable signal is cut which will in turn cut power to the sevcon canbus module and subsequently open the sevcon's main power relay. 
