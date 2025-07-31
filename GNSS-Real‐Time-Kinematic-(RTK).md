@@ -1,0 +1,1 @@
+This guide explains how to set up RTK with the emlid gnss.
