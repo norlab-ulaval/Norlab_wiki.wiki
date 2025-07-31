@@ -21,6 +21,7 @@
 * [[Time Synchronization (NTP)]]
 * [[Time Synchronization (PTP)]]
 * [[Deployment of Robotic Total Stations (RTS)]]
+* [[GNSS Real‐Time Kinematic (RTK)]]
 * [Deployment of the backpack GPS](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Deployment-of--the-backpack-GPS)
 * [[Warthog Emlid GPS]]
 * [[Atlans-C INS]]
