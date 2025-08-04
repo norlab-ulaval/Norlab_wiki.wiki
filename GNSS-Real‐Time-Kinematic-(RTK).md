@@ -44,6 +44,8 @@ http://192.168.42.1/ #RS3
 The interface will add 0.134 (distance between the bottom of the antenna and the phase offset center) so the antenna height will be set to 0.284m.
 <img width="597" height="235" alt="image" src="https://github.com/user-attachments/assets/877a70bf-a227-4148-9d65-67d96d3ccd61" />
 
-- Set the base station coordinates to the one of the Pillar C you will put it on, You can find a drawing of where is the pillar [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/gnss/Pilier_C.pdf). 
+- Set the base station coordinates to the one of the Pillar C you will put it on using those coordinates:
 
 <img width="1216" height="929" alt="Screenshot from 2025-08-04 11-01-10" src="https://github.com/user-attachments/assets/14d05d32-f226-42a7-af35-6376808b102a" />
+
+ You can find a drawing of where is the pillar [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/gnss/Pilier_C.pdf). 
