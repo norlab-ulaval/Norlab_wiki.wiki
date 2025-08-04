@@ -32,7 +32,18 @@ http://192.168.3.203/ #left
 ![IMG_8997](https://github.com/user-attachments/assets/d24d1af1-3ec4-47bb-b32f-3af5ae4d83a0)
 
 - Turn on the RS3 Base Station
-- Connect to the `Reach RS3` Wifi and access the Emlid interface
+- Connect to the `Reach RS3` Wifi and access the Emlid interface:
+``` shell
+http://192.168.42.1/ #RS3
+```
 - Go to `Correction Output` and select LoRa radio, make sure that the frequency is the same as the receivers.
-- Go to `Base Settings` and select `Manual`, set the antenna height and type measured height = 0.15. This correspond to the alumnium extension (0.15m). The interface will add 0.134 (distance between the bottom of the antenna and the phase offset center).  
+- Go to `Base Settings` and select `Manual`, set the antenna height and type measured height = 0.15. This correspond to the alumnium extension (0.15m). 
+<img width="1216" height="929" alt="Screenshot from 2025-08-04 11-01-05" src="https://github.com/user-attachments/assets/a1d4087e-b8bf-4445-9b18-a5b0385636b4" />
+
+
+The interface will add 0.134 (distance between the bottom of the antenna and the phase offset center) so the antenna height will be set to 0.284m.
 <img width="597" height="235" alt="image" src="https://github.com/user-attachments/assets/877a70bf-a227-4148-9d65-67d96d3ccd61" />
+
+- Set the base station coordinates to the one of the Pillar C you will put it on, You can find a drawing of where is the pillar [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/gnss/Pilier_C.pdf). 
+
+<img width="1216" height="929" alt="Screenshot from 2025-08-04 11-01-10" src="https://github.com/user-attachments/assets/14d05d32-f226-42a7-af35-6376808b102a" />
