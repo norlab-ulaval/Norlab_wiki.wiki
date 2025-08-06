@@ -29,9 +29,9 @@ http://192.168.3.203/ #left
 
 # Set up the Base Station
 
-![IMG_8997](https://github.com/user-attachments/assets/d24d1af1-3ec4-47bb-b32f-3af5ae4d83a0)
-
-- Turn on the RS3 Base Station
+- Plug in the Radio antenna and put the aluminum extension at the bottom of the RS3 
+![IMG_8998](https://github.com/user-attachments/assets/9f1c6596-9bc2-4348-8e02-ecf8ac975757)
+- Power on the RS3 Base Station
 - Connect to the `Reach RS3` Wifi and access the Emlid interface:
 ``` shell
 http://192.168.42.1/ #RS3
@@ -44,8 +44,29 @@ http://192.168.42.1/ #RS3
 The interface will add 0.134 (distance between the bottom of the antenna and the phase offset center) so the antenna height will be set to 0.284m.
 <img width="597" height="235" alt="image" src="https://github.com/user-attachments/assets/877a70bf-a227-4148-9d65-67d96d3ccd61" />
 
-- Set the base station coordinates to the one of the Pillar C you will put it on using those coordinates:
+- Set the base station coordinates to the one of the Pillar C you will put it on using [those coordinates]:
+```
+Long: -71.27459561 E
+Lat: 46.77944318 N
+Ellipsoidal height: 61.803 m
+```
 
 <img width="1216" height="929" alt="Screenshot from 2025-08-04 11-01-10" src="https://github.com/user-attachments/assets/14d05d32-f226-42a7-af35-6376808b102a" />
 
- You can find a drawing of where is the pillar [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/gnss/Pilier_C.pdf). 
+- Power off the Reach Rs3 and the breaker for the USB hub (receivers) inside the Pelican Case. 
+
+# RTK Connection
+
+- Go outside with Warthog
+- Put the RS3 with the extension on the Pillar C and Power it on.
+PS: You can find a drawing of where is the pillar [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/gnss/Pilier_C.pdf). 
+- Power on the USB breaker in the Pelican Case to start the receivers recordings.
+- Connect to one of the emlid receivers and verify that the solution is set to `FIX` and not `NONE`. This means that the LoRa connection is working and the base station is sending corrections to the receivers.
+- Verify that the topics of /emlid are presents:
+```
+ros2 topic list | grep /emlid
+```
+You should see `/front`, `/left` and `/right` topics each including `/fix`, `heading`, `nmea_sentence` topics.
+The `fix` is a [NavSatFix](https://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/NavSatFix.html) message type containing the Latitude, Longitude and height coordinates of the receiver.
+The `nmea_sentence` is [Sentence](https://docs.ros.org/en/noetic/api/nmea_msgs/html/msg/Sentence.html) message type containing the sentence according to the NMEA standard (mainly of type GGA) more info [here](https://w3.cs.jmu.edu/bernstdh/web/common/help/nmea-sentences.php).
+- Now can you start with you experiment ✨
