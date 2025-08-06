@@ -1,14 +1,15 @@
-This guide explains how to set up RTK with the emlid gnss.
+This guide explains how to set up Real-Time Kinematics (RTK) using the Emlid GNSS system on the **Warthog** robot with Emlid M2 receivers.
 
-# Connectivity
 
-In the warthog pelican case:
-- Turn on the braker for the usb hub.
-- Make sure the USB cable is plugged in the USB hub and in the `high-level` computer.
-   <img src="https://github.com/user-attachments/assets/b58d0912-60ac-4963-878d-87be6225483c" alt="USB Connection" width="600" />
+### In the Warthog Pelican Case:
+1. **Turn on** the breaker for the USB hub.
+2. **Ensure the USB cable** is connected between:
+   - The USB hub inside the Pelican case
+   - The **high-level computer**
+<img src="https://github.com/user-attachments/assets/b58d0912-60ac-4963-878d-87be6225483c" alt="USB Connection" width="600" />
 
-- Verify that the emlid M2 module LoRa radio module is plugged it.
-- Verify that the LoRa antennas are plugged in the LoRa radio.
+3. **Verify the Emlid M2 LoRa radio modules** are plugged in.
+4. **Ensure LoRa antennas** are securely connected to each radio module.
 <img src="https://github.com/user-attachments/assets/4280b2ed-42cc-43f5-8f48-6eb6b1e1352c" alt="LoRa Setup" width="600" />
 
 
