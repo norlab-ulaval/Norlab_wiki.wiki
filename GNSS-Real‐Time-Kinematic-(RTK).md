@@ -5,12 +5,11 @@ This guide explains how to set up RTK with the emlid gnss.
 In the warthog pelican case:
 - Turn on the braker for the usb hub.
 - Make sure the USB cable is plugged in the USB hub and in the `high-level` computer.
-![IMG_9027](https://github.com/user-attachments/assets/b58d0912-60ac-4963-878d-87be6225483c)
+   <img src="https://github.com/user-attachments/assets/b58d0912-60ac-4963-878d-87be6225483c" alt="USB Connection" width="600" />
 
 - Verify that the emlid M2 module LoRa radio module is plugged it.
 - Verify that the LoRa antennas are plugged in the LoRa radio.
-
-![IMG_9021](https://github.com/user-attachments/assets/4280b2ed-42cc-43f5-8f48-6eb6b1e1352c)
+<img src="https://github.com/user-attachments/assets/4280b2ed-42cc-43f5-8f48-6eb6b1e1352c" alt="LoRa Setup" width="600" />
 
 
 # Set up the Receivers
@@ -23,14 +22,13 @@ http://192.168.3.204/ #right
 http://192.168.3.203/ #left
 ```
 - For the `front`, `right` and `left` receivers in the Emlid interface go to `Correction Input` then select LoRa radio with the following settings:
-
-<img width="1216" height="929" alt="Screenshot from 2025-08-04 11-03-38" src="https://github.com/user-attachments/assets/5c667964-2104-43c8-ba37-b8c029c630bc" />
+<img src="https://github.com/user-attachments/assets/5c667964-2104-43c8-ba37-b8c029c630bc" alt="Correction Input Settings" width="600" />
 
 
 # Set up the Base Station
 
 - Plug in the Radio antenna and put the aluminum extension at the bottom of the RS3 
-![IMG_8998](https://github.com/user-attachments/assets/9f1c6596-9bc2-4348-8e02-ecf8ac975757)
+<img src="https://github.com/user-attachments/assets/a1d4087e-b8bf-4445-9b18-a5b0385636b4" alt="Base Settings" width="600" />
 - Power on the RS3 Base Station
 - Connect to the `Reach RS3` Wifi and access the Emlid interface:
 ``` shell
@@ -38,11 +36,11 @@ http://192.168.42.1/ #RS3
 ```
 - Go to `Correction Output` and select LoRa radio, make sure that the frequency is the same as the receivers.
 - Go to `Base Settings` and select `Manual`, set the antenna height and type measured height = 0.15. This correspond to the alumnium extension (0.15m). 
-<img width="1216" height="929" alt="Screenshot from 2025-08-04 11-01-05" src="https://github.com/user-attachments/assets/a1d4087e-b8bf-4445-9b18-a5b0385636b4" />
+<img src="https://github.com/user-attachments/assets/a1d4087e-b8bf-4445-9b18-a5b0385636b4" alt="Base Settings" width="600" />
 
 
 The interface will add 0.134 (distance between the bottom of the antenna and the phase offset center) so the antenna height will be set to 0.284m.
-<img width="597" height="235" alt="image" src="https://github.com/user-attachments/assets/877a70bf-a227-4148-9d65-67d96d3ccd61" />
+<img src="https://github.com/user-attachments/assets/877a70bf-a227-4148-9d65-67d96d3ccd61" alt="Offset Details" width="600" />
 
 - Set the base station coordinates to the one of the Pillar C you will put it on using [those coordinates]:
 ```
@@ -51,7 +49,7 @@ Lat: 46.77944318 N
 Ellipsoidal height: 61.803 m
 ```
 
-<img width="1216" height="929" alt="Screenshot from 2025-08-04 11-01-10" src="https://github.com/user-attachments/assets/14d05d32-f226-42a7-af35-6376808b102a" />
+<img src="https://github.com/user-attachments/assets/14d05d32-f226-42a7-af35-6376808b102a" alt="Base Coordinates" width="600" />
 
 - Power off the Reach Rs3 and the breaker for the USB hub (receivers) inside the Pelican Case. 
 
