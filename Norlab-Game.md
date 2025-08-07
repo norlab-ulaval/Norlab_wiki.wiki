@@ -14,4 +14,4 @@ Want to finish to 0 days until graduation.
 * Unsuccesfull deployment -> +10 days
 * Published an article -> -30 days
 * Article refused -> +50
-
+* HydroQuebec ask you to map their rosbag -> +5 days
