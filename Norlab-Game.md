@@ -15,3 +15,4 @@ Want to finish to 0 days until graduation.
 * Published an article -> -30 days
 * Article refused -> +50
 * HydroQuebec ask you to map their rosbag -> +5 days
+* Get an intern -> Roll the dic (10 and - : -30 days; 11 and +: +30 days)
