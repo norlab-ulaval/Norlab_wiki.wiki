@@ -30,9 +30,7 @@ http://192.168.3.203/ #left
 
 - Plug in the Radio antenna and put the aluminum extension at the bottom of the RS3. This should look like that once assembled. 
 
-![IMG_6260](https://github.com/user-attachments/assets/e2c1911a-0ba4-455c-8691-12b53e9ebef5)
- 
-<img src="https://github.com/user-attachments/assets/a1d4087e-b8bf-4445-9b18-a5b0385636b4" alt="Base Settings" width="600" />
+<img src="https://github.com/user-attachments/assets/830b9e0d-09b3-471c-b2d0-3d80d004f9be" alt="Base Installation" width="600" />
 
 - Power on the RS3 Base Station (holde the button until white light).
 - Connect to the `Reach RS3` Wifi and access the Emlid interface:
