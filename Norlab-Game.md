@@ -9,11 +9,9 @@ Want to finish to 0 days until graduation.
 * Power cycle
 * Philippe is your supervisor -> keep only one card
 * Anymal arrives this week -> no effect
-
 * Supervisor sabatical -> +100 days
-
-Succesfull deployment -> -10 days until graduation
-Unsuccesfull deployment -> +10 days
-Published an article -> -30 days
-Article refused -> +50
+* Succesfull deployment -> -10 days until graduation
+* Unsuccesfull deployment -> +10 days
+* Published an article -> -30 days
+* Article refused -> +50
 
