@@ -39,7 +39,7 @@ http://192.168.3.203/ #left
 ``` shell
 http://192.168.42.1/ #RS3
 ```
-- Go to `Correction Output` and select LoRa radio, make sure that the frequency is the same as the receivers.
+- Go to `Base Output` and select LoRa radio, make sure that the frequency is the same as the receivers.
 - Go to `Base Settings` and select `Manual`, set the antenna height and type measured height = 0.15. This correspond to the alumnium extension (0.15m). 
 
 <img src="https://github.com/user-attachments/assets/a1d4087e-b8bf-4445-9b18-a5b0385636b4" alt="Base Settings" width="600" />
