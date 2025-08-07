@@ -125,6 +125,8 @@
 
 ## [[Norlab's Recipes |Recipes]]
 
+### [[Norlab Game]]
+
 <!--## [[Important deadlines]]-->
 <!--[Tutorial: Networking](Networking)-->
 <!--* [[Development]]-->
