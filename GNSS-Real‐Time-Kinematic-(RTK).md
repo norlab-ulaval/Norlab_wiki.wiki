@@ -1,6 +1,6 @@
 This guide explains how to set up Real-Time Kinematics (RTK) using the Emlid GNSS system on the **Warthog** robot with Emlid M2 receivers.
 
-
+# A. Checking Connections
 ### In the Warthog Pelican Case:
 1. **Turn on** the breaker for the USB hub.
 2. **Ensure the USB cable** is connected between:
@@ -13,7 +13,7 @@ This guide explains how to set up Real-Time Kinematics (RTK) using the Emlid GNS
 <img src="https://github.com/user-attachments/assets/4280b2ed-42cc-43f5-8f48-6eb6b1e1352c" alt="LoRa Setup" width="600" />
 
 
-# Set up the Receivers
+# B. Set up the Receivers
 
 - Connect to the warthog wifi
 - Access to the reicevers' emlid interface: on `Sturdy Steve` there is a bookmark called emlid click on `open all tabs`.
@@ -26,7 +26,7 @@ http://192.168.3.203/ #left
 <img src="https://github.com/user-attachments/assets/5c667964-2104-43c8-ba37-b8c029c630bc" alt="Correction Input Settings" width="600" />
 
 
-# Set up the Base Station
+# C. Set up the Base Station
 
 - Plug in the Radio antenna and put the aluminum extension at the bottom of the RS3. This should look like that once assembled. 
 
@@ -58,11 +58,13 @@ Ellipsoidal height: 61.803 m
 
 - Power off the Reach Rs3 and the breaker for the USB hub (receivers) inside the Pelican Case. 
 
-# RTK Connection
+# D. RTK Connection
 
 - Go outside with Warthog
 - Put the RS3 with the extension on the Pillar C and Power it on.
 PS: You can find a drawing of where is the pillar [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/gnss/Pilier_C.pdf). 
+<img src="https://github.com/user-attachments/assets/54187416-1ccf-4fa4-a09d-60efdd239896" alt="Offset Details" width="500" />
+
 - Power on the USB breaker in the Pelican Case to start the receivers recordings.
 - Connect to one of the emlid receivers and verify that the solution is set to `FIX` and not `NONE`. This means that the LoRa connection is working and the base station is sending corrections to the receivers.
 - Verify that the topics of /emlid are presents:
