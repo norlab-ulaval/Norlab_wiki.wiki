@@ -23,44 +23,9 @@ Placing the right gps at the right place is also important because the code uses
 # Charging the gps
 It's  important to notice that the rs 232 cable does not charge the gps. Hopefully new cable are coming that possibly would allow that. At the moment you have to charge the gps with usb cable.
 
-# Code description
-The two packages used are:
-
-* [gpsx](https://github.com/norlab-ulaval/ros2GPSx/tree/warthog_gps) to read data from the gps
-
-* [norlab_gps_compute](https://github.com/norlab-ulaval/norlab_gps_compute) to compute the data
-
-The gpsx package is composed of gps_node, which is used to read the data from one gps and send a Gpsx message to a topic. Inside gpsx, there is a launch file emlid.launch.py used to launch everything. First of all it read the data and sends it to one topic for each gps. Basicaly it launches gps_node three times and renames it and the topic linked with the name of its gps. The coordinates_converter node subscribes to those topic and convert it to EPSG 2949 for x and y and z to EPSG 2955 (this is a fix since EPSG 2949 have no z and EPSG 2955 is very close to EPSG 2949). Then the coordinates_converter node publishes the value in one topic for each gps.
-
-![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph_position_gps.png)
-
 # Configuration
-To change the configuration of a gps you can connect with the browser or using the Emlid flow app on your phone.
-
-***
-
-Connect to the gps network, the password is "emlidreach"
-
-If you are using the browser, enter the ip address on your browser "http://192.168.42.1/"
-
-If you are using the Emlid flow app just select the gps in the app
-
-***
-
-To get data from a usb connection change position 1 in serial from UART or RS-232 to USB
-If you have some problem with the usb port showing, try changing the base setting to NTRIP local
-
-This is the configuration of the gps when connected to the warthog with RS-232 cable
-![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/setup_reach.png)
-
-***
-# RTK
-RTK has been set up on the three emlid gps on the warthog. The gps previously used on the backpack is used as base for the RTK. The base frequency is 902.0 Mhz. You can follow these tutorial for a detailed guide :
-
-[Base and rover set up](https://docs.emlid.com/reachrs/rtk-quickstart/base-rover-setup/) 
-
-[Setting up base position manually](https://docs.emlid.com/reachrs3/base-setup/setting-up-base-over-known-point/manual/)
-***
+- To use the Emlid receivers in **real-time** a tutorial is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/GNSS-Real%E2%80%90Time-Kinematic-%28RTK%29).
+- To post-process the raw data of the Emlid receivers a tutorial is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Emlid-Data-Postprocessing-%28PPK%29).
 
 # Time synchronization
 
@@ -91,10 +56,4 @@ The base cable that came with the gps only had pin 1, 6 and 7 connected on both 
 
 
 **For more info on how to configure the time synchronization click** [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/PPS)
-
-***
-
-# Work in progress
-A node named pose_compute subscribes to those topic and, using the urdf data in tf_static, it compute the pose and publishes it to warthog_gps. (not working)
-
-![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph_wip.png)
+/github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/rosgraph_wip.png)
