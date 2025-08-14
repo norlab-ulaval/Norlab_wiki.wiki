@@ -25,7 +25,7 @@ It's  important to notice that the rs 232 cable does not charge the gps. Hopeful
 
 # Configuration
 - To use the Emlid receivers in **real-time** a tutorial is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/GNSS-Real%E2%80%90Time-Kinematic-%28RTK%29).
-- To post-process the raw data of the Emlid receivers a tutorial is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Emlid-Data-Postprocessing-%28PPK%29).
+- To **post-process** the raw data of the Emlid receivers a tutorial is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Emlid-Data-Postprocessing-%28PPK%29).
 
 # Time synchronization
 
