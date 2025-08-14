@@ -1,3 +1,20 @@
+# Norlab light control
+
+To regain control of Clearpath's LED panel, see here an in depth analysis,a custom arduino nano/stm32 PCB was produced. See bellow detailed schematics of the PCB and follow this link to edit the file. On the PCB three different structures are implemented through the following integrated circuits:
+
+- PCA 9615 to insure proper differential to single i^2C
+- MCP 2515 and TJA 1050 for can bus communication to monitor the batteries state of charge(soc) and general state
+- FTDI FT232RL USB to UART conversion to be able to initiate serial communication without having to reset the micro controller
+
+
+
+
+
+
+# Prototype
+
+**This is the primitive version of the PCB**
+
 The box on the image bellow contains the following components:
 - [Arduino Uno](https://www.digikey.ca/en/products/detail/arduino/A000073/3476357?gclsrc=aw.ds&gad_source=1&gad_campaignid=20282404290&gclid=CjwKCAjwmenCBhA4EiwAtVjzmvHRqOVuEDY7C_IWY5mMr7xXWXpXWVkdA8sKjMyyFLMGODoBQC546xoCdVYQAvD_BwE)
 - [Arduino canbus hat](https://www.digikey.ca/en/products/detail/seeed-technology-co-ltd/103030215/7650467?gclsrc=aw.ds&gad_source=1&gad_campaignid=20282404290&gclid=CjwKCAjwmenCBhA4EiwAtVjzmvBJRNFXKthv78cr6xuHbQK_Oj8M_6lKFLHTgBiEvT-Ue_tuudsyCBoCKQUQAvD_BwE)
