@@ -149,6 +149,8 @@ Explanations on the ReachRS+ wiring and RS232 connectivity is available [here](h
 To use the Emlid receivers in **real-time** a tutorial is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/GNSS-Real%E2%80%90Time-Kinematic-%28RTK%29).
 To **post-process** the raw data of the Emlid receivers a tutorial is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Emlid-Data-Postprocessing-%28PPK%29).
 
+> Curious about understanding GNSS check this nice [presentation](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/gnss/GPS_Presentation.pdf).
+
 <img src="https://github.com/user-attachments/assets/dac48b9c-6185-421c-b9c6-eaf1225ee042" alt="Warthog GPS" width="600" />
 
 
