@@ -38,6 +38,10 @@ Once you are connected to the Wifi, you can either connect through SSH or by usi
 
 The backpack is still on ROS1 Melodic. The whole workspace is on GitHub in [this repository](https://github.com/norlab-ulaval/backpack_workspace).
 
+# GPS Protocol
+
+A protocol on how to use the GPS with the backpack is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Deployment-of--the-backpack-GPS).
+
 # Collecting data
 
 If you wish to use the backpack to collect any modalities that are installed on it, you can directly use the two push buttons on the control panel:
