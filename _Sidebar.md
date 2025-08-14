@@ -27,7 +27,7 @@
 * [[Time Synchronization (NTP)]]
 * [[Time Synchronization (PTP)]]
 * [[Atlans-C INS]]
-* [[How to use a CB Radio when going in the forest]]
+* [[CB Radio Protocol]]
 * [[IP forwarding]]
 
 
