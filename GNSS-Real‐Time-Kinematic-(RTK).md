@@ -75,3 +75,12 @@ You should see `/front`, `/left` and `/right` topics each including `/fix`, `hea
 The `fix` is a [NavSatFix](https://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/NavSatFix.html) message type containing the Latitude, Longitude and height coordinates of the receiver.
 The `nmea_sentence` is [Sentence](https://docs.ros.org/en/noetic/api/nmea_msgs/html/msg/Sentence.html) message type containing the sentence according to the NMEA standard (mainly of type GGA) more info [here](https://w3.cs.jmu.edu/bernstdh/web/common/help/nmea-sentences.php).
 - Now can you start with you experiment ✨
+
+
+# E. Save data
+
+Power cycle the Emlid base receiver next to the Warthog. It automatically connects to the Warthog's wifi.
+Then, call this script:
+```bash
+download_emlid_logs.sh
+```
