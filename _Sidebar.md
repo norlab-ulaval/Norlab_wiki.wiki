@@ -15,22 +15,26 @@
 * [[SSH Config]]
 
 ## Protocols
-
+### Teach and Repeat
 * [[Warthog Teach and Repeat (ROS1)]]
 * [[Warthog Teach and Repeat (ROS2)]]
+### Time Synchronization
 * [[Time Synchronization (NTP)]]
 * [[Time Synchronization (PTP)]]
+### Robotic Total Stations
 * [[Deployment of Robotic Total Stations (RTS)]]
+### GNSS
 * [[GNSS Real‐Time Kinematic (RTK)]]
-* [Deployment of the backpack GPS](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Deployment-of--the-backpack-GPS)
-* [[Warthog Emlid GPS]]
-* [[Atlans-C INS]]
-* [[How to use a CB Radio when going in the forest]]
-* [[IP forwarding]]
 * [[Emlid Data Postprocessing (PPK)]]
+* [Deployment of the backpack GPS](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Deployment-of--the-backpack-GPS)
+### Zenoh
 * [[Zenoh Installation]]
 * [[Zenoh Robot Setup]]
 * [[Zenoh‐DDS bridge]]
+### Others
+* [[Atlans-C INS]]
+* [[How to use a CB Radio when going in the forest]]
+* [[IP forwarding]]
 
 
 ## Templates
