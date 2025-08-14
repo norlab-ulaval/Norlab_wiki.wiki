@@ -139,6 +139,16 @@ There are two cameras installed on the Warthog.
 
 > Note: The old camera, still available, was a Dalsa Genie Nanon C1920 ([Link](https://www.teledynedalsa.com/en/products/imaging/cameras/genie-nano-1gige/))
 
+## GNSS
+
+There are 6 Emlid Receivers installed on the Warthog. 
+- The smaller `front`, `left` and `right` are [Dual-band antenna](https://store.emlid.com/products/multi-band-gnss-antenna?variant=47253682487601) equipped with 3[Emlid M2 receivers](https://store.emlid.com/products/reachm2?variant=47253684519217#) inside the Pelican Case.
+- The bigger `front`, `left` and `right` are [Emlid ReachRS+](https://e38surveysolutions.com/products/emlid-reach-rs-plus?srsltid=AfmBOoq-1Zq1v-VdCA2IBuY3bR5kh8Ipo5thtjfaF7Jxzhs9zoVEKlJ4) (Single-band) (not sold anymore).
+
+<img src="https://github.com/user-attachments/assets/dac48b9c-6185-421c-b9c6-eaf1225ee042" alt="Warthog GPS" width="600" />
+
+Explanations on the GNSS ReachRS+ wiring and RS232 connectivity is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Warthog-Emlid-gps).
+
 # Teach and Repeat
 
 A tutorial on how to perform a basic teach-and-repeat session with the Warthog can be found [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tutorial:-Warthog-Teach-and-Repeat).
