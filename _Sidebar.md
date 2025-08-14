@@ -21,7 +21,6 @@
 * [[Deployment of Robotic Total Stations (RTS)]]
 * [[GNSS Real‐Time Kinematic (RTK)]]
 * [[Emlid Data Postprocessing (PPK)]]
-* [Deployment of the backpack GPS](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Deployment-of--the-backpack-GPS)
 * [[Zenoh Installation]]
 * [[Zenoh Robot Setup]]
 * [[Zenoh‐DDS bridge]]
