@@ -2,13 +2,13 @@
 
 To regain control of Clearpath's LED panel, see here an in depth analysis,a custom arduino nano/stm32 PCB was produced. See bellow detailed schematics of the PCB and follow this link to edit the file. On the PCB three different structures are implemented through the following integrated circuits:
 
-- PCA 9615 to insure proper differential to single i2C
+- PCA 9615 to enable differential to single i2C conversion
 - MCP 2515 and TJA 1050 for can bus communication to monitor the batteries state of charge(soc) and general state
 - FTDI FT232RL USB to UART conversion to be able to initiate serial communication without having to reset the micro controller
 
+<img width="1046" height="734" alt="Norlab_mcu" src="https://github.com/user-attachments/assets/74fbb97d-caab-4403-b329-a15c917ea24c" />
 
-
-
+**Note that the current pcb in the warthog is the v1.0 and the necessary modification were made on v2.0**
 
 
 # Prototype
