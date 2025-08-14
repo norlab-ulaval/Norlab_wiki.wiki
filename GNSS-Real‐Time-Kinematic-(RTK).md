@@ -33,7 +33,7 @@ http://192.168.3.203/ #left
 <img src="https://github.com/user-attachments/assets/830b9e0d-09b3-471c-b2d0-3d80d004f9be" alt="Base Installation" width="600" />
 
 - Power on the RS3 Base Station (holde the button until white light).
-- Connect to the `Reach RS3` Wifi and access the Emlid interface:
+- Connect to the `Reach RS3` Wifi (password: `emlidreach`) and access the Emlid interface:
 ``` shell
 http://192.168.42.1/ #RS3
 ```
