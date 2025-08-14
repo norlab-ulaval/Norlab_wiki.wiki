@@ -16,16 +16,8 @@ Here is a picture of the COM ports position, for more info on the warthog comput
 
 **IMPORTANT** you will see that if you plug and unplug the cable, nothing will change in the dev/ directory. It's normal, the COM ports are always linked to the same tty wich is always there, it also means that no udev rules are needed.
 
-Placing the right gps at the right place is also important because the code uses the position relative to each gps to compute the pose later. Below is a plan showing where to put the gps.
-
-![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/plan_gps_with_pos.png)
-
 # Charging the gps
 It's  important to notice that the rs 232 cable does not charge the gps. Hopefully new cable are coming that possibly would allow that. At the moment you have to charge the gps with usb cable.
-
-# Configuration
-- To use the Emlid receivers in **real-time** a tutorial is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/GNSS-Real%E2%80%90Time-Kinematic-%28RTK%29).
-- To **post-process** the raw data of the Emlid receivers a tutorial is available [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Emlid-Data-Postprocessing-%28PPK%29).
 
 # Time synchronization
 
