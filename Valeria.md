@@ -40,7 +40,7 @@ Read [Résumé des caractéristiques du stockage Lustre et Objet (s3) de VALERIA
 
 Clone [willGuimont/docker-globus](https://github.com/willGuimont/docker-globus) and follow the instructions to run Globus in a Docker container, be sure to modify the volume to point to what you want to transfer.
 
-Go to [Mes outils](https://valeria.science/portail/mes-outils), and start the Globus web client. You can then follow Valeria's documentation: [Procédure pour transférer vos fichiers avec Globus](https://doc.s3.valeria.science/fr/globus/transfert-donnees.html).
+Go to [Mes outils](https://valeria.science/portail/mes-outils), and start the Globus web client. You can then follow Valeria's documentation: [Procédure pour transférer vos fichiers avec Globus](https://docs.valeria.science/fr/globus.html).
 
 Store datasets in `projects/ul-val-prj-def-phgig4/`.
 
