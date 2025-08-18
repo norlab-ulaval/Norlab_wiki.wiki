@@ -6,6 +6,8 @@ Ressources:
 
 When you need exclusive access to these ressources, you can reserve them for a predetermined time slot by asking `info@valeria.science`.
 
+For wandb.ai, be sure to add `module load httpproxy` to your script!
+
 ## Useful links
 
 [Home page](https://valeria.science/accueil)
