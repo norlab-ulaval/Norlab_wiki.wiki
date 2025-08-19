@@ -131,6 +131,3 @@
 <!--* [[Tutorial: Warthog Memory Management]]-->
 <!--* [[Using rosboard]]-->
 <!--* [[ROS Cheatsheet]]-->
-
-## Article advice
-* [[Article revision (IEEE)]]
