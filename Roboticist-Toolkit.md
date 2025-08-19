@@ -21,9 +21,6 @@ Tutorial link: [Ros2 tutorial](https://docs.ros.org/en/humble/Tutorials.html)
 
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/b3cbd54e-3499-4251-a677-8779e6c5ef65" />
 
-### Mathematics 
-The mathematic that are used by everybody in the lab are presented in François' class [percep3d](https://www.ulaval.ca/etudes/cours/glo-7007-perception-3d-pour-vehicules-autonomes). The class is only given in the summer (May to June). However, the github containing all the exercises and classes are in the following [github](https://github.com/norlab-ulaval/percep3d_students). The idea is, if you want to do François' class not at spring, you clone the repo, do all the exercise locally and then, when the class start you can just upload what you did earlier in the year. To have feedback, you can ask Nicolas Samson, William Dubois, or [Olivier Gamache](https://norlab.ulaval.ca/people/o_gamache/).
-
 ### Python 
 Python is the programming language used to develop:
 
@@ -57,4 +54,5 @@ Screen is a terminal multiplexer. We use it to start all the different ROS 2 nod
 
 Here is a tutorial for screen : [Screen terminal](https://www.hostinger.com/tutorials/how-to-install-and-use-linux-screen#:~:text=Linux%20Screen%20is%20a%20command,continue%20where%20they%20left%20off.)
 
-
+### Mathematics 
+The mathematic that are used by everybody in the lab are presented in François' class [percep3d](https://www.ulaval.ca/etudes/cours/glo-7007-perception-3d-pour-vehicules-autonomes). The class is only given in the summer (May to June). However, the github containing all the exercises and classes are in the following [github](https://github.com/norlab-ulaval/percep3d_students). The idea is, if you want to do François' class not at spring, you clone the repo, do all the exercise locally and then, when the class start you can just upload what you did earlier in the year. To have feedback, you can ask Nicolas Samson, William Dubois, or [Olivier Gamache](https://norlab.ulaval.ca/people/o_gamache/).
