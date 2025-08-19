@@ -1,1 +1,3 @@
-[Home](https://github.com/norlab-ulaval/Norlab_wiki/wiki) | [Norlab's Website](https://norlab.ulaval.ca/)
+[Home](https://github.com/norlab-ulaval/Norlab_wiki/wiki) | [Website](https://norlab.ulaval.ca/) | [Facebook](https://www.facebook.com/norlab.ulaval/) | [Youtube](https://www.youtube.com/norlab) | [LinkedIn](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ca.linkedin.com/company/norlab&ved=2ahUKEwiZhrqkypePAxX64MkDHadEGMkQFnoECBYQAQ&usg=AOvVaw2BtDpou3M_KRbrAn4e2UDN) | [Contact Us](https://norlab.ulaval.ca/people/)
+
+<img style="float: right;" src="https://github.com/user-attachments/assets/623d7d17-8601-45a4-9c6b-a9f74be4bc8b" width=300px />
