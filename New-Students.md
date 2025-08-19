@@ -19,7 +19,8 @@ Here are the first things you need to know to start your Master / PhD on the rig
 
 ***
 
-## Scholarships
+<details>
+  <summary>Scholarships</summary>
 
 * It’s important to apply to all possible scholarships (NSERC, FR-QNT). First, it gives you money. Second, it might free up some budgets for other activities (conferences, field trips, equipment). But importantly, it helps build your academic resumé. Future scholarships depend on previous ones. Even when you apply to a professor position, we look to see if you have won any scholarships during your undergrads. Why? Because it’s the closest thing to writing a grant. And it shows your willingness to write, to sell yourself, and demonstrates your excellency.
 * We have a number of examples of applications from previous students. You can find them [here](https://drive.google.com/drive/folders/1w5UBDKLxsHYPUfcCfwgYQVSNDs5AlAJz?usp=sharing).
@@ -27,10 +28,11 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * **For master : 4 paragraphs context/problematic, one objective, methodology, impact (2-3 sentences). At least 6 references, ideally 10. NO BLANK SPACE. No need to write the title, nor to use page numbers. References DO NOT count on the 1 page limit.**
 * **For PhD : at least 3 objectives, to target 3 papers essentially.**
 * You can refer to the [Tips for Grants page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tips-for-Grants) for some details about each important shcolarships.
-
+</details>
 
 ***
-## Reading Papers
+<details>
+  <summary>Reading Papers</summary>
 
 * There will be a lot more reading than implementation at the beginning of your research, which we are not used to as bachelor students. See [this PDF](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf) for some tips on reading papers.
 * Our conferences:
@@ -49,10 +51,11 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * If you want to sift through all the daily new arxiv submissions, check [here](http://www.arxiv-sanity.com/)
 * Take the time to read papers that are sometimes a little bit outside of your area of research. It’s good to have some broadness, and you never know when a paper might be useful to you. It might be 10 years down the line that you find the use for an idea you read in a paper!
 * Get involved in reading groups.
+</details>
 
 ***
-
-## Experimentations
+<details>
+  <summary>Experimentations</summary>
 
 * **You might want to consider to Fail Fast.** Don’t stick to an idea if it will not produce results. Of course, you also need to be persistent. Find a happy trade-off between the two. Also graduate studies is like a safe-space where you are allowed to fail, without hard consequences (most of the time).
 * **Always save your intermediary results in an easily-readable format (CSV or others).** For instance, if you do tree diameter estimation, save the estimation for all trees in a single file. Then write a script that will extract the statistics from that file. That’s instead of having a giant script that takes the raw input data, performs data processing, sends it to the neural net/geometric approach, computes statistics, and produces a graph. The reason is that later on, for a journal paper extension for instance, someone else might need the raw results to plot better results.
@@ -64,10 +67,12 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * **If you do deep learning on images, always check your training pipeline for bottlenecks on disk, CPU and GPU usage.** You can do this with top (or htop) and nvidia-smi -lms 500 . Your GPU must be close to 100% usage during train. If not, you have a problem. First, make sure you have the SIMD version of Pillow installed. These can increase by 400% the throughput of CPU image processing (which could solve the CPU bottleneck). Also remember that Linux does file caching in RAM. So if your dataset size on disk is smaller than like 30% of your RAM size, the linux file system will silently cache it in RAM entirely, bypassing the disk.
 * **In deep learning, nights have been invented to train or search for hyperparameters.** Think about having a generic script to run such trainings, for instance with a list of hyperparameters. In the morning, you can start your day by sifting through results. An unused GPU is a useless GPU.
 * **Six month of working on tweaking algorithms might save you three boring weeks of collecting and labelling data.** Think about it :wink:
+</details>
 
 ***
 
-## Writing
+<details>
+  <summary>Writings</summary>
 
 * A complete lifecycle of an idea is: Workshop paper → conference paper → journal paper.
 * Not all ideas will do the complete cycle. If the idea + experimentations are mature, we go straight to a conference paper. FSR is nice as it translates to an invitation to a journal, if the paper is good.
@@ -99,10 +104,12 @@ We use the package for abreviations  `\usepackage{acronym}`
 * Workshop papers can be good for exposure (you can have more people in a workshop track than a paper track) and to bounce ideas. And to force you in writing something, that will eventually become a conference paper.
 * Figures are very important. Well-polished figures will help your paper get accepted. For some guidelines regarding figures, see [this cheatsheet](https://drive.google.com/file/d/1mteAT-clCJ7PDZbpQKn5FWdzQj7A98MW/view?usp=sharing).
 * Here is [a list of IROS keywords](https://gist.github.com/IamPhytan/4ff937ed2d705ae7b575138348071258), in order to think about it before submitting your paper
+</details>
 
 ***
 
-## Oral presentations
+<details>
+  <summary>Oral Presentations</summary>
 
 * A visually-pleasing presentation wins. It’s sad, but the container matters as much as the content. This is why we have marketing departments in businesses. A product won’t sell by itself. Your research IS a product.
 * Use our [Lab Logo](https://github.com/norlab-ulaval/visualIdentity). The university logo.
@@ -118,10 +125,11 @@ We use the package for abreviations  `\usepackage{acronym}`
 * Equations are nearly impossible to digest in a talk. Make sure you leave enough time to explain every term/variable in it.  With that rule in place, you will realize you won’t have enough time to explain more than a handful (one?) equation. That is why we have papers: to store and explain equations.
 * Practice many times. 10 times. Over a few days. Take notes on what are the key sentences you like. 
 * Do a practice talk in front of our group. People will get exposed to your project, and you will get invaluable feedback.
+</details>
 
 ***
-
-## Administration
+<details>
+  <summary>Administration</summary>
 
 * **Purchases.** The purchasing process at Laval U. is **HEAVILY regulated**, and is CONSTANTLY CHANGING. <u>Before making purchases, always consult with your supervisor.</u> Purchases of equipment MUST be done with a purchase order (*bon de commande*) or a virtual credit card number ISSUED by the university. Failure to respect these rules might mean you do not get reimbursed, or that our lab keeps accumulating negative karma. The sub-200$ rule has been abolished. 
-
+</details>
