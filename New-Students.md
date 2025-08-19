@@ -17,8 +17,6 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * There is also this page to read: https://norlab.ulaval.ca/research/new-students/
 * Check this [[Roboticist Toolkit]] page for informations on softwares and tools that you will master during your years in the lab.
 
-***
-
 <details>
   <summary><h2>Scholarships<h2></summary>
 
@@ -30,7 +28,6 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * You can refer to the [Tips for Grants page](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Tips-for-Grants) for some details about each important shcolarships.
 </details>
 
-***
 <details>
   <summary><h2>Reading Papers<h2></summary>
 
@@ -53,7 +50,6 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * Get involved in reading groups.
 </details>
 
-***
 <details>
   <summary><h2>Experimentations<h2></summary>
 
@@ -68,8 +64,6 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * **In deep learning, nights have been invented to train or search for hyperparameters.** Think about having a generic script to run such trainings, for instance with a list of hyperparameters. In the morning, you can start your day by sifting through results. An unused GPU is a useless GPU.
 * **Six month of working on tweaking algorithms might save you three boring weeks of collecting and labelling data.** Think about it :wink:
 </details>
-
-***
 
 <details>
   <summary><h2>Writings<h2></summary>
@@ -106,8 +100,6 @@ We use the package for abreviations  `\usepackage{acronym}`
 * Here is [a list of IROS keywords](https://gist.github.com/IamPhytan/4ff937ed2d705ae7b575138348071258), in order to think about it before submitting your paper
 </details>
 
-***
-
 <details>
   <summary><h2>Oral Presentations<h2></summary>
 
@@ -127,7 +119,6 @@ We use the package for abreviations  `\usepackage{acronym}`
 * Do a practice talk in front of our group. People will get exposed to your project, and you will get invaluable feedback.
 </details>
 
-***
 <details>
   <summary><h2>Administration<h2></summary>
 
