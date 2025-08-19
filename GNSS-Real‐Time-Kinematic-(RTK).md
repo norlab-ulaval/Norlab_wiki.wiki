@@ -72,7 +72,25 @@ PS: You can find a drawing of where is the pillar [here](https://github.com/norl
 ros2 topic list | grep /emlid
 ```
 You should see `/front`, `/left` and `/right` topics each including `/fix`, `heading`, `nmea_sentence` topics.
-The `fix` is a [NavSatFix](https://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/NavSatFix.html) message type containing the Latitude, Longitude and height coordinates of the receiver.
+The `fix` is a [NavSatFix](https://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/NavSatFix.html) message type containing the Latitude, Longitude and height coordinates of the receiver
+Using `ros2 topic list | grep /emlid` should see something like this:
+``` shell
+  /emlid/left/nmea_sentence
+  /emlid/left/fix
+  /emlid/left/heading
+  /emlid/left/time_reference
+  /emlid/left/vel
+  /emlid/front/nmea_sentence
+  /emlid/front/fix
+  /emlid/front/heading
+  /emlid/front/time_reference
+  /emlid/front/vel
+  /emlid/right/nmea_sentence
+  /emlid/right/fix
+  /emlid/right/heading
+  /emlid/right/time_reference
+  /emlid/right/vel
+```
 The `nmea_sentence` is [Sentence](https://docs.ros.org/en/noetic/api/nmea_msgs/html/msg/Sentence.html) message type containing the sentence according to the NMEA standard (mainly of type GGA) more info [here](https://w3.cs.jmu.edu/bernstdh/web/common/help/nmea-sentences.php).
 - Now can you start with you experiment ✨
 
