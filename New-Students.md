@@ -125,11 +125,3 @@ We use the package for abreviations  `\usepackage{acronym}`
 
 * **Purchases.** The purchasing process at Laval U. is **HEAVILY regulated**, and is CONSTANTLY CHANGING. <u>Before making purchases, always consult with your supervisor.</u> Purchases of equipment MUST be done with a purchase order (*bon de commande*) or a virtual credit card number ISSUED by the university. Failure to respect these rules might mean you do not get reimbursed, or that our lab keeps accumulating negative karma. The sub-200$ rule has been abolished. 
 
-
-
-## The different tools to learn
-
-The page [Roboticist-usefull-tools](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Roboticist-usefull-tools) contains a brief summary of the different tools used in the lab, with tutorials to learn them. This page is new, so the tutorial may not always be the most up-to-date. Do not hesitate to change them if they cannot help you. 
-
-
-
