@@ -106,9 +106,9 @@
 * [[LaTeX]]
 * [[Tikz]]
 * [[Raspberry Pi]]
-* [[Troubleshooting Foxglove Studio]]
-* [[How to connect to remote a remote Windows Desktop on campus (Ubuntu)]]
+* [[Troubleshooting Robot URDF (Foxglove Studio)]]
 * [[Onshape to URDF]]
+* [[How to connect to remote a remote Windows Desktop on campus (Ubuntu)]]
 
 ## Nas & Server Information 
 
