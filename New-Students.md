@@ -1,10 +1,6 @@
 # Welcome to the Norlab! 
 Here are the first things you need to know to start your Master / PhD on the right foot.
 
-* **The most up to date version of this page is [here](https://docs.google.com/document/d/1fk0P_4wIKaP1giUD0rtbpCtxzj3YYm797RQKklQjpuk/edit?usp=sharing).**
-* There is also this page to read: https://norlab.ulaval.ca/research/new-students/
-* Last but not least, check the excelent MIT's course [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)
-
 ## General advice
 
 * Be physically present in the lab during business hours. Unless you have a course.
@@ -16,15 +12,12 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * All code should be saved in our github.
 * We use SLACK extensively. It’s good to interact on it, be logged on as much as possible. Plus INTERACT a lot with reactions! A thumb up 👍, a smile or laugh 🤣 or whatever whatever emoji you like. It keeps it lively!
 * You will be asked to lend a hand for experiments. In return, you will get help later in your studies. And it’s good for team building.
-* You will need a Compute Canada account. The link to set it up is the following: [here](https://www.computecanada.ca/research-portal/account-management/apply-for-an-account/) . I need to be your sponsor, and for this you need to know my (Philippe) CCI: wjf-342 .
+* If you feel you are lacking some computer science skills, check [this MIT site](https://missing.csail.mit.edu/) for a quick overview of things like shell scripting, data wrangling, code versioning, editors etc.
 * Consider seriously registering to the robotics-worldwide mailing list. There are often lots of interesting opportunities (datasets, code, jobs, internships, conferences, etc)
-* To quote the movie Idiocracy: “You like money? I like money too!”. Everyone loves money. Our University gives financial incentives when you complete certain milestones in time. The information is available here:
-   * https://www.ift.ulaval.ca/fileadmin/ift/documents/PDF/Doctorat/Bourses-re%CC%81ussite-FESP-2018-2019-FSG.pdf
-   * https://www.fsg.ulaval.ca/fileadmin/fsg/documents/PDF/Procedure-bourse-FESP-Capsule.pdf
-
+* There is also this page to read: https://norlab.ulaval.ca/research/new-students/
+* Check this [[Roboticist Toolkit]] page for informations on softwares and tools that you will master during your years in the lab.
 
 ***
-
 
 ## Scholarships
 
@@ -39,7 +32,7 @@ Here are the first things you need to know to start your Master / PhD on the rig
 ***
 ## Reading Papers
 
-* There will be a lot more reading than implementation at the beginning of your research, which we are not used to as bachelor students. See [this PDF](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf) for some tips on reading papers (thanks William!)
+* There will be a lot more reading than implementation at the beginning of your research, which we are not used to as bachelor students. See [this PDF](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf) for some tips on reading papers.
 * Our conferences:
    * **Robotics:** RSS, ICRA, IROS, FSR, CRV
    * **Computer vision:** CVPR, ICCV, ECCV, BMVC, CRV
@@ -49,8 +42,9 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * You are only as good and knowledgeable as the number of papers you read. The more the better. Get in the habit of reading 1-3 papers per week as a background activity. During paper writing you might need to read a lot more, but quickly. Or when you are investigating an area.
 * Keep track of all your readings via Mendeley (https://www.mendeley.com/).
 * Create tables to synthesize the papers you have read that are going to be part of your Previous Work section of a paper/thesis. An example of a table is like this:
-![](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/New_Students/images/table_articles.png)
-The selection of columns will be a challenge, but it’s part of the thinking process. Once you have a table like this, it’s easier to cluster prior work. Each cluster of work then becomes its own paragraph or sub-section in the Previous Work section. I encourage you to use Google Sheets for those tables, so I can easily peruse them.
+<img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/New_Students/images/table_articles.png" alt="Table articles" width="600" />
+
+*The selection of columns will be a challenge, but it’s part of the thinking process. Once you have a table like this, it’s easier to cluster prior work. Each cluster of work then becomes its own paragraph or sub-section in the Previous Work section. I encourage you to use Google Sheets for those tables, so I can easily peruse them.
 * Set up the proper google scholar alerts on the topic you are investigating. The alerts might serve as a way to ensure your weekly minimum reading.
 * If you want to sift through all the daily new arxiv submissions, check [here](http://www.arxiv-sanity.com/)
 * Take the time to read papers that are sometimes a little bit outside of your area of research. It’s good to have some broadness, and you never know when a paper might be useful to you. It might be 10 years down the line that you find the use for an idea you read in a paper!
@@ -103,8 +97,7 @@ We use the package for abreviations  `\usepackage{acronym}`
 * For your thesis’ list of figures/tables, make sure you create both long and short captions in latex: `\caption[Short version for LoF]{Long version to appear next to the figure}`
 * Journal papers get frequently 4 times the number of citations than their conference versions. They are worth it.
 * Workshop papers can be good for exposure (you can have more people in a workshop track than a paper track) and to bounce ideas. And to force you in writing something, that will eventually become a conference paper.
-* Figures are very important. Well-polished figures will help your paper get accepted. For some guidelines regarding figures, see [this cheatsheet](https://drive.google.com/file/d/1mteAT-clCJ7PDZbpQKn5FWdzQj7A98MW/view?usp=sharing)
-(Thanks Johann Laconte).
+* Figures are very important. Well-polished figures will help your paper get accepted. For some guidelines regarding figures, see [this cheatsheet](https://drive.google.com/file/d/1mteAT-clCJ7PDZbpQKn5FWdzQj7A98MW/view?usp=sharing).
 * Here is [a list of IROS keywords](https://gist.github.com/IamPhytan/4ff937ed2d705ae7b575138348071258), in order to think about it before submitting your paper
 
 ***
