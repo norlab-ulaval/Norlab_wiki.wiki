@@ -20,7 +20,7 @@ Here are the first things you need to know to start your Master / PhD on the rig
 ***
 
 <details>
-  <summary>Scholarships</summary>
+  <summary><h2>Scholarships<h2></summary>
 
 * It’s important to apply to all possible scholarships (NSERC, FR-QNT). First, it gives you money. Second, it might free up some budgets for other activities (conferences, field trips, equipment). But importantly, it helps build your academic resumé. Future scholarships depend on previous ones. Even when you apply to a professor position, we look to see if you have won any scholarships during your undergrads. Why? Because it’s the closest thing to writing a grant. And it shows your willingness to write, to sell yourself, and demonstrates your excellency.
 * We have a number of examples of applications from previous students. You can find them [here](https://drive.google.com/drive/folders/1w5UBDKLxsHYPUfcCfwgYQVSNDs5AlAJz?usp=sharing).
@@ -32,7 +32,7 @@ Here are the first things you need to know to start your Master / PhD on the rig
 
 ***
 <details>
-  <summary>Reading Papers</summary>
+  <summary><h2>Reading Papers<h2></summary>
 
 * There will be a lot more reading than implementation at the beginning of your research, which we are not used to as bachelor students. See [this PDF](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf) for some tips on reading papers.
 * Our conferences:
@@ -55,7 +55,7 @@ Here are the first things you need to know to start your Master / PhD on the rig
 
 ***
 <details>
-  <summary>Experimentations</summary>
+  <summary><h2>Experimentations<h2></summary>
 
 * **You might want to consider to Fail Fast.** Don’t stick to an idea if it will not produce results. Of course, you also need to be persistent. Find a happy trade-off between the two. Also graduate studies is like a safe-space where you are allowed to fail, without hard consequences (most of the time).
 * **Always save your intermediary results in an easily-readable format (CSV or others).** For instance, if you do tree diameter estimation, save the estimation for all trees in a single file. Then write a script that will extract the statistics from that file. That’s instead of having a giant script that takes the raw input data, performs data processing, sends it to the neural net/geometric approach, computes statistics, and produces a graph. The reason is that later on, for a journal paper extension for instance, someone else might need the raw results to plot better results.
@@ -72,7 +72,7 @@ Here are the first things you need to know to start your Master / PhD on the rig
 ***
 
 <details>
-  <summary>Writings</summary>
+  <summary><h2>Writings<h2></summary>
 
 * A complete lifecycle of an idea is: Workshop paper → conference paper → journal paper.
 * Not all ideas will do the complete cycle. If the idea + experimentations are mature, we go straight to a conference paper. FSR is nice as it translates to an invitation to a journal, if the paper is good.
@@ -109,7 +109,7 @@ We use the package for abreviations  `\usepackage{acronym}`
 ***
 
 <details>
-  <summary>Oral Presentations</summary>
+  <summary><h2>Oral Presentations<h2></summary>
 
 * A visually-pleasing presentation wins. It’s sad, but the container matters as much as the content. This is why we have marketing departments in businesses. A product won’t sell by itself. Your research IS a product.
 * Use our [Lab Logo](https://github.com/norlab-ulaval/visualIdentity). The university logo.
@@ -129,7 +129,7 @@ We use the package for abreviations  `\usepackage{acronym}`
 
 ***
 <details>
-  <summary>Administration</summary>
+  <summary><h2>Administration<h2></summary>
 
 * **Purchases.** The purchasing process at Laval U. is **HEAVILY regulated**, and is CONSTANTLY CHANGING. <u>Before making purchases, always consult with your supervisor.</u> Purchases of equipment MUST be done with a purchase order (*bon de commande*) or a virtual credit card number ISSUED by the university. Failure to respect these rules might mean you do not get reimbursed, or that our lab keeps accumulating negative karma. The sub-200$ rule has been abolished. 
 </details>
