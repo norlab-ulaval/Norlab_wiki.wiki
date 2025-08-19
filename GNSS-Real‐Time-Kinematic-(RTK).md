@@ -67,13 +67,11 @@ PS: You can find a drawing of where is the pillar [here](https://github.com/norl
 
 - Power on the USB breaker in the Pelican Case to start the receivers recordings.
 - Connect to one of the emlid receivers and verify that the solution is set to `FIX` and not `NONE`. This means that the LoRa connection is working and the base station is sending corrections to the receivers.
-- Verify that the topics of /emlid are presents:
-```
-ros2 topic list | grep /emlid
-```
-You should see `/front`, `/left` and `/right` topics each including `/fix`, `heading`, `nmea_sentence` topics.
+- Then start recording your bag containing the `/emlid` topics.
+
+The `/emlid` topics includes the `/front`, `/left` and `/right` topics each including `/fix`, `heading`, `nmea_sentence` topics.
 The `fix` is a [NavSatFix](https://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/NavSatFix.html) message type containing the Latitude, Longitude and height coordinates of the receiver
-Using `ros2 topic list | grep /emlid` should see something like this:
+Using `ros2 topic list | grep /emlid` you should see something like this:
 ``` shell
   /emlid/left/nmea_sentence
   /emlid/left/fix
