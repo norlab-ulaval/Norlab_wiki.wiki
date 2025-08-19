@@ -2,7 +2,7 @@
 
 ## [[New Students]]
 
-## Norlab's Robots
+## Robots
 
 * [[Warthog]]
 * [[Common problems Warthog]]
