@@ -11,7 +11,7 @@ To launch things in the robot, we use commands in a terminal. This tutorial will
 
 Ros 2 is a middleware that is used to build the architecture of the robots. It is used to launch and coordinates the codes that are responsible for the different part of autonomous navigation. It is used to : 
 
-1. Launch the sensor  
+1. Launch the sensors  
 2. Launch the mapping/localization pipeline
 3. Launch the controller
 4. Launch the teach and repeat pipeline
@@ -22,7 +22,7 @@ Tutorial link: [Ros2 tutorial](https://docs.ros.org/en/humble/Tutorials.html)
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/b3cbd54e-3499-4251-a677-8779e6c5ef65" />
 
 ### Mathematics 
-The mathematic that are used by everybody in the lab are presented in François' class [percep3d](https://www.ulaval.ca/etudes/cours/glo-7007-perception-3d-pour-vehicules-autonomes). The class is only given in the summer (May to June). However, the github containing all the exercises and classes are in the following [github](https://github.com/norlab-ulaval/percep3d_students). The idea is, if you want to do François' class not at spring, you clone the repo, do all the exercise locally and then, when the class start you can just upload what you did earlier in the year. To have feedback, you can ask Nicolas Samson, William Dubois, or Olivier Gamache.
+The mathematic that are used by everybody in the lab are presented in François' class [percep3d](https://www.ulaval.ca/etudes/cours/glo-7007-perception-3d-pour-vehicules-autonomes). The class is only given in the summer (May to June). However, the github containing all the exercises and classes are in the following [github](https://github.com/norlab-ulaval/percep3d_students). The idea is, if you want to do François' class not at spring, you clone the repo, do all the exercise locally and then, when the class start you can just upload what you did earlier in the year. To have feedback, you can ask Nicolas Samson, William Dubois, or [Olivier Gamache](https://norlab.ulaval.ca/people/o_gamache/).
 
 ### Python 
 Python is the programming language used to develop:
@@ -41,15 +41,16 @@ Pyenv is very useful to manage the Python version installed on your computer. It
 GitHub is used to deal with code versioning and development. GitHub has multiple [tutorials](https://learngitbranching.js.org/?locale=fr_FR) for learning git. GitHub is one of the cloud-based service that host git. Git is the tool used for version control.  
 
 ### Code editor 
-Visual Studio Code is used by most of the students in the lab. You can download multiple extensions to improve your workflow. 
+Visual Studio Code is used by most of the students in the lab. You can download multiple **extensions** to improve your workflow:
 
+1. Python
+1. C, C++
+7. Remote - SSH
+1. Git graph 
+1. Github copilot
+1. Docker 
+1. Dev Containers
 1. Black formatter
-2. Dev Containers
-3. Docker 
-4. Gith graph 
-5. Github copilot
-6. Python, Pylance, Python Debugger, Python environements. 
-7. Remote ssh, Remote explorer
 
 ### Screen 
 Screen is a terminal multiplexer. We use it to start all the different ROS 2 nodes in different terminals on the robot itself. The biggest benefit is that even if the connection between the robot and the computer you use to connect to the robot dies, the node will continue to run in the screens on the robot. 
