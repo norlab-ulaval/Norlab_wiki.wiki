@@ -96,7 +96,7 @@
 * [[Setup a VLAN on a Linux network interface]]
 * [[NoMachine Setup for Headless Server]]
 
-## Docker (work in progress)
+<!--*## Docker (work in progress)-->
 
 <!--* [Warthog Docker](https://github.com/norlab-ulaval/warthog-docker)-->
 <!--* [Dockerized Norlab](https://github.com/norlab-ulaval/dockerized-norlab)-->
