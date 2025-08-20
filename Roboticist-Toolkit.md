@@ -59,4 +59,4 @@ The mathematic that are used by everybody in the lab are presented in François'
 
 ### Wiki
 Here is a tutorial for markdown : [Markdown Tutorial](https://www.markdowntutorial.com/)
-* Don't hesitate to contribute to the Norlab's Wiki as you are now a new part of the Norlab and will someday write useful tutorials for the next students.
+Don't hesitate to contribute to the [Norlab's Wiki](https://github.com/norlab-ulaval/Norlab_wiki/wiki) as you are now a new part of the Norlab and will someday write useful tutorials for the next students.
