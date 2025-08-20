@@ -9,8 +9,8 @@ Use the menu on the right 👉 to browse pages, or jump directly to popular sect
 
 If you’re new to Norlab, start here:
 - [New Student Guide](New_Students) — account setup, lab policies, and first steps.
-- Robots - explore the main platforms 👉
-- Protocols - learn deployment practices 👉
+- Robots - explore the main platforms
+- Protocols - learn deployment practices
 ---
 
 #### Contributing
