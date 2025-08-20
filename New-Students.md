@@ -14,8 +14,8 @@ Here are the first things you need to know to start your Master / PhD on the rig
 * You will be asked to lend a hand for experiments. In return, you will get help later in your studies. And it’s good for team building.
 * If you feel you are lacking some computer science skills, check [this MIT site](https://missing.csail.mit.edu/) for a quick overview of things like shell scripting, data wrangling, code versioning, editors etc.
 * Consider seriously registering to the robotics-worldwide mailing list. There are often lots of interesting opportunities (datasets, code, jobs, internships, conferences, etc)
-* There is also this page to read: https://norlab.ulaval.ca/research/new-students/
 * Check this [[Roboticist Toolkit]] page for informations on softwares and tools that you will master during your years in the lab.
+* There is also this page to read: https://norlab.ulaval.ca/research/new-students/
 
 <details>
   <summary><h2>Scholarships<h2></summary>
