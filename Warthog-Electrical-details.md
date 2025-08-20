@@ -4,21 +4,31 @@ This page aims to clarify the low level electronic functions of the warthog robo
 
 An intuitive view of the inner workings and wiring of the warthog's hardware
 
-| ![Electrical Diagram](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/warthog/warthog_elec_2.drawio.png) |
+| ![Electrical Diagram](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/warthog_center_bay_electrical.drawio.png) |
 |:--:|
 | *Center Bay Diagram* |
 
 
-**To see MCU Wiring schematic see LED control section.**
+**See Sysnergie for internal BMS wiring.**
+
+**See MCU section for PCB schematics and wiring configuration**
 
 
 
-| ![Rocker Diagram](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/warthog/warthog_rocker.drawio.png) |
+| ![Rocker Diagram](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/warthog_rocker_2.drawio.png) |
 |:--:|
 | *Left Rocker Diagram* |
 
 
-**The image shows specifically the left rocker's wiring the right is identical only without CAN bus access and Fort VSC.**
+**The following diagram show the relative position of the components as well as main wired connection between the center bay and the left rocker.**
+
+
+| ![Side view Diagram](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/side_warthog_positional.drawio.png) |
+|:--:|
+| *Left Rocker Side View* |
+
+
+**The image shows specifically the left rocker's wiring the right is identical only without Fort VSC.**
 
 **See E-Stop section below for a detailed wiring**
 
