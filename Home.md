@@ -1,22 +1,31 @@
-**Welcome to the Norlab's wiki**.
+👋 Welcome to the Norlab Wiki
 
-The goal behind this tool is to assemble the knowledge acquired by every member of the laboratory. This simple platform allows to easily add or modify pages with the information that you want.
+This wiki is the collective memory of our lab. It gathers practical knowledge, technical guides, and shared resources to make everyone’s life easier — from new students to experienced researchers.  
 
-Use the menu on the right to access content of this wiki. :point_right:
+Use the menu on the right 👉 to browse pages, or jump directly to popular sections below.  
 
-Here is a small tutorial on how to modify the wiki based on [this github website](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).<br>
-If you want to use Markdown, look at [this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for some tips.
+---
+#### Getting Started
 
-To add files like images, PDFs or others, you need to push them into the repository first, and then link them by their URL into your page. Please keep the following format when importing files into the repository: **<WIKI_PAGE_NAME>/<FILE_TYPE>/<FILE_NAME>**.<br>
-Here is an example: **New_Students/Images/example.png**
+If you’re new to Norlab, start here:
+- [New Student Guide](New_Students) — account setup, lab policies, and first steps.
+- Robots - explore the main platforms 👉
+- Protocols - learn deployment practices 👉
+---
 
-<!--<p align="center">
-  <img src="https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Home/images/autonomous_animalerie.png" />
-</p>-->
+#### Contributing
 
-Looking to edit the wiki locally ?
-
+To add content:  
+1. Clone the wiki locally:  
 ```console
-$ git clone ssh://git@github.com/norlab-ulaval/Norlab_wiki.wiki.git
+   $ git clone ssh://git@github.com/norlab-ulaval/Norlab_wiki.wiki.git
 ```
+2. Create or edit `.md` pages.
+
+3. Add files (images, PDFs, etc.) into the repository using this structure: `<WIKI_PAGE_NAME>/<FILE_TYPE>/<FILE_NAME>`
+
+Example: New_Students/Images/example.png
+
+👉 For more details, see the [GitHub Wiki Guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) and [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
 ![](https://github.com/norlab-ulaval/.github/blob/main/profile/norlab_github_image.png)
