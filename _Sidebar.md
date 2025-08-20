@@ -2,7 +2,8 @@
 
 ## [[New Students]]
 
-## Robots
+<details open>
+  <summary><h2>Robots<h2></summary>
 
 * [[Warthog]]
 * [[Common problems Warthog]]
@@ -13,8 +14,10 @@
 * [[UR10E Robotic Arm]]
 * [[Robotic Total Stations (RTS)]]
 * [[SSH Config]]
+</details>
 
-## Protocols
+<details open>
+  <summary><h2>Protocols<h2></summary>
 
 * [[Warthog Teach and Repeat (ROS1)]]
 * [[Warthog Teach and Repeat (ROS2)]]
@@ -29,15 +32,18 @@
 * [[Atlans-C INS]]
 * [[CB Radio Protocol]]
 * [[IP forwarding]]
+</details>
 
-
-## Templates
+<details>
+  <summary><h2>Templates<h2></summary>
 
 * [[Powerpoint Template]]
 * [Ph.D. Proposal Template](https://github.com/norlab-ulaval/template_phdProposal)
 * [[Ph.D. Proposal Presentation]]
+</details>
 
-## Resources
+<details>
+  <summary><h2>Ressources<h2></summary>
 
 * [[Lessons Learned]]
 * [[Robots' 3D Models]]
@@ -47,14 +53,17 @@
 * [[Repository Guidelines]]
 * [[TF Cheatsheet]]
 * [[Security Guidelines]]
+</details>
 
-## Grants
+<details>
+  <summary><h2>Grants<h2></summary>
 
 * [Ulaval PhD grants](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Support-grant-from-Ulaval-(for-PhD-students))
 * [[Other Grants | Tips for Grants]]
+</details>
 
-
-## Datasets
+<details>
+  <summary><h2>Datasets<h2></summary>
 
 * [[Montmorency Forest Wintertime Dataset]]
 * [RTS-GT Dataset 2023](https://github.com/norlab-ulaval/Norlab_wiki/wiki/RTS%E2%80%90GT-Dataset-2023)
@@ -65,18 +74,24 @@
 * [TimberSeg 1.0](https://github.com/norlab-ulaval/logpiles_segmentation)
 * [DARPA Subterranean Challenge - Urban Dataset](https://github.com/norlab-ulaval/Norlab_wiki/wiki/DARPA-Subterranean-Challenge-%E2%80%90-Urban-Dataset)
 * [[How to upload a dataset to VALERIA| Tutorial: Upload a dataset to VALERIA]]
+</details>
 
-## Mapping
+<details>
+  <summary><h2>Mapping<h2></summary>
 
 * [[3D Mapping (ROS1) | Tutorials:-3D-Mapping-(ros1)]]
 * [[3D Mapping (ROS2) | Tutorials:-3D-Mapping-(ros2)]]
 * [[Odometry Stack]]
+</details>
 
-## Deep Learning
+<details>
+  <summary><h2>Deep Learning<h2></summary>
 * [[GPU Servers]]
 * [[Compute Canada Quickstart]]
+</details>
 
-## ROS
+<details>
+  <summary><h2>ROS<h2></summary>
 
 * [[ROS1 Bridge]]
 * [[Migrating a repository to ROS2 (Humble)]]
@@ -86,8 +101,10 @@
 * [[Using a USB Microphone with ROS2]]
 * [[ROS2 in VSCode | Run-ROS2-inside-of-VSCode's-remote-development]]
 * [[ROS2 Troubleshooting]]
+</details>
 
-## Ubuntu
+<details>
+  <summary><h2>Ubuntu<h2></summary>
 
 * [[Installing CUDA | Installing CUDA (Ubuntu)]]
 * [[Installing ParaView | Installing ParaView (Ubuntu)]]
@@ -95,13 +112,15 @@
 * [[Installing MT Manager (Ubuntu 22.04)]]
 * [[Setup a VLAN on a Linux network interface]]
 * [[NoMachine Setup for Headless Server]]
+</details>
 
 <!--*## Docker (work in progress)-->
 
 <!--* [Warthog Docker](https://github.com/norlab-ulaval/warthog-docker)-->
 <!--* [Dockerized Norlab](https://github.com/norlab-ulaval/dockerized-norlab)-->
 
-## Tips & tricks
+<details>
+  <summary><h2>Tips & tricks<h2></summary>
 
 * [[LaTeX]]
 * [[Tikz]]
@@ -109,8 +128,10 @@
 * [[Troubleshooting Robot URDF (Foxglove Studio)]]
 * [[Onshape to URDF]]
 * [[How to connect to remote a remote Windows Desktop on campus (Ubuntu)]]
+</details>
 
-## Nas & Server Information 
+<details>
+  <summary><h2>NAS & Server Information<h2></summary>
 
 * [[VPN & NAS Connection]]
 * [[Mount Bigfoot on your computer]]
@@ -120,10 +141,11 @@
 * [[Servers]]
 * [[Link 2 NAS together]]
 * [[NAS: Uploading photos]]
+</details>
 
 ## [[Norlab's Recipes |Recipes]]
 
-### [[Norlab Game]]
+<!--### [[Norlab Game]]-->
 
 <!--## [[Important deadlines]]-->
 <!--[Tutorial: Networking](Networking)-->
