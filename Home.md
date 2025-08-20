@@ -12,16 +12,4 @@ If you’re new to Norlab, start here:
 - Robots - explore the main platforms
 - Protocols - learn deployment practices
 ---
-
-#### Contributing
-
-To add content:  
-1. Clone the wiki locally:  
-```console
-   $ git clone ssh://git@github.com/norlab-ulaval/Norlab_wiki.wiki.git
-```
-3. Add files (images, PDFs, etc.) into the repository using this structure: `<WIKI_PAGE_NAME>/<FILE_TYPE>/<FILE_NAME>`
-
-👉 For more details, see the [GitHub Wiki Guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) and [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
-
 ![](https://github.com/norlab-ulaval/.github/blob/main/profile/norlab_github_image.png)
