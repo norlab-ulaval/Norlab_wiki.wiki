@@ -86,6 +86,7 @@
 
 <details>
   <summary><h2>Deep Learning<h2></summary>
+
 * [[GPU Servers]]
 * [[Compute Canada Quickstart]]
 </details>
