@@ -56,3 +56,7 @@ Here is a tutorial for screen : [Screen terminal](https://www.hostinger.com/tuto
 
 ### Mathematics 
 The mathematic that are used by everybody in the lab are presented in François' class [percep3d](https://www.ulaval.ca/etudes/cours/glo-7007-perception-3d-pour-vehicules-autonomes). The class is only given in the summer (May to June). However, the github containing all the exercises and classes are in the following [github](https://github.com/norlab-ulaval/percep3d_students). The idea is, if you want to do François' class not at spring, you clone the repo, do all the exercise locally and then, when the class start you can just upload what you did earlier in the year. To have feedback, you can ask Nicolas Samson, William Dubois, or [Olivier Gamache](https://norlab.ulaval.ca/people/o_gamache/).
+
+### Wiki
+Here is a tutorial for markdown : [Markdown Tutorial](https://www.markdowntutorial.com/)
+* Don't hesitate to contribute to the Norlab's Wiki as you are now a new part of the Norlab and will someday write useful tutorials for the next students.
