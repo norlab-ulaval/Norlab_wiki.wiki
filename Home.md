@@ -8,8 +8,17 @@ Use the menu on the right 👉 to browse pages, or jump directly to popular sect
 #### Getting Started
 
 If you’re new to Norlab, start here:
-- [New Student Guide](New_Students) — account setup, lab policies, and first steps.
+- [[New Student]] — account setup, lab policies, and first steps.
 - Robots - explore the main platforms
 - Protocols - learn deployment practices
+---
+#### Contributing
+
+1. Clone the wiki locally: `$ git clone ssh://git@github.com/norlab-ulaval/Norlab_wiki.wiki.git`
+2. Add files (images, PDFs, etc.) into the repository using this structure: `<WIKI_PAGE_NAME>/<FILE_TYPE>/<FILE_NAME>`
+Here is an example: **New_Students/Images/example.png**
+
+👉 For more details, see the [GitHub Wiki Guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages), [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and [Markdown Tutorial](https://www.markdowntutorial.com/).
+
 ---
 ![](https://github.com/norlab-ulaval/.github/blob/main/profile/norlab_github_image.png)
