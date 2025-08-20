@@ -6,7 +6,6 @@
   <summary><h2>Robots<h2></summary>
 
 * [[Warthog]]
-<!--* [[Common problems Warthog]]-->
 * [[Marmotte]]
 * [[Castor]]
 * [[Husky]]
@@ -14,6 +13,7 @@
 * [[UR10E Robotic Arm]]
 * [[Robotic Total Stations (RTS)]]
 * [[SSH Config]]
+<!--* [[Common problems Warthog]]-->
 </details>
 
 <details open>
