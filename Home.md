@@ -20,11 +20,7 @@ To add content:
 ```console
    $ git clone ssh://git@github.com/norlab-ulaval/Norlab_wiki.wiki.git
 ```
-2. Create or edit `.md` pages.
-
 3. Add files (images, PDFs, etc.) into the repository using this structure: `<WIKI_PAGE_NAME>/<FILE_TYPE>/<FILE_NAME>`
-
-Example: New_Students/Images/example.png
 
 👉 For more details, see the [GitHub Wiki Guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) and [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
