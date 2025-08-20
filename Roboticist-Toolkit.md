@@ -58,5 +58,12 @@ Here is a tutorial for screen : [Screen terminal](https://www.hostinger.com/tuto
 The mathematic that are used by everybody in the lab are presented in François' class [percep3d](https://www.ulaval.ca/etudes/cours/glo-7007-perception-3d-pour-vehicules-autonomes). The class is only given in the summer (May to June). However, the github containing all the exercises and classes are in the following [github](https://github.com/norlab-ulaval/percep3d_students). The idea is, if you want to do François' class not at spring, you clone the repo, do all the exercise locally and then, when the class start you can just upload what you did earlier in the year. To have feedback, you can ask Nicolas Samson, William Dubois, or [Olivier Gamache](https://norlab.ulaval.ca/people/o_gamache/).
 
 ### Wiki
-Here is a tutorial for markdown : [Markdown Tutorial](https://www.markdowntutorial.com/)
+
 Don't hesitate to contribute to the [Norlab's Wiki](https://github.com/norlab-ulaval/Norlab_wiki/wiki) as you are now a new part of the Norlab and will someday write useful tutorials for the next students.
+
+To contribute:
+1. Clone the wiki locally: `$ git clone ssh://git@github.com/norlab-ulaval/Norlab_wiki.wiki.git`
+2. Add files (images, PDFs, etc.) into the repository using this structure: `<WIKI_PAGE_NAME>/<FILE_TYPE>/<FILE_NAME>`
+Here is an example: **New_Students/Images/example.png**
+
+👉 For more details, see the [GitHub Wiki Guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages), [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) and [Markdown Tutorial](https://www.markdowntutorial.com/).
