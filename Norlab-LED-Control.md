@@ -8,7 +8,7 @@ To regain control of Clearpath's LED panel, see here an in depth analysis,a cust
 - **MCP 2515** and TJA 1050 for can bus communication to monitor the batteries state of charge(soc) and general state
 - **FTDI FT232RL** USB to UART conversion to be able to initiate serial communication without having to reset the micro controller
 
-
+**For full details on the LED PCB see [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/LED-Board-(Warthog))**
 
 
 <img width="1046" height="734" alt="Norlab_mcu" src="https://github.com/user-attachments/assets/74fbb97d-caab-4403-b329-a15c917ea24c" />
