@@ -58,6 +58,11 @@ Host sphere-wifi
 Host cube
     Hostname 10.42.0.1
     User ubuntu
+
+Host warthog-rpi-master
+    Hostname 192.168.3.7
+    User robot
+
 ```
 
 Then simply ssh e.g. `ssh husky`. Also, you can use `ssh-copy-id husky` to free yourself of writing passwords each time.
