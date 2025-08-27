@@ -26,7 +26,8 @@ Empty ---------------------------> Full
 # Photo Reference  
 View of the chip side of the boards and port side.  
 
-![LED Board chip side](https://github.com/user-attachments/assets/a71487c0-506c-412e-96ff-e2d3d7ce1651)  
+![alt](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/warthog/.xdp-LED_Board_warthog.png-C6gl30)
+
 ![LED Board ports side](https://github.com/user-attachments/assets/7435ce59-1210-4e3f-9c47-954b2ee4d40a)  
 
 # Official Warthog Reference  
