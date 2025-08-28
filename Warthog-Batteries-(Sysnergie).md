@@ -100,7 +100,7 @@ From the SysNergie module, we receive current and voltage measurements for the w
 ### Battery Logger
 If the batteries are consistently crashing, a device has been designed to logs the batteries' CAN bus (see [here](https://github.com/norlab-ulaval/CAN-bus-rpi-logger) to make a new logger in case it has been lost). To log the data simply connect a usb thumb drive, an external battery pack and the Peak Pcan usb adapter, a custom 3d printed bracket has been designed to attach the logger to the warthog (see on the Onshape account **logger_holder**)
 
-To save the data simply execute this command on the raspberrypi `sudo systemctl restart CANbus-logging.service` to make a backup and generate the following figures in the `backups/backup_**the backup date and time**/report` directory.
+To save the data simply execute this command on the raspberrypi `sudo systemctl restart CANbus-logging.service` to make a backup and generate the following figures in the `backups/backup_**the backup date and time**/report` directory. which you can fetch via the following command `scp -r <client-name>@<client-ip>:/home/<client-name>/backups/backup_"date time" Downloads`.
 |||
 |-------|-------|
 | ![battery_pack_avg](https://github.com/user-attachments/assets/a93bd658-7157-4df9-a8f1-3c47b5eaf5b9) | ![sensor_0_temperatures](https://github.com/user-attachments/assets/9f16a637-64e1-4357-a09c-7ed07cb5ff57) |
