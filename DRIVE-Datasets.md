@@ -30,3 +30,22 @@ idd_body_vel_x_array = dataframe[idd_body_vel_x_str_list].to_numpy()
 idd_body_vel_y_array = dataframe[idd_body_vel_y_str_list].to_numpy()
 idd_body_vel_yaw_array = dataframe[idd_body_vel_yaw_str_list].to_numpy()
 ```
+
+## Update
+Since, Dominic's dataset and the original publication, Nicolas and all have continued to gather more data. The final dataset in Dominic's original format is not ready yet to be published. However, if you want to have access to the rosbags, you can. If you are from the lab, you need to have access to the Yeti. On it there is a folder name DRIVE, that contains all the work of drive. The rosbag are organized in the folowing logic : 
+1. robot
+2. Locomotion mechanism, if the robot has more than one (track and wheel)
+3. the terrain (grass) 
+4. The process to have the localization (offline mapping Vs online_mapping) 
+5. all the different bags. 
+
+Here is an example of accessing a rosbag with its online mapping: 
+<img width="1930" height="452" alt="image" src="https://github.com/user-attachments/assets/4ad00805-708a-45a0-a6b2-7b56850d7edd" />
+
+A raw rosbag does not give a lot of context on the number of steps that have been done with the warthog. Thus, you can access more information for most of the experiments. Here is a short procedure on how to find that information. I'll fix that on Monday, but for now, go to slack in drive_publication and find the message by searching drive_dataset_update_2025, and you will have access to two zip containing the dataset postprocess in the format used for the publication of Nicolas Samson and all: 
+1. Download them
+2. Then go into the folder **data_including_subsampling_and_online** 
+3. Then search by robot/locomotion_mechanism/terrain/
+4. Select the experience of your choice (Note that the timestamp will always differ a bit from the rosbag )
+5. Then, in the metadata, you will have a bit more context. For more info, go into the folder config_file_used and into the different config files. The number of steps is in the _robot.config.yaml 
+ 
