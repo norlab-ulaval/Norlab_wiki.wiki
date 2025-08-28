@@ -32,7 +32,7 @@ idd_body_vel_yaw_array = dataframe[idd_body_vel_yaw_str_list].to_numpy()
 ```
 
 ## Update
-Since, Dominic's dataset and the original publication, Nicolas and all have continued to gather more data. The final dataset in Dominic's original format is not ready yet to be published. However, if you want to have access to the rosbags, you can. If you are from the lab, you need to have access to the Yeti. On it there is a folder name DRIVE, that contains all the work of drive. The rosbag are organized in the folowing logic : 
+Since Dominic's dataset and the original publication, Nicolas and all have continued to gather more data. The final dataset in Dominic's original format is not ready yet to be published. However, if you want to have access to the rosbags, you can. If you are from the lab, you need to have access to the Yeti. On it, there is a folder named DRIVE that contains all the work of the drive. The rosbags are organized in the following logic : 
 1. robot
 2. Locomotion mechanism, if the robot has more than one (track and wheel)
 3. the terrain (grass) 
@@ -48,4 +48,6 @@ A raw rosbag does not give a lot of context on the number of steps that have bee
 3. Then search by robot/locomotion_mechanism/terrain/
 4. Select the experience of your choice (Note that the timestamp will always differ a bit from the rosbag )
 5. Then, in the metadata, you will have a bit more context. For more info, go into the folder config_file_used and into the different config files. The number of steps is in the _robot.config.yaml 
+
+Note for the users. If you are interested in warthog, I suggest starting with grass because the online and offline mapping are more similar. The mapping on the asphalt was hard because of the sparsity of the features. Ice does not contain all the drive topics in the rosbag. I developed scripts to reverse engineer the command change, but they are not accessible yet. Sand data collection was really efficient and fast. However, the robot was deforming the terrain while executing the motions, so be careful with your usage of the data. The contact between the wheels and the warthog is not always maintained due to the bumpiness of the sand. If you are interested in Husky, Husky mud is really interesting. Both vehicles show asymmetric behavior for different reasons, so take this into consideration when using them.   
  
