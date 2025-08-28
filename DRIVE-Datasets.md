@@ -40,7 +40,7 @@ Since, Dominic's dataset and the original publication, Nicolas and all have cont
 5. all the different bags. 
 
 Here is an example of accessing a rosbag with its online mapping: 
-<img width="643" height="452" alt="image" src="https://github.com/user-attachments/assets/4ad00805-708a-45a0-a6b2-7b56850d7edd" />
+<img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/4ad00805-708a-45a0-a6b2-7b56850d7edd" />
 
 A raw rosbag does not give a lot of context on the number of steps that have been done with the warthog. Thus, you can access more information for most of the experiments. Here is a short procedure on how to find that information. I'll fix that on Monday, but for now, go to slack in drive_publication and find the message by searching drive_dataset_update_2025, and you will have access to two zip containing the dataset postprocess in the format used for the publication of Nicolas Samson and all: 
 1. Download them
