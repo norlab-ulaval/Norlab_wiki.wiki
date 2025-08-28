@@ -97,6 +97,28 @@ From the SysNergie module, we receive current and voltage measurements for the w
 
 ## Debugging
 
+### Battery Logger
+If the batteries are consistently crashing, a device has been designed to logs the batteries' CAN bus (see [here](https://github.com/norlab-ulaval/CAN-bus-rpi-logger) to make a new logger in case it has been lost). To log the data simply connect a usb thumb drive, an external battery pack and the Peak Pcan usb adapter, a custom 3d printed bracket has been designed to attach the logger to the warthog (see on the Onshape account **logger_holder**)
+
+To save the data simply execute this command on the raspberrypi `sudo systemctl restart CANbus-logging.service` to make a backup and generate the following figures in the `backups/backup_**the backup date and time**/report` directory.
+|||
+|-------|-------|
+| ![battery_pack_avg](https://github.com/user-attachments/assets/a93bd658-7157-4df9-a8f1-3c47b5eaf5b9) | ![sensor_0_temperatures](https://github.com/user-attachments/assets/9f16a637-64e1-4357-a09c-7ed07cb5ff57) |
+| ![sensor_0_voltages](https://github.com/user-attachments/assets/4c148a4b-4c42-4bf2-b01b-dca9249903c8) | ![sensor_1_temperatures](https://github.com/user-attachments/assets/11884c47-9e4e-48fc-a726-55ad84cb5dbb) |
+| ![sensor_1_voltages](https://github.com/user-attachments/assets/256282bb-4cfa-493a-8513-7981c8725b7c) | ![sensor_2_temperatures](https://github.com/user-attachments/assets/fe597c49-b1bd-4a1c-a560-16455c8412cc) |
+| ![sensor_2_voltages](https://github.com/user-attachments/assets/2f777aff-0dfe-4071-b18f-862b7edc0fc0) | ![sensor_3_temperatures](https://github.com/user-attachments/assets/52352b8a-6dca-4bc8-9a0b-31fadab2a92a) |
+| ![sensor_3_voltages](https://github.com/user-attachments/assets/ccb962ae-9958-4559-a42e-98953c550555) | ![sensor_4_temperatures](https://github.com/user-attachments/assets/3367d363-f270-480f-921f-eaec0efcad14) |
+| ![sensor_4_voltages](https://github.com/user-attachments/assets/dad707f4-37f9-498c-aa68-d53de32f99d0) | ![sensor_5_temperatures](https://github.com/user-attachments/assets/375c532b-44f3-4e43-8b51-173f1a7fa861) |
+| ![sensor_5_voltages](https://github.com/user-attachments/assets/0dae5453-cbd1-43b0-b4fb-df7df1606b10) | |
+
+
+
+
+
+
+
+
+### Bus master
 We use the same PEAK PCAN-USB adapter for debugging. An ethernet cable is available in the left-side rocker of the robot. We suggest using [BusMaster](https://rbei-etas.github.io/busmaster/) on Windows to view CAN frames. 
 
 In Linux, you can use can-utils to debug the CAN-Bus. Install it with:
