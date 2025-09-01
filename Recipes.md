@@ -14,3 +14,4 @@ Here is a list of recipes that are simples and often very quick to cook! Enjoy :
 * [[Pad See Ew]]
 * [[Red Cabbage with Apples]]
 * [[Vegetarian spaghetti sauce]]
+* [[Coffee Bloom]]
