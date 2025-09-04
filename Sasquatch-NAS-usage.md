@@ -1,0 +1,30 @@
+## Using the NAS with your computer
+
+1. Make sure the NAS is powered off
+2. Connect your computer to the LAN port on the NAS with the tag `STATIC 192.168.0.1`
+3. Assign the static IP `192.168.0.2` to your wired connection on your computer
+4. Power on the NAS
+5. You should be able to access the NAS web interface on [http://192.168.0.1:5000/](http://192.168.0.1:5000/)
+6. To mount it on your filesystem
+```bash
+SHARE_FOLDER=mamba-demo
+NAS_USERNAME=norlab
+NAS_PASSWORD=<insert password>
+mkdir -p /mnt/nas
+sudo mount -t cifs "//192.168.0.1/$SHARE_FOLDER" "/mnt/nas" -o username=$NAS_USERNAME,password=$NAS_PASSWORD,iocharset=utf8,file_mode=0777,dir_mode=0777,nounix
+```
+
+## Using the NAS with the warthog
+
+1. Make sure the NAS is powered off
+2. Connect the warthog LAN to the LAN port on the NAS with the tag `DYNAMIC`. The warthog router will assign the IP `192.168.3.99` to the NAS
+3. Power on the NAS
+4. You should be able to access the NAS web interface on [http://192.168.3.99:5000/](http://192.168.3.99:5000/)
+6. To mount it on your filesystem
+```bash
+SHARE_FOLDER=mamba-demo
+NAS_USERNAME=norlab
+NAS_PASSWORD=<insert password>
+mkdir -p /mnt/nas
+sudo mount -t cifs "//192.168.3.99/$SHARE_FOLDER" "/mnt/nas" -o username=$NAS_USERNAME,password=$NAS_PASSWORD,iocharset=utf8,file_mode=0777,dir_mode=0777,nounix
+```
