@@ -2,7 +2,9 @@
 
 1. Make sure the NAS is powered off
 2. Connect your computer to the LAN port on the NAS with the tag `STATIC 192.168.0.1`
-3. Assign the static IP `192.168.0.2` to your wired connection on your computer
+3. Assign the static IP `192.168.0.2` to your wired connection on your computer (view image)
+<img width="793" height="530" alt="image" src="https://github.com/user-attachments/assets/bb91a715-d5f6-4765-a6fb-e9a742f60dbf" />
+
 4. Power on the NAS
 5. You should be able to access the NAS web interface on [http://192.168.0.1:5000/](http://192.168.0.1:5000/)
 6. To mount it on your filesystem
