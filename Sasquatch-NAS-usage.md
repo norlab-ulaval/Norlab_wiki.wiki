@@ -30,3 +30,11 @@ NAS_PASSWORD=<insert password>
 mkdir -p /mnt/nas
 sudo mount -t cifs "//192.168.3.99/$SHARE_FOLDER" "/mnt/nas" -o username=$NAS_USERNAME,password=$NAS_PASSWORD,iocharset=utf8,file_mode=0777,dir_mode=0777,nounix
 ```
+
+## Auto-mounting the NAS
+
+For easier use, you can add a rule to your `/etc/fstab` so that the NAS can automatically mount when its available (Don't forget to add the password). Then reboot your computer and it should mount automatically.
+
+```bash
+//192.168.0.1/mamba-demo /mnt/nas cifs username=norlab,password=<insert password>,iocharset=utf8,vers=3.0,file_mode=0777,dir_mode=0777,nounix,_netdev,x-systemd.automount 0 0
+```
