@@ -1,5 +1,5 @@
 # Welcome to the Norlab! 
-Here are the first things you need to know to start your Master / PhD on the right foot.
+Here are the first things you need to know to start your Master / PhD on the right foot. Latest version is available [here](https://docs.google.com/document/d/1fk0P_4wIKaP1giUD0rtbpCtxzj3YYm797RQKklQjpuk/edit?tab=t.0).
 
 ## General advice
 
