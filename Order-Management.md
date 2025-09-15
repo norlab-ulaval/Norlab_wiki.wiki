@@ -12,19 +12,24 @@ For electronics:
 - Mouser
 - Sparkfun
 - BestBuy
-- Coopzone
 
 For hardware:
 - McMaster-Carr
 - Robotshop
-- Canadian tire vanier (doomlarouche@hotmail.ca) 
+- Canadian tire Vanier (doomlarouche@hotmail.ca) 
+
 Others that we know of:
 - Amain Hobbies (for LiPo batteries)
 - Omer de Serres Place Ste-Foy 
 - Gosselin
 - Aeromao (Emlid supplier)
+
 For Battery:
--Battery expert ste-foy: info@crobel.com
+- Battery expert Ste-Foy: info@crobel.com
+
+For Drone parts:
+- MAD Components
+- Holybro
 
 ## Quotes
 To simplify the job of the department, we usually provide official quotes before ordering. To get these, you sometimes need to chat with representatives on some websites or find a "get a quote" link somewhere. The quotes should include the right billing and shipping addresses: 
