@@ -1,4 +1,4 @@
-### Add any interesting information about the Warthog that could help other students
+### Add any interesting information about the Anymal that could help other students
 ---
 
 # Robot connection information
