@@ -6,6 +6,7 @@
   <summary><h2>Robots<h2></summary>
 
 * [[Warthog]]
+* [[Anymal]]
 * [[Marmotte]]
 * [[Castor]]
 * [[Husky]]
