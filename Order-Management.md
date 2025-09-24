@@ -17,6 +17,7 @@ For hardware:
 - McMaster-Carr ([Procedure](https://ulavaldti.sharepoint.com/:b:/r/sites/NorLabPartage/Documents%20partages/Administration/Achats/How%20to%20order%20with%20McMaster%20electronic%20basket.pdf?csf=1&web=1&e=gRAXLc))
 - Robotshop
 - Canadian Tire - Vanier ([servicectc101@hotmail.com](mailto:servicectc101@hotmail.com)) 
+- Princess Auto
 
 Others that we know of:
 - Amain Hobbies (for LiPo batteries)
