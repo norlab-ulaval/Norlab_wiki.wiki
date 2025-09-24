@@ -19,18 +19,18 @@ For hardware:
 - Canadian Tire - Vanier ([servicectc101@hotmail.com](mailto:servicectc101@hotmail.com)) 
 - Princess Auto
 
-For Batteries:
+For batteries:
 - Battery Experts - Ste-Foy ([info@crobel.com](mailto:info@crobel.com))
 - Amain Hobbies 
 
-For Drone parts:
+For drone parts:
 - MAD Components
 - Holybro
 
 For cameras:
 - Gosselin
 
-Others that we know of:
+Others:
 - Omer de Serres Place Ste-Foy 
 - Aeromao (Emlid supplier)
 
