@@ -14,7 +14,7 @@ For electronics:
 - BestBuy
 
 For hardware:
-- McMaster-Carr
+- McMaster-Carr ([Procedure](https://ulavaldti.sharepoint.com/:b:/r/sites/NorLabPartage/Documents%20partages/Administration/Achats/How%20to%20order%20with%20McMaster%20electronic%20basket.pdf?csf=1&web=1&e=gRAXLc))
 - Robotshop
 - Canadian Tire - Vanier ([servicectc101@hotmail.com](mailto:servicectc101@hotmail.com)) 
 
@@ -25,7 +25,7 @@ Others that we know of:
 - Aeromao (Emlid supplier)
 
 For Battery:
-- Battery expert Ste-Foy: info@crobel.com
+- Battery Experts - Ste-Foy ([info@crobel.com](mailto:info@crobel.com))
 
 For Drone parts:
 - MAD Components
