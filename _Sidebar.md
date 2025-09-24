@@ -14,6 +14,7 @@
 * [[UR10E Robotic Arm]]
 * [[Robotic Total Stations (RTS)]]
 * [[SSH Config]]
+* [[mobile lab]]
 <!--* [[Common problems Warthog]]-->
 </details>
 
