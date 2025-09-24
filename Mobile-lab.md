@@ -1,5 +1,7 @@
 To have info on the mobile lab, you can go on Teams | Partage | Administration | [Remorque (Mobile lab)](https://ulavaldti.sharepoint.com/:f:/r/sites/NorLabPartage/Documents%20partages/Administration/Remorque%20(Mobile%20lab)?csf=1&web=1&e=76jW3k) 
 
+There is also a channel named info_mobilelab on slack if you want the latest news. 
+
 ## Renting a pickup 
 When you call to rent a pickup they might ask you information on the trailer: 
 
