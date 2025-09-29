@@ -13,6 +13,7 @@
 * [[Backpack]]
 * [[UR10E Robotic Arm]]
 * [[Robotic Total Stations (RTS)]]
+* [[Hedgehog]]
 * [[SSH Config]]
 * [[mobile lab]]
 <!--* [[Common problems Warthog]]-->
