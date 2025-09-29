@@ -7,3 +7,4 @@ Here is a [presentation](https://docs.google.com/presentation/d/1QbjK6NnyzRyZMQU
 
 #### Final reports from the class
 - [Nicolas's final report](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/projetExperimental_NicolasLauzon.pdf)
+- [Nicolas's final report](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/projetExperimental_WilliamFecteau.pdf)
