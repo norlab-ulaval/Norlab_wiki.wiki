@@ -12,6 +12,9 @@ For electronics:
 - Mouser
 - Sparkfun
 - BestBuy
+   - Write directly to Zuccaro, Marco: mzuccaro@bestbuycanada.ca who manages the Ulaval's BestBuy account.
+
+
 
 For hardware:
 - McMaster-Carr ([Procedure](https://ulavaldti.sharepoint.com/:b:/r/sites/NorLabPartage/Documents%20partages/Administration/Achats/How%20to%20order%20with%20McMaster%20electronic%20basket.pdf?csf=1&web=1&e=gRAXLc))
