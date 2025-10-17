@@ -8,7 +8,7 @@
 
 <img width="720" height="518" alt="image" src="https://github.com/user-attachments/assets/58752094-377c-42f6-8ed0-5998f75c7f51" />
 
-| Bins of 7U | Size |
+| Screw size | Bin size |
 |-------------|------|
 | ![M2](https://img.shields.io/badge/M2-FF6666?style=flat&labelColor=FF6666&color=FF6666) | small |
 | ![M2.5](https://img.shields.io/badge/M2.5-FFCC33?style=flat&labelColor=FFCC33&color=FFCC33) | small |
