@@ -48,6 +48,7 @@
 <details>
   <summary><h2>Ressources<h2></summary>
 
+* [[Workshop Inventory]]
 * [[Lessons Learned]]
 * [[Robots' 3D Models]]
 * [[Order Management]]
