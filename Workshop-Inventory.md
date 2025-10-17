@@ -8,6 +8,19 @@
 
 <img width="720" height="518" alt="image" src="https://github.com/user-attachments/assets/58752094-377c-42f6-8ed0-5998f75c7f51" />
 
+| Bins of 7U | Size |
+|-------------|------|
+| ![M2](https://img.shields.io/badge/M2-FF6666?style=flat&labelColor=FF6666&color=FF6666) | small |
+| ![M2.5](https://img.shields.io/badge/M2.5-FFCC33?style=flat&labelColor=FFCC33&color=FFCC33) | small |
+| ![M3](https://img.shields.io/badge/M3-FFFF66?style=flat&labelColor=FFFF66&color=FFFF66) | small |
+| ![M4](https://img.shields.io/badge/M4-66CC66?style=flat&labelColor=66CC66&color=66CC66) | medium |
+| ![M5](https://img.shields.io/badge/M5-33CCFF?style=flat&labelColor=33CCFF&color=33CCFF) | medium |
+| ![M6](https://img.shields.io/badge/M6-0099CC?style=flat&labelColor=0099CC&color=0099CC) | medium |
+| ![M8](https://img.shields.io/badge/M8-9966CC?style=flat&labelColor=9966CC&color=9966CC) | large |
+
+
+
+
 ***
 
 ### 3. The layout for the screws using gridfinity in the drawer of thebig husky cabinet is available [here](https://drive.google.com/file/d/1zEtU2uX999kCrhuQhZShcG5DrL_Y7k0J/view).
