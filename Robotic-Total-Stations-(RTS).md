@@ -69,16 +69,32 @@ with the theodolite, which will allow us to save the data at distance.
 
 ## Raspberry Pi
 
-The computer currently used to interface with the theodolite is a Raspberry Pi 3 model B+ running Ubuntu
-Mate 18.04.2. Using another computer and operating system should theoretically work, as long as the OS is a
-Linux distribution and as long as the computer has a 32-bit ARM based processor. The only computers that
-have been tested are Raspberry Pi 3 model B/B+ and the only OS’s that have been tested are Ubuntu Mate
-18.04.2 and Raspbian 9.11 Stretch.
+### Master
+A Raspberry Pi (3 model B+) master running Ubuntu 22.04 LTS is installed in the [[Warthog]] at the `ip` the `192.168.3.7`, accessible through ssh via `warthog-rpi-master`.
+The setup and installation guide of the master can be found [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Total-station-master-installation).
 
-The credentials for logging in the computer are the following:
+The main package running is [theodolite_master](https://github.com/norlab-ulaval/theodolite_master) on ROS2 `humble` which handles the LoRa communication of the measurements between the different total stations' clients and transmits it to the `warthog-high-level` under the topic `/theodolite_master` based on the raw topic `/theodolite_data` and its [theodolite_node_msgs](https://github.com/norlab-ulaval/theodolite_node_msgs) custom messages.
+
+The credentials for logging in the master are the following:
+
+• User: robot
+• Password: you know what
+
+### Clients
+
+There are 3 Raspberry Pi (3 model B+) clients running Ubuntu Mate 18.04.2. The clients are interfaced with the COM port of the Trimble S7 COM port through a USB connection. This system enable the recordings of measurements of a tracked prism from the total station to the master.
+
+The credentials for logging in the clients are the following:
 
 • User: pi
 • Password: you know what
+
+
+## Real-time acquisition
+
+A [theodolite_pose](https://github.com/norlab-ulaval/theodolite_pose) ROS2 package was developed in order to convert the measurements from `/theodolite_master` to the topic `theodolite_pose`.
+First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the [[Warthog]] by getting the tf of the prisms on the plateform.
+This node can be launched using one, two or three total station that respectively result in 3-DoF, 4DoF, 5-DoF ground-truth (WIP only 1 working for now in real-time).  
 
 ## Software
 
