@@ -20,14 +20,14 @@ accuracy and quantify its bias over time.
 
 ### Theodolite
 
-The theodolite we use is a Trimble Total Station S7.
+The theodolite we use is a Trimble Total Station ([S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf)).
 
 <img src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/a6e98be8-fda6-4121-9ed9-619be0a8783c" width="200">
 
 A digital tablet is attached to the theodolite.
 This tablet has a windows OS with Trimble Access software that allows communicating commands to the
 theodolite. The theodolite can take into account different means of communication: Bluetooth, Radio and USB. Bluetooth mode can be direct
-(computer to theodolite via Trimble Access). This Bluetooth mode can also be used for indirect communicationto the theodolite. In this case, a Trimble TDL 2.4 relay should be used to link the computer to the theodolite.
+(computer to theodolite via Trimble Access). This Bluetooth mode can also be used for indirect communication to the theodolite. In this case, a Trimble TDL 2.4 relay should be used to link the computer to the theodolite.
 The computer must connect to this relay via Bluetooth, and via the Trimble Access application. Afterwards,
 the relay will communicate by radio with the theodolite, which allows to control it remotely (up to about 600
 meters). The last mode of communication is via USB. This is the one we will use mainly afterwards.
@@ -81,6 +81,7 @@ with the theodolite, which will allow us to save the data at distance.
 
 ### Master
 A Raspberry Pi (3 model B+) master running Ubuntu 22.04 LTS is installed in the [[Warthog]] at the `ip` the `192.168.3.7`, accessible through ssh via `warthog-rpi-master`.
+The `master` is time synchronized with the `high-level` using [[Time Synchronization (PTP)]].
 The setup and installation guide of the master can be found [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Total-station-master-installation).
 
 The main package running is [theodolite_master](https://github.com/norlab-ulaval/theodolite_master) on ROS2 `humble` which handles the LoRa communication of the measurements between the different total stations' clients and transmits it to the `warthog-high-level` under the topic `/theodolite_master` based on the raw topic `/theodolite_data` and its [theodolite_node_msgs](https://github.com/norlab-ulaval/theodolite_node_msgs) custom messages.
