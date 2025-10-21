@@ -34,8 +34,10 @@ meters). The last mode of communication is via USB. This is the one we will use 
 
 ### Target
 
+#### Markers
+
 In order to perform measurements, the theodolite needs a target. These targets can be of different types. The
-most common is the reflective foil target.
+most common is the reflective foil target that can be placed on a sensor to measure accurately its position.
 
 <img src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/112c5c70-dd97-47b0-b35a-69923aff4df3" width="200">
 
@@ -43,7 +45,15 @@ These targets are provided with the theodolite and can be placed on any object. 
 Thus, if it detects a new target near another target, it can change the target to be measured automatically.
 The performance is lower with this type of target (reduced distance and precision). This is why we prefer to use them to calibrate theodolite over short distances, rather than to use them for distant measurements.
 
-The target that we will most often used to track our robotic platform is a 360° prism.
+#### Active Prism
+
+The target that we will most often used to track our robotic platform is a MultiTrack Target ([MT1000](https://positioningsolutions.com/products/trimble-mt1000-active-track-prism-for-s-sps-rts-series-robotic-total-stations?srsltid=AfmBOopr3eU-f2QND3nkBuykc77YJ_wEew2_fSDyEZXsLlsSqARhQB5q)) active 360° prism.
+
+Specs:
+
+• Target height: 135 mm
+
+• Prism constant: +10 mm
 
 <img src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/d7fb935b-aad4-4d8f-aa22-9b76ab57543b" width="200">
 
