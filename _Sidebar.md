@@ -24,7 +24,7 @@
 
 * [[Warthog Teach and Repeat (ROS1)]]
 * [[Warthog Teach and Repeat (ROS2)]]
-* [[Deployment of Robotic Total Stations (RTS)]]
+* [[Deployment of Robotic Total Stations (RTS)]] (Outdated, WIP)
 * [[GNSS Real‐Time Kinematic (RTK)]]
 * [[Emlid Data Postprocessing (PPK)]]
 * [[Zenoh Installation]]
