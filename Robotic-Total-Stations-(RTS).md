@@ -24,7 +24,7 @@ The theodolite we use is a Trimble Total Station ([S7](https://trl.trimble.com/d
 
 <img src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/a6e98be8-fda6-4121-9ed9-619be0a8783c" width="200">
 
-A digital tablet is attached to the theodolite.
+A digital tablet is attached to the theodolite (Trimble CU Controller).
 This tablet has a windows OS with Trimble Access software that allows communicating commands to the
 theodolite. The theodolite can take into account different means of communication: Bluetooth, Radio and USB. Bluetooth mode can be direct
 (computer to theodolite via Trimble Access). This Bluetooth mode can also be used for indirect communication to the theodolite. In this case, a Trimble TDL 2.4 relay should be used to link the computer to the theodolite.
