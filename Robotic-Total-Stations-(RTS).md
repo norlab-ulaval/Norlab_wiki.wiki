@@ -47,7 +47,7 @@ The performance is lower with this type of target (reduced distance and precisio
 
 #### Active Prism
 
-The target that we will most often used to track our robotic platform is a MultiTrack Target ([MT1000](https://positioningsolutions.com/products/trimble-mt1000-active-track-prism-for-s-sps-rts-series-robotic-total-stations?srsltid=AfmBOopr3eU-f2QND3nkBuykc77YJ_wEew2_fSDyEZXsLlsSqARhQB5q)) active 360° prism.
+The target that we will most often used to track our robotic platform is a MultiTrack Target ([MT1000](https://positioningsolutions.com/products/trimble-mt1000-active-track-prism-for-s-sps-rts-series-robotic-total-stations?srsltid=AfmBOopr3eU-f2QND3nkBuykc77YJ_wEew2_fSDyEZXsLlsSqARhQB5q)) active 360° prism. **A single prism cost around 5,000$ so be careful with it !**
 
 Specs:
 
