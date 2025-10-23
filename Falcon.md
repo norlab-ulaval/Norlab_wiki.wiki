@@ -1,0 +1,16 @@
+This page documents the assembly and configuration of a custom drone (Falcon), which had the following the requirements:
+- Payload capacity: > 1 kg  
+- Flight autonomy: > 30 minutes  
+- Video transmission: 30 fps @ 1080p  
+- Teleoperation range: > 5 km  
+- Integration with ROS2 (Robot Operating System)  
+- GPS-RTK localization  
+- Capable of operating in moderate winter conditions 
+
+The documentation is split in multiple pages for clarity: 
+- [[Hardware Selection|Hardware Selection (Falcon)]]
+- [[Mechanical Considerations|Mechanical Considerations (Falcon)]]
+- [[Electrical Schematics|Electrical Schematics (Falcon)]]
+- [[Firmware Configuration|Firmware Configuration (Falcon)]]
+- [[Companion Computer|Companion Computer (Falcon)]]
+- [[Useful Tools|Useful Tools (Falcon)]]
