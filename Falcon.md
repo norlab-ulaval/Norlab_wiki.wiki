@@ -1,5 +1,6 @@
+## Introduction
 This page documents the assembly and configuration of a custom drone (Falcon), which had the following the requirements:
-- Payload capacity: > 1 kg  
+- Payload capacity: ~ 3 kg  
 - Flight autonomy: > 30 minutes  
 - Video transmission: 30 fps @ 1080p  
 - Teleoperation range: > 5 km  
@@ -7,6 +8,7 @@ This page documents the assembly and configuration of a custom drone (Falcon), w
 - GPS-RTK localization  
 - Capable of operating in moderate winter conditions 
 
+## Table of Content
 The documentation is split in multiple pages for clarity: 
 - [[Hardware Selection|Hardware Selection (Falcon)]]
 - [[Mechanical Considerations|Mechanical Considerations (Falcon)]]
