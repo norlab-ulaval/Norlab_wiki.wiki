@@ -64,3 +64,16 @@ The final choice was the [MAD Components 4008 IPE (380KV)](https://mad-motor.com
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/abbee64f-5920-4e39-a9c8-1322996f5976" />
 
 
+## Electronic Speed Controllers
+
+ESCs are chosen based on the following criterion:
+* Needs to be suitable for the selected motors and batteries
+* Should ideally fit inside the drone's arms (inside diameter: 18 mm)
+* Firmware should support bidirectional DSHOT for telemetry feedback
+
+The selected ESCs are the ones that also come with the extended kit by Holybro, [Tekko32 F4 45A](https://holybro.com/products/tekko32-f4-45a-esc). It comes with the recent AM32 firmware, which is suitable for telemetry readings. 
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b565badb-8cd3-474e-98ea-0c2b6ab864a2" />
+
+> Note: I had some issues with the ESCs at first, as they would not spin fast enough for the drone to takeoff. See [[Encountered Issues|Encountered Issues (Falcon)]] for the details of how to modify the parameters. 
+
