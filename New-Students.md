@@ -81,6 +81,7 @@ Here are the first things you need to know to start your Master / PhD on the rig
    * The first iteration will have a LOT of corrections. Don’t feel bad. Don’t feel intimidated.
    * The following ones will have exponentially-decreasing number of corrections.
 * Read the following sites:
+   * [How to generate matplotlib figure that fit in latex documents](https://duetosymmetry.com/code/latex-mpl-fig-tips/)
    * [Weasel_word](https://en.wikipedia.org/wiki/Weasel_word)
    * [How to write a good abstract](https://users.ece.cmu.edu/~koopman/essays/abstract.html)
    * [To help you figure out what goes into an introduction vs. what goes into prior work](https://cs.stanford.edu/people/widom/paper-writing.html)
