@@ -19,3 +19,7 @@ Newer ESCs like the one we use support firmwares such as BLHeli32 or AM32 (our c
 The ESCs are currently connected to the MAIN outputs, which mean they don't support DSHOT at all. We could connect them to AUX outputs instead, but there is 8 motors and 6 AUX ports...
 
 One solution for a future iteration of the drone would be to get aa flight controller that supports 8 DSHOT connections, like [this one](https://docs.px4.io/main/en/flight_controller/nxp_mr_vmu_rt1176).
+
+
+## UART communication between Jetson and Pixhawk
+TODO
