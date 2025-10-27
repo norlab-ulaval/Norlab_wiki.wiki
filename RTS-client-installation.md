@@ -1,0 +1,31 @@
+The client used to controll the Robotic Total Station (RTS) is a raspberry pi zero 2W with a Waveshare SX126X LoRa Hat for communication.
+OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use ARM32 since the SDK is meant for that architecture).
+
+# Installation
+
+```
+sudo apt install git -y
+sudo apt install cmake -y
+```
+
+```
+ssh-keygen -t ed25519 -C norlab@norlab.ulaval.ca -q -N ""
+eval $(ssh-agent -s)
+ssh-add ~/.ssh/id_ed25519
+cat ~/.ssh/id_ed25519.pub
+git config --global user.email norlab@norlab.ulaval.ca
+git config --global user.name Norlab Team
+```
+Then add this ssh key in Git Hub norlab account.
+
+```
+mkdir ~/repos & cd ~/repos
+git clone git@github.com:norlab-ulaval/theodolite_interface.git
+git clone git@github.com:norlab-ulaval/theodolite_client.git
+cd theodolite_interface
+./build.sh
+cd ../theodolite_client
+mkdir build & cd build
+cmake ..
+make
+```
