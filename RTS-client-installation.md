@@ -6,6 +6,16 @@ OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use
 ```
 sudo apt install git -y
 sudo apt install cmake -y
+sudo apt install libusb-1.0-0-dev -y
+sudo apt-get install libwiringpi-dev -y
+git clone https://github.com/WiringPi/WiringPi.git
+cd WiringPi
+sudo ./build
+```
+Verify WiringPi installation:
+```
+gpio -v
+gpio readall
 ```
 
 ```
