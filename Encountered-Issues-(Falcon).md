@@ -22,7 +22,7 @@ One solution for a future iteration of the drone would be to get aa flight contr
 
 
 ## UART communication between Jetson and Pixhawk
-TODO
+The Jetson dev-kit carrier boards (Xavier NX, Orin Nano, etc.) use an auto-direction level shifter (TXB0108 or similar) on the GPIO/UART lines that has very weak DC drive. That translator will not reliably drive a line that already has relatively strong pull-ups/pull-downs (the TXB0108 datasheet warns external pull resistors must be > ~50 kΩ). Cube/telemetry ports on Pixhawk/Cube have pull resistances that can be much lower, so the Jetson’s TX never pulls the line to a valid logic low/high for the Cube. In short: the Jetson’s on-board translator can't push strongly enough into the Cube’s pull network.
 
 ## Raspicam Not Detected
 TODO
