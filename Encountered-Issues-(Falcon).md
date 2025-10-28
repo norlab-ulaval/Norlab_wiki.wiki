@@ -23,3 +23,6 @@ One solution for a future iteration of the drone would be to get aa flight contr
 
 ## UART communication between Jetson and Pixhawk
 TODO
+
+## Raspicam Not Detected
+TODO
