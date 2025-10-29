@@ -28,7 +28,7 @@ SHARE_FOLDER=mamba-demo
 NAS_USERNAME=norlab
 NAS_PASSWORD=<insert password>
 mkdir -p /mnt/nas
-sudo mount -t cifs "//192.168.3.99/$SHARE_FOLDER" "/mnt/nas" -o username=$NAS_USERNAME,password=$NAS_PASSWORD,iocharset=utf8,file_mode=0777,dir_mode=0777,nounix
+sudo mount -t cifs "//192.168.3.70/$SHARE_FOLDER" "/mnt/nas" -o username=$NAS_USERNAME,password=$NAS_PASSWORD,iocharset=utf8,file_mode=0777,dir_mode=0777,nounix
 ```
 
 ## Auto-mounting the NAS
