@@ -18,6 +18,35 @@ gpio -v
 gpio readall
 ```
 
+Confirm that the usb port is enabled:
+```
+lsmod | grep dwc2
+```
+If no output:
+```
+sudo modprobe dwc2
+```
+Plug a total station and use:
+```
+lsusb
+```
+You should see:
+
+---
+# Create udev rule
+```shell
+sudo micro /etc/udev/rules.d/10-trimble.rules
+```
+```ini
+SUBSYSTEM=="usb", ATTR{idProduct}=="0101", ATTR{idVendor}=="099e", MODE="0666", GROUP="users", SYMLINK+="theodolyte"
+```
+```
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+ls -l /dev/theodolyte
+```
+---
+
 ```
 ssh-keygen -t ed25519 -C norlab@norlab.ulaval.ca -q -N ""
 eval $(ssh-agent -s)
