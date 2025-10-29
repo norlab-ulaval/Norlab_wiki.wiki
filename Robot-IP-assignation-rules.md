@@ -19,14 +19,14 @@ Those numbers are the `ROS_DOMAIN_ID` of each robot. It also represents the thir
 
 On the router of each robot, you can assign a specific IP to your computer. This is the assignation of the last digit of the IP adress.
 
-Nicolas Samson: 25
-Effie: 28
-Damien: 35
-William Dubois: 42
-Matej: 66
-Oli: 91
-Tommy: 93
-JM: 99
-Nassim: 31
-William Fecteau: 69
-Sasquatch NAS: 70
+- Nicolas Samson: 25
+- Effie: 28
+- Damien: 35
+- William Dubois: 42
+- Matej: 66
+- Oli: 91
+- Tommy: 93
+- JM: 99
+- Nassim: 31
+- William Fecteau: 69
+- Sasquatch NAS: 70
