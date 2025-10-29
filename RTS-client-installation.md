@@ -3,7 +3,7 @@ OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use
 
 # Installation
 
-```
+```shell
 sudo apt install git -y
 sudo apt install cmake -y
 sudo apt install libusb-1.0-0-dev -y
@@ -13,41 +13,41 @@ cd WiringPi
 sudo ./build
 ```
 Verify WiringPi installation:
-```
+```shell
 gpio -v
 gpio readall
 ```
 
 Confirm that the usb port is enabled:
-```
+```shell
 lsmod | grep dwc2
 ```
 If no output:
-```
+```shell
 sudo modprobe dwc2
 ```
 Plug a total station and use:
-```
+```shell
 lsusb
 ```
 You should see:
 
 ---
-# Create udev rule
+## Create udev rule
 ```shell
 sudo micro /etc/udev/rules.d/10-trimble.rules
 ```
 ```ini
 SUBSYSTEM=="usb", ATTR{idProduct}=="0101", ATTR{idVendor}=="099e", MODE="0666", GROUP="users", SYMLINK+="theodolyte"
 ```
-```
+```shell
 sudo udevadm control --reload-rules
 sudo udevadm trigger
 ls -l /dev/theodolyte
 ```
 ---
-
-```
+## Create SSH key for GitHub
+```shell
 ssh-keygen -t ed25519 -C norlab@norlab.ulaval.ca -q -N ""
 eval $(ssh-agent -s)
 ssh-add ~/.ssh/id_ed25519
@@ -57,7 +57,8 @@ git config --global user.name Norlab Team
 ```
 Then add this ssh key in Git Hub norlab account.
 
-```
+## SDK and theodolite_client
+```shell
 mkdir ~/repos & cd ~/repos
 git clone git@github.com:norlab-ulaval/theodolite_interface.git
 git clone git@github.com:norlab-ulaval/theodolite_client.git
@@ -67,4 +68,7 @@ cd ../theodolite_client
 mkdir build & cd build
 cmake ..
 make
+```
+```shell
+export LD_LIBRARY_PATH=/usr/local/lib/theodolite_interface:/home/robot/repos/theodolite_interface/lib:$LD_LIBRARY_PATH
 ```
