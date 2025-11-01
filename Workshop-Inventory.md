@@ -1,4 +1,10 @@
-## Workshop inventory spreadsheet [link](https://ulavaldti-my.sharepoint.com/:x:/g/personal/efdau_ulaval_ca/EZs6PzaWf3ZJgrMlgv_kQdkB8LNrNj5vKD7B4p11Tixs-A?e=Na44PT)
+## Inventory Spreadsheet
+
+We keep a list of the **standard components** for the workshop to simplify reordering. 
+
+⚠️ [**SPREADSHEET LINK**](https://ulavaldti-my.sharepoint.com/:x:/g/personal/efdau_ulaval_ca/EZs6PzaWf3ZJgrMlgv_kQdkB8LNrNj5vKD7B4p11Tixs-A?e=Na44PT)
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/b9caca04-350d-4a51-833c-bbb02e7447ce" />
 
 ***
 ## Mechanical inventory
