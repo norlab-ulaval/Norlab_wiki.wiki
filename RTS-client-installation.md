@@ -22,6 +22,17 @@ Verify WiringPi installation:
 gpio -v
 gpio readall
 ```
+---
+Verify serial interface status:
+```
+sudo raspi-config
+```
+→ Interface Options → Serial
+
+“Login shell over serial?” → No
+
+“Enable serial port hardware?” → Yes
+Then reboot.
 
 Confirm that the usb port is enabled:
 ```shell
