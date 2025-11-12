@@ -26,3 +26,12 @@ The selected 20 Ah battery is pretty heavy is bulky, and we have to secure it pr
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/8bffc667-f697-4668-a84e-22f52246fa09" />
 
 The battery is constrained in all directions but one and is secured with a velcro tie in the front. The mating XT90 connector on the frame is held tightly with two 3D printed parts to make it convenient to plug and unplug. Finally, the second version of this battery enclosure integrates the [laser range finder](https://www.sparkfun.com/lidar-lite-v3hp.html) that was added to better estimate relative altitude from the ground.
+
+
+## GNSS Antenna
+
+The placement of the GNSS antenna is really important as it needs to be unoccluded by other parts and also far from the electromagnetic interferences of the motors. However, we don't want it to be too high as it would take the hit directly in case of a crash. Hence, the below support was designed to put it just above everything else and not in the way of the protective shell. 
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/efee30d4-6a34-4966-b1a9-fc3d0ae8c485" />
+
+The part is fitted with [heat-set inserts](https://www.mcmaster.com/products/heat-set-inserts/tapered-heat-set-inserts-for-plastic-7/) to avoid too many nuts that would have been tedious to tighten. 
