@@ -4,16 +4,16 @@ This section will detail the mechanical design and considerations taken to ensur
 
 A full CAD is available in the Norlab's Onshape team shared projects at [this link](https://cad.onshape.com/documents/b1e260c0bcf2aa18e597be64).
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/3c106bc6-f599-4320-9cdd-58941197fc8a" />
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/e8cb63cd-bd33-4bbc-86ca-7f217ac883f5" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/3c106bc6-f599-4320-9cdd-58941197fc8a" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/e8cb63cd-bd33-4bbc-86ca-7f217ac883f5" />
 
 
 ## Motor mounts
 
 The motor mounts were custom designed to make a coaxial octocopter configuration from a quadcopter frame. The initial version was 3D printed and broke in mid-air so it is strongly advisable to avoid that. After this unfortunate event and discussion with machinists, we converged towards two aluminum laser cut parts to hold the motors and 3D printed middle parts to fit around the arms, which makes them strong and cheap to produce. 
 
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/5184a88c-6906-4d22-966f-01e0e00156c1" />
-<img height="400" alt="image" src="https://github.com/user-attachments/assets/ced48081-5278-4424-8415-5f6ef492f5e5" />
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/5184a88c-6906-4d22-966f-01e0e00156c1" />
+<img height="350" alt="image" src="https://github.com/user-attachments/assets/ced48081-5278-4424-8415-5f6ef492f5e5" />
 
 
 A 1 mm gap was voluntarily left in the middle of the sandwich to allow squeezing tight on the drone's arm and make sure it holds. A hole was drilled in the arm on the top to insert a safety screw. This one only ensures that the motors won't turn around the arm and can't pull out of it. All the screws used for this design are M4 and the nuts at the bottom are [nylon-insert locknuts](https://www.mcmaster.com/products/nylock-nuts/nylon-insert-locknuts-2~~/) to sustain vibrations. The slot under the motors allows fitting any motor with a bolt pattern radius between 16 and 25 mm. The rear part protects the wires in case of a crash.
