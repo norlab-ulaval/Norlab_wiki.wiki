@@ -46,4 +46,18 @@ A protective shell was printed to protect the electronic components from the ele
 
 The shell is held by two [M3 thumb screws](https://www.mcmaster.com/92545a111/) at the bottom with custom fixations seen in light orange. At the top, the shell sits on three pillars (one was cut to with a cable) to protect the Jetson in the event of a shock. The drone was tested in light rain and snow, and experienced some crashes with this shell without any issue.  
 
-## Mistakes to avoid
+
+## Electronics
+
+The electronics are stacked in the middle of the drone, with the Doodle Radio at the bottom, enclosed in a 3D printed part, the Flight Controller in the middle and the Companion Computer on top. 
+
+<img width="600" alt="falcon_layers" src="https://github.com/user-attachments/assets/520b0b92-e21c-48fc-aa89-5a95412059f7" />
+
+
+## Design Flaws
+
+Over the course of the project, we noticed some flaws with the mechanical design of the base frame and the selected components.
+
+* **Foldable props** are great in paper as they are more convenient for storage, but in practice they are less stable in flight, as they lose thrust due to folding every time the motor accelerate or decelerate. Hence, we switched to [rigid propellers](https://ca.robotshop.com/products/t-motor-16-54-carbon-fiber-propeller-pair), which are also conveniently cheaper. 
+
+* **Foldable arms** are similarly convenient for storage, but again they pose a risk in flight. Indeed, if the hinge screw is loose, the arms can shake even if you tight the outer ring to the maximum. Also, we often noticed that the outer ring loosens when in the air, which could lead to a catastrophic event. Hence, users should be mindful of this flaw and a future build should avoid these folding mechanisms altogether. 
