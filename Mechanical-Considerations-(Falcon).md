@@ -35,3 +35,15 @@ The placement of the GNSS antenna is really important as it needs to be unocclud
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/efee30d4-6a34-4966-b1a9-fc3d0ae8c485" />
 
 The part is fitted with [heat-set inserts](https://www.mcmaster.com/products/heat-set-inserts/tapered-heat-set-inserts-for-plastic-7/) to avoid too many nuts that would have been tedious to tighten. 
+
+
+## Protective Shell
+
+A protective shell was printed to protect the electronic components from the elements (rain, snow) and potential crashes. It is precisely shaped to fit the frame, arms and components, as shown on the pictures below.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/67430bf0-3bb7-4cc0-89ec-a6a655acb5b4" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/bdf187e9-26fc-49f8-b1f2-d554f9b21fd2" />
+
+The shell is held by two [M3 thumb screws](https://www.mcmaster.com/92545a111/) at the bottom with custom fixations seen in light orange. At the top, the shell sits on three pillars (one was cut to with a cable) to protect the Jetson in the event of a shock. The drone was tested in light rain and snow, and experienced some crashes with this shell without any issue.  
+
+## Mistakes to avoid
