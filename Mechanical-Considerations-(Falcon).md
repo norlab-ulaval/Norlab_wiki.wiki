@@ -1,0 +1,28 @@
+## Introduction
+
+This section will detail the mechanical design and considerations taken to ensure safe flight. 
+
+A full CAD is available in the Norlab's Onshape team shared projects at [this link](https://cad.onshape.com/documents/b1e260c0bcf2aa18e597be64).
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/3c106bc6-f599-4320-9cdd-58941197fc8a" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/e8cb63cd-bd33-4bbc-86ca-7f217ac883f5" />
+
+
+## Motor mounts
+
+The motor mounts were custom designed to make a coaxial octocopter configuration from a quadcopter frame. The initial version was 3D printed and broke in mid-air so it is strongly advisable to avoid that. After this unfortunate event and discussion with machinists, we converged towards two aluminum laser cut parts to hold the motors and 3D printed middle parts to fit around the arms, which makes them strong and cheap to produce. 
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/5184a88c-6906-4d22-966f-01e0e00156c1" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/ced48081-5278-4424-8415-5f6ef492f5e5" />
+
+
+A 1 mm gap was voluntarily left in the middle of the sandwich to allow squeezing tight on the drone's arm and make sure it holds. A hole was drilled in the arm on the top to insert a safety screw. This one only ensures that the motors won't turn around the arm and can't pull out of it. All the screws used for this design are M4 and the nuts at the bottom are [nylon-insert locknuts](https://www.mcmaster.com/products/nylock-nuts/nylon-insert-locknuts-2~~/) to sustain vibrations. The slot under the motors allows fitting any motor with a bolt pattern radius between 16 and 25 mm. The rear part protects the wires in case of a crash.
+
+
+## Battery Enclosure
+
+The selected 20 Ah battery is pretty heavy is bulky, and we have to secure it properly and make sure its weight is centered on the frame. In this regard, a custom enclosure was designed to hold the battery on the bottom plate of the frame, as shown in the image below. 
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/8bffc667-f697-4668-a84e-22f52246fa09" />
+
+The battery is constrained in all directions but one and is secured with a velcro tie in the front. The mating XT90 connector on the frame is held tightly with two 3D printed parts to make it convenient to plug and unplug. Finally, the second version of this battery enclosure integrates the [laser range finder](https://www.sparkfun.com/lidar-lite-v3hp.html) that was added to better estimate relative altitude from the ground.
