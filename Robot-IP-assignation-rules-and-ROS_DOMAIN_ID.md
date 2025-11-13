@@ -15,6 +15,7 @@ Those numbers are the `ROS_DOMAIN_ID` of each robot. It also represents the thir
 | Husky              | 7             | 192.168.7.X                              |
 | F1tenth 1 (Blitz)  | 8             | 192.168.8.X                              |
 | F1tenth 2 (Renegade)| 9            | 192.168.9.X                              |
+| WEASEL | 10        | 10            | 192.168.10.X                             |
 | Cube               | 11            | 192.168.11.X                             |
 | Sphere             | 13            | 192.168.13.X                             |
 | Altimeter Rig      | 17            | 192.168.17.X                             |
