@@ -16,7 +16,7 @@
 * [[Hedgehog]]
 * [[Falcon]]
 * [[SSH Config]]
-* [[mobile lab]]
+* [[Mobile lab]]
 <!--* [[Common problems Warthog]]-->
 </details>
 
