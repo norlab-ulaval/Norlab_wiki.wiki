@@ -116,7 +116,7 @@ export LD_LIBRARY_PATH=/usr/local/lib/theodolite_interface:/home/robot/repos/the
 
 ---
 
-# Starting service
+## Starting service
 
 ```shell
 sudo micro /etc//etc/systemd/system/theodolite.service
