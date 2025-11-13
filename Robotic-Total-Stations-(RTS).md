@@ -82,7 +82,7 @@ with the theodolite, which will allow us to save the data at distance.
 ### Master
 A Raspberry Pi (3 model B+) master running Ubuntu 22.04 LTS is installed in the [[Warthog]] at the `ip` the `192.168.3.7`, accessible through ssh via `warthog-rpi-master`.
 The `master` is time synchronized with the `high-level` using [[Time Synchronization (PTP)]].
-The setup and installation guide of the master can be found [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Total-station-master-installation).
+The setup and installation guide of the master can be found at [[RTS master installation]].
 
 The main package running is [theodolite_master](https://github.com/norlab-ulaval/theodolite_master) on ROS2 `humble` which handles the LoRa communication of the measurements between the different total stations' clients and transmits it to the `warthog-high-level` under the topic `/theodolite_master` based on the raw topic `/theodolite_data` and its [theodolite_node_msgs](https://github.com/norlab-ulaval/theodolite_node_msgs) custom messages.
 
@@ -92,7 +92,7 @@ The credentials for logging in the master are the following:
 • Password: you know what
 
 ### Clients
-There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of a tracked prism from a total station to the master at 2.5Hz.
+There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of a tracked prism from a total station to the master at 2.5Hz.The setup and installation guide of the master can be found at [[RTS client installation]].
 
 The credentials for logging in the clients are the following:
 
