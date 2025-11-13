@@ -106,6 +106,10 @@ mkdir build & cd build
 cmake ..
 make
 ```
+Open the bashrc and copy the `LIBRARY_PATH` (WIP to fix)
 ```shell
+micro ~/.bashrc
+```
+```bash
 export LD_LIBRARY_PATH=/usr/local/lib/theodolite_interface:/home/robot/repos/theodolite_interface/lib:$LD_LIBRARY_PATH
 ```
