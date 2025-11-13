@@ -92,13 +92,20 @@ The credentials for logging in the master are the following:
 • Password: you know what
 
 ### Clients
-
-There are 3 Raspberry Pi (3 model B+) clients running Ubuntu Mate 18.04.2. The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable. This system enable the recordings of measurements of a tracked prism from the total station to the master.
+There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of a tracked prism from a total station to the master at 2.5Hz.
 
 The credentials for logging in the clients are the following:
 
-• User: pi
+• User: robot
 • Password: you know what
+
+Old version:
+> There are 3 Raspberry Pi (3 model B+) clients running Ubuntu Mate 18.04.2. The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable. This system enable the recordings of measurements of a tracked prism from the total station to the master.
+>
+> The credentials for logging in the clients are the following:
+>
+> • User: pi
+> • Password: you know what
 
 
 ## Real-time acquisition
