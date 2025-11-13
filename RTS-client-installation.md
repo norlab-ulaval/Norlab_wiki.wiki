@@ -19,6 +19,19 @@ OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use
  - Unplug the LoRa module and put back the M1 jumper
 ---
 
+# Pi Zero Boot
+```shell
+sudo micro /boot/firmware/config.txt
+```
+At the end of the file in the section all copy paste the following:
+```txt
+[all]
+dtoverlay=dwc2,dr_mode=host
+dtoverlay=pitft28-capacitive,rotate=90,speed=3200000,fps=20
+dtoverlay=disable-bt
+enable_uart=1
+```
+
 # Installation
 
 ```shell
@@ -28,17 +41,7 @@ sudo apt install git -y
 sudo apt install cmake -y
 sudo apt install python3-pip -y
 sudo apt install python3-serial
-sudo apt install libusb-1.0-0-dev -y
-sudo apt-get install libwiringpi-dev -y
-git clone https://github.com/WiringPi/WiringPi.git
-cd WiringPi
-sudo ./build
-pip3 install 
-```
-Verify WiringPi installation:
-```shell
-gpio -v
-gpio readall
+#sudo apt install libusb-1.0-0-dev -y
 ```
 ---
 Verify serial interface status:
@@ -91,7 +94,7 @@ git config --global user.name Norlab Team
 ```
 Then add this ssh key in Git Hub norlab account.
 
-## SDK and theodolite_client
+## [Theodolite SDK](https://github.com/norlab-ulaval/theodolite_interface) and [Theodolite Client](https://github.com/norlab-ulaval/theodolite_client)
 ```shell
 mkdir ~/repos & cd ~/repos
 git clone git@github.com:norlab-ulaval/theodolite_interface.git
