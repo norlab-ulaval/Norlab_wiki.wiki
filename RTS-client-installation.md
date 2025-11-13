@@ -113,3 +113,37 @@ micro ~/.bashrc
 ```bash
 export LD_LIBRARY_PATH=/usr/local/lib/theodolite_interface:/home/robot/repos/theodolite_interface/lib:$LD_LIBRARY_PATH
 ```
+
+---
+
+# Starting service
+
+```shell
+sudo micro /etc//etc/systemd/system/theodolite.service
+```
+Copy Paste the following file:
+```
+[Unit]
+Description=Theodolite Client Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/robot/repos/theodolite_client/build/
+ExecStart=/bin/bash -lc '/home/robot/repos/theodolite_client/build/theodolite_client 1 1 0 1 1'
+Restart=always
+StartLimitIntervalSec=0
+StartLimitBurst=0
+User=robot
+Environment=HOME=/home/robot
+
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```shell
+sudo systemctl daemon-reload
+sudo systemctl restart theodolite.service
+sudo systemctl status theodolite.service
+```
