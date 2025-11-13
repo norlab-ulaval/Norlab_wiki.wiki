@@ -1,5 +1,23 @@
-The client used to controll the Robotic Total Station (RTS) is a raspberry pi zero 2W with a Waveshare SX126X LoRa Hat for communication.
+The client used to controll the Robotic Total Station (RTS) is a raspberry pi zero 2W with a [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) for communication.
 OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use ARM32 since the SDK is meant for that architecture).
+
+---
+# LoRa Module Setup
+- On Windows OS install the [LoRa Module Driver](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip) from [CP210x USB to UART Bridge VCP Drivers](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads).
+- Decompress the ZIP file > right-click on silabser.inf > Install.
+- Download the software [RF_settings](https://files.waveshare.com/upload/8/8d/RF_Setting%28E22-E90%28SL%29%29_V1.0.zip)
+- Remove the M1 Jumper on the LoRa module
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/e9ca69f8-acea-4d65-87d0-50a6863114a1" />
+
+- Plug the LoRa module in your USB port
+- Launch RF Settings Software > Select COM port > Open > Get
+- Use the following settings > Set Params > Close
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ab8187c6-053e-4b72-a0bf-dab656a9481a" />
+
+ - Unplug the LoRa module and put back the M1 jumper
+---
 
 # Installation
 
