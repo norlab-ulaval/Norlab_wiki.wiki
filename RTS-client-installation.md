@@ -33,14 +33,14 @@ enable_uart=1
 ```
 
 # Installation
-
+Install requirements:
 ```shell
 sudo apt update
 sudo apt install nmcli
 sudo apt install git -y
 sudo apt install cmake -y
 sudo apt install python3-pip -y
-sudo apt install python3-serial
+#sudo apt install python3-serial
 #sudo apt install libusb-1.0-0-dev -y
 ```
 ---
@@ -94,9 +94,22 @@ git config --global user.name Norlab Team
 ```
 Then add this ssh key in Git Hub norlab account.
 
+---
+
+## [Serial](https://github.com/norlab-ulaval/cpp_serial)
+```shell
+cd ~ && mkdir -p repos && cd repos/
+git clone git@github.com:norlab-ulaval/cpp_serial.git
+cd cpp_serial/
+cmake -S . -B build
+cmake --build build -j
+sudo cmake --install build --prefix /usr/local
+```
+---
+
 ## [Theodolite SDK](https://github.com/norlab-ulaval/theodolite_interface) and [Theodolite Client](https://github.com/norlab-ulaval/theodolite_client)
 ```shell
-mkdir ~/repos & cd ~/repos
+cd ~/repos
 git clone git@github.com:norlab-ulaval/theodolite_interface.git
 git clone git@github.com:norlab-ulaval/theodolite_client.git
 cd theodolite_interface
