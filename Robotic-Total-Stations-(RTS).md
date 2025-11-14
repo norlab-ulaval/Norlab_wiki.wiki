@@ -166,6 +166,5 @@ a custom communication class which inherits from ICommunicator and implements th
 ICommunicator interface. The classes USBCommunicator and TCPCommunicator are two implementations of
 this interface. They are used in the SsiInstrument class in the Connect method.
 
-## Credits
-
-Those explanation were written by Maxime Vaidis on the 10th of June 2020, for more details on the ROS node functionalities check the [pdf version](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/theodolite_report.pdf).
+# PDF
+A report was created on June 10 2020, detailing the old [RTS_ROS_node_Trimble](https://github.com/norlab-ulaval/RTS_ROS_node_Trimble) node functionalities check the [pdf version](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/theodolite_report.pdf).
