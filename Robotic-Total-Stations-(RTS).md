@@ -137,7 +137,7 @@ done in order to test and explore what type of interfacing could be done with th
 lab, which are 3 Trimble TotalStation S7. In other words, the main program now consists of a small sequence of
 commands that are sent to the theodolite before terminating.
 
-This was implemented by Maxime Vaidis, a most recent version have been separated into 3 repositories ([theodolite_master](https://github.com/norlab-ulaval/theodolite_master), (theodolite_client)[https://github.com/norlab-ulaval/theodolite_client] and [theodolite_interface](https://github.com/norlab-ulaval/theodolite_interface)):
+This was implemented by Maxime Vaidis, a most recent version have been separated into 3 repositories ([theodolite_master](https://github.com/norlab-ulaval/theodolite_master), [theodolite_client](https://github.com/norlab-ulaval/theodolite_client) and [theodolite_interface](https://github.com/norlab-ulaval/theodolite_interface)):
 > In the [theodolite node ROS package](https://github.com/norlab-ulaval/RTS_ROS_node_Trimble), these libraries are in the lib directory. The .h header files that use its
 > libraries are in the include directory. To use these precompiled libraries, .cpp and .h files were created in the
 > src directory. These files are from an SDK provided by Trimble. We will detail this in future subsections. The
