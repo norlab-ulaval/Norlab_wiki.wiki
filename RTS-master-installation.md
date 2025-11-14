@@ -73,7 +73,7 @@ name=master
 screen -r -S $name -X quit
 echo "Starting $name..."
 screen -dmS $name -L -Logfile /home/robot/.screen/$name.log \
-    bash -c "ros2 launch theodolite_master master.launch.py"
+    bash -c "ros2 launch norlab_robot theodolite.launch.py"
 
 sleep 1
 if screen -list | grep -q $name; then
@@ -83,6 +83,73 @@ else
     exit 1
 fi
 ```
+
+```shell
+sudo micro ~/ros2_ws/src/norlab_robot/launch/theodolite.launch.py
+```
+
+```
+import os
+from launch import LaunchDescription
+from launch_ros.actions import Node
+from ament_index_python.packages import get_package_share_directory
+
+
+def generate_launch_description():
+    share_folder = get_package_share_directory('norlab_robot')
+    config_file = os.path.join(share_folder, 'config', '_theodolite.yaml')
+
+    theodolite_master_launch = Node(
+        package="theodolite_master",
+        executable="theodolite_master",
+        name="theodolite_master",
+        output="screen",
+        parameters=[config_file],
+    )
+    
+    theodolite_pose_node = Node(
+        package='theodolite_pose',
+        executable='theodolite_pose_node',
+        name='theodolite_pose_node',
+        output='screen',
+        parameters=[
+            config_file,
+            {'use_sim_time': True}
+        ]
+    )
+
+    return LaunchDescription([
+        theodolite_master_launch,
+        theodolite_pose_node
+    ])
+```
+
+```shell
+sudo micro ~/ros2_ws/src/norlab_robot/config/_theodolite.yaml
+```
+
+```
+/**:
+  theodolite_master:
+    ros__parameters:
+      number_of_theodolite: 1
+      polling_rate: 2.5
+      time_sync_rate: 0.1
+      alpha: 0.1
+      debug: False
+      port: "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0"
+      baudrate: 115200
+      timeout_ms: 30
+
+  theodolite_pose:
+    ros__parameters:
+      input_topic: "/theodolite_data"
+      output_topic: "/theodolite_pose"
+      reference_frame: "trajectory"
+      robot_frame: "prism3"
+      min_measurements: 3
+```
+
 ```
 sudo systemctl daemon-reload
 sudo systemctl enable launch_theodolite.sh
