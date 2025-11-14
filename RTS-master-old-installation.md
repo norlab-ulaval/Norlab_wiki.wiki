@@ -136,3 +136,53 @@ sudo apt-get install libwiringpi-dev
 cd ~/ros2_ws
 ./symlink_build.sh
 ```
+21. Install [rmwzenoh](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Zenoh-Installation)
+22. Create a service for zenoh:
+```shell
+sudo micro /etc/system/system/launch_theodolite.service
+```
+```
+[Unit]
+Description=Eclipse Zenoh RMW Router
+Documentation=https://github.com/ros2/rmw_zenoh
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=forking
+WorkingDirectory=/home/robot/
+ExecStart=/home/robot/launch_zenoh.sh
+KillMode=mixed
+KillSignal=SIGINT
+RestartKillSignal=SIGINT
+Restart=on-failure
+RestartSec=2
+User=robot
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=rmw_zenohd
+
+[Install]
+WantedBy=default.target
+```
+23. Create a service for theodolite_master:
+```shell
+sudo micro /etc/system/system/launch_theodolite.service
+```
+```
+[Unit]
+Description="Warthog RPi Master theodolite startup service"
+Requires=launch_zenoh.service
+After=launch_zenoh.service
+Wants=launch_zenoh.service
+
+[Service]
+User=robot
+ExecStart=/home/robot/launch_theodolite.sh
+RemainAfterExit=yes
+Restart=on-failure
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target
+```
