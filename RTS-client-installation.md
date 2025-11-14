@@ -130,13 +130,12 @@ After=network.target
 [Service]
 Type=simple
 WorkingDirectory=/home/robot/repos/theodolite_client/build/
-ExecStart=/bin/bash -lc '/home/robot/repos/theodolite_client/build/theodolite_client 1 1 0 1 1'
+ExecStart=/bin/bash -c 'source /home/robot/.bashrc && /home/robot/repos/theodolite_client/build/theodolite_client 1 1 0 1 1'
 Restart=always
 StartLimitIntervalSec=0
 StartLimitBurst=0
 User=robot
-Environment=HOME=/home/robot
-
+Environment=LD_LIBRARY_PATH=/usr/local/lib/theodolite_interface:/home/robot/repos/theodolite_interface/lib:$LD_LIBRARY_PATH
 
 [Install]
 WantedBy=multi-user.target
