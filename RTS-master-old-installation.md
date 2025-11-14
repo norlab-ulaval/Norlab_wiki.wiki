@@ -123,7 +123,7 @@ rosdep update
 18. Clone total station ros2 packages:
 ```
 cd ~/ros2_ws/src
-git clone git@github.com:norlab-ulaval/theodolite_master.git
+git clone git@github.com:norlab-ulaval/theodolite_master.git -b rpi_3B
 git clone git@github.com:norlab-ulaval/theodolite_node_msgs.git
 ```
 19. Install dependencies:
