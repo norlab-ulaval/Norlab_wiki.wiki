@@ -42,7 +42,7 @@ cd ~/ros2_ws && cb
 ```shell
 sudo micro /etc/systemd/system/launch_theodolite.service
 ```
-```
+```txt
 [Unit]
 Description="Theodolite Master Service"
 Requires=launch_zenoh.service
@@ -69,7 +69,7 @@ WantedBy=default.target
 ```shell
 sudo micro ~/ros2_ws/src/norlab_robot/scripts/startup/launch_theodolite.sh
 ```
-```
+```bash
 eval "$(cat /home/robot/.bashrc | tail -n +10)"
 sleep 2
 
@@ -94,7 +94,7 @@ fi
 sudo micro ~/ros2_ws/src/norlab_robot/launch/theodolite.launch.py
 ```
 
-```
+```python
 import os
 from launch import LaunchDescription
 from launch_ros.actions import Node
@@ -136,7 +136,7 @@ def generate_launch_description():
 sudo micro ~/ros2_ws/src/norlab_robot/config/_theodolite.yaml
 ```
 
-```
+```yaml
 /**:
   theodolite_master:
     ros__parameters:
