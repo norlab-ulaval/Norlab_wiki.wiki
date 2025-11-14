@@ -115,33 +115,23 @@ git config --global user.name Norlab Team
 ```
 Then add this ssh key in Git Hub norlab account.
 
-17. Install [Serial](https://github.com/norlab-ulaval/cpp_serial)
-```shell
-cd ~ && mkdir -p repos && cd repos/
-git clone git@github.com:norlab-ulaval/cpp_serial.git
-cd cpp_serial/
-cmake -S . -B build
-cmake --build build -j
-sudo cmake --install build --prefix /usr/local
-```
-
-18. Initialise rosdep:
+17. Initialise rosdep:
 ```
 sudo rosdep init
 rosdep update
 ```
-19. Clone total station ros2 packages:
+18. Clone total station ros2 packages:
 ```
 cd ~/ros2_ws/src
 git clone git@github.com:norlab-ulaval/theodolite_master.git
 git clone git@github.com:norlab-ulaval/theodolite_node_msgs.git
 ```
-20. Install dependencies:
+19. Install dependencies:
 ```
 sudo apt-get install libusb-1.0-0-dev
 sudo apt-get install libwiringpi-dev
 ```
-21. Build workspace:
+20. Build workspace:
 ```
 cd ~/ros2_ws
 ./symlink_build.sh
