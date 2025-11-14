@@ -1,3 +1,7 @@
+
+<img width="1028" height="609" alt="image" src="https://github.com/user-attachments/assets/ddc21815-fa6d-4970-8726-21843ea635c5" />
+
+
 ## Introduction
 
 In mobile robotics, it may be important to have reference data in order to compare and validate the results
@@ -22,7 +26,7 @@ accuracy and quantify its bias over time.
 
 The theodolite we use is a Trimble Total Station ([S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf)).
 
-<img src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/a6e98be8-fda6-4121-9ed9-619be0a8783c" width="200">
+<img width="218" height="448" alt="image" src="https://github.com/user-attachments/assets/dfa1073b-1f85-443c-b4cb-4fe8adfbae66" />
 
 A digital tablet is attached to the theodolite (Trimble CU Controller).
 This tablet has a windows OS with Trimble Access software that allows communicating commands to the
@@ -49,13 +53,11 @@ The performance is lower with this type of target (reduced distance and precisio
 
 The target that we will most often used to track our robotic platform is a MultiTrack Target ([MT1000](https://positioningsolutions.com/products/trimble-mt1000-active-track-prism-for-s-sps-rts-series-robotic-total-stations?srsltid=AfmBOopr3eU-f2QND3nkBuykc77YJ_wEew2_fSDyEZXsLlsSqARhQB5q)) active 360° prism. **A single prism cost around 5,000$ so be careful with it !**
 
+<img width="300" alt="prism" src="https://github.com/user-attachments/assets/2052622d-4fda-401b-8f38-17ff98c754c2" />
+
 Specs:
 
-• Target height: 135 mm
-
 • Prism constant: +10 mm
-
-<img src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/d7fb935b-aad4-4d8f-aa22-9b76ab57543b" width="200">
 
 This prism has many assets. First, it is possible to ask a theodolite to lock onto it. Theodolite will not change
 target during measurement. The prism contains a unique digital signature that guarantees this lock. This makes
