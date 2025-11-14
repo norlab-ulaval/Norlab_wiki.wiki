@@ -105,30 +105,43 @@ sudo chmod +x symlink_build.sh
 ```
 # Clone the packages needed:
 16. First we need to create the ssh key for Github:
+```shell
+ssh-keygen -t ed25519 -C norlab@norlab.ulaval.ca -q -N ""
+eval $(ssh-agent -s)
+ssh-add ~/.ssh/id_ed25519
+cat ~/.ssh/id_ed25519.pub
+git config --global user.email norlab@norlab.ulaval.ca
+git config --global user.name Norlab Team
 ```
-#!/bin/bash
-ssh-keygen -t rsa -b 4096 -C "edau@ulaval.ca"
-cat .ssh/id_rsa.pub
-```
-Add this key to Github: [new SSH key ](https://github.com/settings/keys).
+Then add this ssh key in Git Hub norlab account.
 
-17. Initialise rosdep:
+17. Install [Serial](https://github.com/norlab-ulaval/cpp_serial)
+```shell
+cd ~ && mkdir -p repos && cd repos/
+git clone git@github.com:norlab-ulaval/cpp_serial.git
+cd cpp_serial/
+cmake -S . -B build
+cmake --build build -j
+sudo cmake --install build --prefix /usr/local
+```
+
+18. Initialise rosdep:
 ```
 sudo rosdep init
 rosdep update
 ```
-18. Clone total station ros2 packages:
+19. Clone total station ros2 packages:
 ```
 cd ~/ros2_ws/src
 git clone git@github.com:norlab-ulaval/theodolite_master.git
 git clone git@github.com:norlab-ulaval/theodolite_node_msgs.git
 ```
-19. Install dependencies:
+20. Install dependencies:
 ```
 sudo apt-get install libusb-1.0-0-dev
 sudo apt-get install libwiringpi-dev
 ```
-20. Build workspace:
+21. Build workspace:
 ```
 cd ~/ros2_ws
 ./symlink_build.sh
