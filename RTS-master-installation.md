@@ -28,7 +28,7 @@ cmake -S . -B build
 cmake --build build -j
 sudo cmake --install build --prefix /usr/local
 ```
-## Theodolite Master & Theodolite Pose
+## [Theodolite Master](https://github.com/norlab-ulaval/theodolite_master) & [Theodolite Pose](https://github.com/norlab-ulaval/theodolite_pose)
 ```
 cd ~/ros2_ws/src
 git clone git@github.com:norlab-ulaval/theodolite_master.git
