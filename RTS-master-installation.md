@@ -1,6 +1,7 @@
 The master used to control to request the measurements from the clients is a [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) module for LoRa communication.
 
 ---
+
 # LoRa Module Setup
 - On Windows OS install the [LoRa Module Driver](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip) from [CP210x USB to UART Bridge VCP Drivers](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads).
 - Decompress the ZIP file > right-click on silabser.inf > Install.
@@ -35,6 +36,8 @@ git clone git@github.com:norlab-ulaval/theodolite_node_msgs.git
 git clone git@github.com:norlab-ulaval/theodolite_pose.git
 cd ~/ros2_ws && cb
 ```
+---
+
 # Service
 ```shell
 sudo micro /etc/systemd/system/launch_theodolite.service
@@ -62,6 +65,7 @@ WantedBy=default.target
 ```
 ---
 
+# Startup script
 ```shell
 sudo micro ~/ros2_ws/src/norlab_robot/scripts/startup/launch_theodolite.sh
 ```
@@ -83,7 +87,9 @@ else
     exit 1
 fi
 ```
+---
 
+# Launch script
 ```shell
 sudo micro ~/ros2_ws/src/norlab_robot/launch/theodolite.launch.py
 ```
@@ -123,7 +129,9 @@ def generate_launch_description():
         theodolite_pose_node
     ])
 ```
+---
 
+# Config file
 ```shell
 sudo micro ~/ros2_ws/src/norlab_robot/config/_theodolite.yaml
 ```
@@ -150,6 +158,9 @@ sudo micro ~/ros2_ws/src/norlab_robot/config/_theodolite.yaml
       min_measurements: 3
 ```
 
+---
+
+# Enable service
 ```
 sudo systemctl daemon-reload
 sudo systemctl enable launch_theodolite.sh
