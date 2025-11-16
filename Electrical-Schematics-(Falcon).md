@@ -14,6 +14,8 @@ Below is the full electrical schematic of the drone's components in a simplified
 
 The Kore Carrier Board is at the center of the drone. It was chosen to simplify wiring as it includes strategically placed motor outputs, all the exposed flight controller ports, power measurements and 5/12 V DC outputs. The Cube Orange+ is screwed directly in the middle. Detailed documentation about this board is available [here](https://docs.cubepilot.org/user-guides/carrier-boards/kore-carrier-board).
 
+The connectors used for Cube ports are [JST-GH](https://web.archive.org/web/20191003020420/http://www.jst-mfg.com/product/detail_e.php?series=105), while the carrier board power ports are [Molex Clik-Mate](https://www.molex.com/en-us/products/part-detail/5023800600).
+
 <img width="750" alt="image" src="https://github.com/user-attachments/assets/bc7ac33b-9403-4742-ad2a-f5d6db94902d" />
 
 
