@@ -38,13 +38,23 @@ On Falcon, the ESCs are tucked inside the four arms. Since there are two ESCs pe
 
 ## Doodle Labs Radio
 
-The Doodle Labs Radio requires 5V/3A DC power to operate. Hence, we did not use the integrated DC/DC of the carrier board and added a separate LM2596, connected to the battery output of the carrier board, which includes a protection fuse. The radio is also connected through Ethernet to the Jetson Orin Nano for communication with the base station. Finally, it is connected to the serial port Telem1 on the flight controller for a backup link if the Jetson is down. The full documentation of the device is available [here](https://techlibrary.doodlelabs.com/mini-oem-dual-band-mesh-rider-radio-915-mhz-and-2450-mhz-ism-bands).
+The Doodle Labs Radio requires 5V/3A DC power to operate. Hence, we did not use the integrated DC/DC of the carrier board and added a separate LM2596, connected to the battery output of the carrier board, which includes a protection fuse. The three connectors of the picture below respectively correspond to: 
+
+* Power input
+* Ethernet -> Jetson Nano
+* Serial -> Cube TELEM1 (as a backup link)
+
+The full documentation of the device is available [here](https://techlibrary.doodlelabs.com/mini-oem-dual-band-mesh-rider-radio-915-mhz-and-2450-mhz-ism-bands). 
 
 <img height="450" alt="image" src="https://github.com/user-attachments/assets/00cf30f5-b71b-4e35-9cf4-101e5e4efbbe" />
 
 
 ## Jetson Orin Nano
 
-The Jetson Orin Nano is also powered for a separate DC/DC converter, as it requires 19V/2A to operate.  The full documentation of the dev kit is available [here](https://developer.nvidia.com/embedded/learn/get-started-jetson-orin-nano-devkit).
+The Jetson Orin Nano is also powered for a separate DC/DC converter, as it requires 19V/2A to operate. As mentioned above, its Ethernet port is also connected to the Doodle Labs radio to communicate with the base station. Finally, it is linked to the flight controller through a telemetry UART connection. 
+
+> ⚠️ The UART on the Jetson was not strong enough to drive the RX pin of the Cube, hence we patched it with a small circuit, see [Encountered Issues](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Encountered-Issues-(Falcon)#uart-communication-between-jetson-and-pixhawk) page for details.
+
+The full documentation of the Jetson dev kit is available [here](https://developer.nvidia.com/embedded/learn/get-started-jetson-orin-nano-devkit).
 
 ## Raspberry Pi Camera
