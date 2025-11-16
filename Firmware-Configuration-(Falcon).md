@@ -23,11 +23,13 @@ Flashing a new firmware on a flight controller is easily done through [QGroundCo
 
 ## Initial Setup 
 
-Once the firmware is installed and flight controller rebooted, you should see more tabs in the Vehicle Setup section of QGC.
+Once the firmware is installed and flight controller rebooted, you should see more tabs in the Vehicle Setup section of QGC. This sections provides the proper links to documentation, as it is scattered between QGC and PX4 docs. 
 
-* Airframe
-* Radio
-* Sensors
-* Flight modes
-* Power 
-* Safety
+* [Airframe](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/airframe_px4.html)
+* [Radio](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/radio.html)
+* [Sensors](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/sensors_px4.html)
+* [Flight modes](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/flight_modes_px4.html)
+* [Power](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/power.html)
+* [Motors](https://docs.px4.io/main/en/config/actuators)
+* [Safety](https://docs.px4.io/main/en/config/safety#qgroundcontrol-safety-setup)
+* [Tuning](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/tuning_px4.html)
