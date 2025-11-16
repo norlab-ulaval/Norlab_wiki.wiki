@@ -51,7 +51,7 @@ The full documentation of the device is available [here](https://techlibrary.doo
 
 ## Jetson Orin Nano
 
-The Jetson Orin Nano is also powered for a separate DC/DC converter, as it requires 19V/2A to operate. As mentioned above, its Ethernet port is also connected to the Doodle Labs radio to communicate with the base station. Finally, it is linked to the flight controller through a telemetry UART connection. 
+The Jetson Orin Nano is also powered for a separate DC/DC converter, as it requires 19V/2A to operate. As mentioned above, its Ethernet port is also connected to the Doodle Labs radio to communicate with the base station. Finally, it is linked to the flight controller through a telemetry UART connection (TELEM2). 
 
 > ⚠️ The UART on the Jetson was not strong enough to drive the RX pin of the Cube, hence we patched it with a small circuit, see [Encountered Issues](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Encountered-Issues-(Falcon)#uart-communication-between-jetson-and-pixhawk) page for details.
 
