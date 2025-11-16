@@ -57,4 +57,9 @@ The Jetson Orin Nano is also powered for a separate DC/DC converter, as it requi
 
 The full documentation of the Jetson dev kit is available [here](https://developer.nvidia.com/embedded/learn/get-started-jetson-orin-nano-devkit).
 
+
 ## Raspberry Pi Camera
+
+The Raspberry Pi HQ Camera is directly powered by the Jetson's CSI connector. However, since the Jetson's CSI connector is 22-pin and the camera is 15-pin, we require an adaptor cable such as [this one](https://www.digikey.ca/en/products/detail/raspberry-pi/SC0004/12339168). Careful as there exist "Display Cables" which don't have the same pinout at all and will not work for the camera ([example](https://www.digikey.ca/en/products/detail/raspberry-pi/SC1129/21658260)).
+
+> See [Encountered Issues](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Encountered-Issues-(Falcon)#raspicam-not-detected) page for more details about how to connect the camera to the Jetson. 
