@@ -10,6 +10,24 @@ The drone's firmware is the code running on the flight controller (Cube Orange+)
 All things considered, and after testing both stacks, we decided to stick with PX4 for it's easier configuration, cleaner documentation and ROS2 integration. This page will explain all the changes to the default configuration made to Falcon. Recent params files are kept in a [**private repo**](https://github.com/norlab-ulaval/falcon_firmware_config).
 
 
+## Installing Firmware
+
+Flashing a new firmware on a flight controller is easily done through [QGroundControl](https://qgroundcontrol.com/).
+ 
+1. Launch QGC. 
+2. Go to Top Left > Vehicle Setup > Firmware
+3. Connect the flight controller to a PC using a USB cable
+4. Choose the latest stable release and press OK
+
+> More detailed can be found [here](https://docs.px4.io/main/en/config/firmware).
+
 ## Initial Setup 
 
+Once the firmware is installed and flight controller rebooted, you should see more tabs in the Vehicle Setup section of QGC.
 
+* Airframe
+* Radio
+* Sensors
+* Flight modes
+* Power 
+* Safety
