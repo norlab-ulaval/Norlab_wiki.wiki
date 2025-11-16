@@ -32,8 +32,8 @@ On Falcon, the ESCs are tucked inside the four arms. Since there are two ESCs pe
 
 > For ESC configuration, see the [Encountered Issues](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Encountered-Issues-%28Falcon%29#esc-badly-configured) page.
 
-<img height="320" alt="image" src="https://github.com/user-attachments/assets/743268b7-c468-4b01-a3fc-456a599363a2" />
-<img height="320" alt="image" src="https://github.com/user-attachments/assets/05d26a77-3300-401b-9102-5f7127dace9e" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/743268b7-c468-4b01-a3fc-456a599363a2" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/05d26a77-3300-401b-9102-5f7127dace9e" />
 
 
 ## Doodle Labs Radio
