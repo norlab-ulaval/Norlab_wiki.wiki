@@ -5,7 +5,7 @@ This page details the electronic design of Falcon, how things are powered and co
 
 ## Schematic
 
-Below is the full electrical schematic of the drone's components in a simplified way. Specific parts are detailed in subsections below, and the original drawing is available here (TODO).
+Below is the full electrical schematic of the drone's components in a simplified way. Specific parts are detailed in subsections below, and the original drawing is available [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/falcon/electrical_schematics.drawio).
 
 <img width="1000" alt="Falcon_Electrical_Schematic" src="https://github.com/user-attachments/assets/be70df69-994a-4ea5-a240-ba98496dbe25" />
 
