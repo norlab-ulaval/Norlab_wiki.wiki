@@ -4,7 +4,7 @@ We have four NASes. To access any of them, you must be connected to ULaval's net
 1. [Bucheron](http://132.203.26.203:5000/#/signin):Dataset graveyard; not organized. DS418
 2. [Yeti](https://nas-yeti.norlab.ulaval.ca:5001/#/signin): Norlab's album; not organized. DS1618+
 3. [Bigfoot](https://nas-bigfoot.norlab.ulaval.ca:5001/): Actively maintained; datasets; organized; hosts LDAP server. DS1821+
-4. [Sasquatch](http://192.168.3.70:5000/): Actively maintained; robot backups; is located in the workshop. DS923
+4. [Sasquatch](http://192.168.3.70:5000/): Actively maintained; robot backups; is located in the workshop. DS923+
 
 Sasquatch is currently not connected to ULaval's network.
 
