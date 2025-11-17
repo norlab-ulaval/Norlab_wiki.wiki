@@ -33,8 +33,15 @@ Once the firmware is installed and flight controller rebooted, you should see mo
   * Calibrate Compass, Gyroscope, Accelerometer and Level Horizon
   > Note: Compass and Gyro calibration are highly recommended before each flight, especially in new locations. Accelerometer calibration should be performed after changing the flight controller orientation or using the vehicle in a very different temperature environment. 
 * [Flight modes](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/flight_modes_px4.html)
-  * Suggested to put flight mode channel on a three-way switch and set modes to Manual, Altitude and Position. 
+  * Put flight mode channel on a three-way switch and set modes to Manual, Altitude and Position (Channel 5).
+  * Assign a two-way switch to Offboard mode (Channel 6).
 * [Power](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/power.html)
+  * Source: Power Module
+  * Number of cells (in series): 6
+  * Empty Voltage (per cell): 3.0 V
+  * Full Voltage (per cell): 4.3 V
+  * Voltage divider: 15.3
+  * Amps per volt: 50.0
 * [Motors](https://docs.px4.io/main/en/config/actuators)
 * [Safety](https://docs.px4.io/main/en/config/safety#qgroundcontrol-safety-setup)
 * [Tuning](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/tuning_px4.html)
