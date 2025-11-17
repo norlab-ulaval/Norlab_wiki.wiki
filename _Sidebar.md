@@ -139,14 +139,15 @@
 <details>
   <summary><h2>NAS & Server Information<h2></summary>
 
-* [[VPN & NAS Connection]]
-* [[Mount Bigfoot on your computer]]
+* [[NAS: General user guide]]
+* [[NAS: Mounting-on-your-computer]]
 * [[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
 * [[GPU Servers]]
 * [[Mamba Server Setup]]
 * [[Servers]]
 * [[Link 2 NAS together]]
 * [[NAS: Uploading photos]]
+* [[VPN & NAS Connection]]
 </details>
 
 ## [[Norlab's Recipes |Recipes]]
