@@ -25,10 +25,15 @@ Flashing a new firmware on a flight controller is easily done through [QGroundCo
 
 Once the firmware is installed and flight controller rebooted, you should see more tabs in the Vehicle Setup section of QGC. This section provides the proper links to documentation, as it is scattered between QGC and PX4 docs. 
 
-* [Airframe](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/airframe_px4.html)
+* [Airframe](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/airframe_px4.html) 
+  * Choose Octocopter
 * [Radio](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/radio.html)
+  * Follow instructions to calibrate the RC
 * [Sensors](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/sensors_px4.html)
+  * Calibrate Compass, Gyroscope, Accelerometer and Level Horizon
+  > Note: Compass and Gyro calibration are highly recommended before each flight, especially in new locations. Accelerometer calibration should be performed after changing the flight controller orientation or using the vehicle in a very different temperature environment. 
 * [Flight modes](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/flight_modes_px4.html)
+  * Suggested to put flight mode channel on a three-way switch and set modes to Manual, Altitude and Position. 
 * [Power](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/power.html)
 * [Motors](https://docs.px4.io/main/en/config/actuators)
 * [Safety](https://docs.px4.io/main/en/config/safety#qgroundcontrol-safety-setup)
