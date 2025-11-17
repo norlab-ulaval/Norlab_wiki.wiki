@@ -141,12 +141,12 @@
 
 * [[NAS: General user guide]]
 * [[NAS: Mounting-on-your-computer]]
+* [[NAS: Link 2 NASes together]]
+* [[NAS: Uploading photos]]
 * [[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
 * [[GPU Servers]]
 * [[Mamba Server Setup]]
 * [[Servers]]
-* [[Link 2 NAS together]]
-* [[NAS: Uploading photos]]
 * [[VPN & NAS Connection]]
 </details>
 
