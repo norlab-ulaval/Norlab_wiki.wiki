@@ -62,3 +62,33 @@ Once the firmware is installed and flight controller rebooted, you should see mo
 ### [Tuning](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/tuning_px4.html)
   * After first flight, use this tab to run Auto-tune, which will adjust the PIDs for a stable flight.
 *** 
+
+
+## Parameters
+
+A long list of parameters is available in the last tab and can be overwhelming at first. This section details the specific parameters that were modified from default to achieve certain behaviours. 
+
+### Telemetry
+
+Telemetry is the name given to a communication link between the flight controller and an external computer (Onboard or Base Station). It generally uses the MAVLink protocol and needs to be set for each telemetry channel. On Falcon, we are using TELEM1 to communicate with the Doodle Radio for direct base station link (legacy) and TELEM2 to communicate with the companion computer (Jetson). Here is the full configuration: 
+
+- `MAV_0_CONFIG` = `TELEM1` or `101`
+- `MAV_0_FLOW_CTRL` = `Auto-Detected` or `2`
+- `MAV_0_FORWARD` = `Enabled` or `1`
+- `MAV_0_MODE`= `Normal` or `0`
+- `MAV_0_RADIO_CTL` = `Enabled` or `1`
+- `MAV_0_RATE` = `1200`
+- `MAV_1_CONFIG` = `TELEM2` or `102`
+- `MAV_1_FLOW_CTRL` = `Auto-Detected` or `2`
+- `MAV_1_FORWARD` = `Disabled` or `0`
+- `MAV_1_MODE`= `Onboard` or `2`
+- `MAV_1_RADIO_CTL` = `Enabled` or `1`
+- `MAV_1_RATE` = `0`
+
+### GNSS receiver
+
+Falcon's GNSS receiver is the [H-RTK ZED-F9P Rover](https://holybro.com/products/h-rtk-zed-f9p-rover?srsltid=AfmBOooncLjcKv4muZkuoocpW_olezTWi0Q52MTpA5mubYeGNXlRw4jf) from Holybro, the DroneCAN version. This receiver is connected to CAN1 and CAN2 ports of the flight controller and communicates over a CAN protocol (named DroneCAN or UAVCAN). The full guide for RTK setup is available [here](https://docs.holybro.com/gps-and-rtk-system/zed-f9p-h-rtk-series/setup-and-getting-started-px4), but is essentially summarized by setting these parameters: 
+
+- `UAVCAN_ENABLE` = `Sensor Automatic Config` or `2`
+- `UAVCAN_PUB_RTCM` = `Enabled` or `1`
+- `MAV_PROTO_VER` = `2
