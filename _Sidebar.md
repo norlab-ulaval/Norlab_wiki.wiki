@@ -143,7 +143,7 @@
 * [[NAS: Mounting-on-your-computer]]
 * [[NAS: Link 2 NASes together]]
 * [[NAS: Uploading photos]]
-* [[Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
+* [[NAS: Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
 * [[GPU Servers]]
 * [[Mamba Server Setup]]
 * [[Servers]]
