@@ -1,10 +1,10 @@
 This guide describes the general guidelines for the usage of Synology NAS in Norlab.
 We have four NASes. To access any of them, you must be connected to ULaval's network or have a direct link between the NAS and your computer. The four NASes are:
 
-1. [Bucheron](http://132.203.26.203:5000/#/signin): Dataset graveyard; not organized
-2. [Yeti](https://nas-yeti.norlab.ulaval.ca:5001/#/signin): Norlab's album; not organized
-3. [Bigfoot](https://nas-bigfoot.norlab.ulaval.ca:5001/): Actively maintained; datasets; organized; hosts LDAP server
-4. [Sasquatch](http://192.168.3.70:5000/): Actively maintained; robot backups; is located in the workshop
+1. [Bucheron](http://132.203.26.203:5000/#/signin):Dataset graveyard; not organized. DS418
+2. [Yeti](https://nas-yeti.norlab.ulaval.ca:5001/#/signin): Norlab's album; not organized. DS1618+
+3. [Bigfoot](https://nas-bigfoot.norlab.ulaval.ca:5001/): Actively maintained; datasets; organized; hosts LDAP server. DS1821+
+4. [Sasquatch](http://192.168.3.70:5000/): Actively maintained; robot backups; is located in the workshop. DS923
 
 Sasquatch is currently not connected to ULaval's network.
 
