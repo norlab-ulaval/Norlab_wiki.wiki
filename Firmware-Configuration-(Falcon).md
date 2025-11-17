@@ -43,5 +43,14 @@ Once the firmware is installed and flight controller rebooted, you should see mo
   * Voltage divider: 15.3
   * Amps per volt: 50.0
 * [Motors](https://docs.px4.io/main/en/config/actuators)
+  * Configure geometry: XY distance from center is 23 cm for each motor. 
+  * Motors are connected to PWM MAIN 1-8, make sure motor order and direction is fine using "Identify and Assign Motors"
+  * If one motor is reversed (i.e. CW instead of CCW), you can reverse the ESC following [this guide](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Encountered-Issues-%28Falcon%29#esc-badly-configured)
 * [Safety](https://docs.px4.io/main/en/config/safety#qgroundcontrol-safety-setup)
+  * Configure failsafes as desired, suggested below.
+  * Low Battery: Return at critical level, Land at emergency level
+  * Object Detection: Disabled (we do not have sensors)
+  * RC Loss: Hold Mode
+  * Data Link Loss: Disabled (allows to fly without GCS)
 * [Tuning](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/setup_view/tuning_px4.html)
+  * After first flight, use this tab to run Auto-tune, which will adjust the PIDs for a stable flight. 
