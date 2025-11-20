@@ -136,3 +136,9 @@ nvgstcapture-1.0
 Once this worked, we needed a way to capture images in ROS2, which is fairly easy, but also stream the images to QGroundControl to help hte pilot. To achieve this, a [custom ROS2 driver](https://github.com/norlab-ulaval/arducam_falcon), using OpenCV and gstreamer, was written to achieve really efficient image reading and streaming at the same time. This package could be adapted to another camera in the future. 
 
 ## RTK GNSS
+
+For precise positioning, we need a fixed GNSS receiver (called base), that can send corrections to the drone's receiver in real-time. Our base antenna is an [Emlid Reach RS3](https://emlid.com/reachrs3/), which can output corrections in multiple ways. For our scenario, we chose to output corrections with Local NTRIP, similar to [how it's done for DJI drones](https://docs.emlid.com/reachrs3/rtk-quickstart/reachrs3-as-base/dji-rtk/). The full pipeline looks like this: 
+
+<img width="1000" alt="Falcon_RTK_pipeline" src="https://github.com/user-attachments/assets/4fa4d458-5d7f-47c1-98a2-28fef1b1fb72" />
+
+To convey these NTRIP corrections up to the receiver, we need to transmit them to the flight controller using [MAVLink GPS_RTCM_DATA](https://mavlink.io/en/messages/common.html#GPS_RTCM_DATA) messages. 
