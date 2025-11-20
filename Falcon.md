@@ -16,5 +16,6 @@ The documentation is split in multiple pages for clarity:
 - [[Firmware Configuration|Firmware Configuration (Falcon)]]
 - [[Companion Computer|Companion Computer (Falcon)]]
 - [[Useful Tools|Useful Tools (Falcon)]]
+- [[Future Improvements|Future Improvements (Falcon)]]
 - [[Encountered Issues|Encountered Issues (Falcon)]]
 
