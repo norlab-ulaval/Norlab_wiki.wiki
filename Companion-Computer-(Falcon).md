@@ -7,7 +7,7 @@ Falcon is equipped with a Jetson Orin Nano that handles high-level autonomy and 
 
 The Jetson can be accessed using one of two ways: 
 1. On the Doodle Labs mesh, it can be accessed at `192.168.6.100`.
-2. If the radio is not meshed, a Wi-Fi access point named `norlab_falcon` should be available at the same IP.
+2. If the radio is not meshed, a Wi-Fi access point named `norlab-falcon` should be available at the same IP.
 
 > In both cases, there is no DHCP. You need to set your IP manually to anything in the `192.168.6.X` subnet.
 
@@ -75,4 +75,42 @@ WantedBy=multi-user.target
 The ROS2 configuration was made following the [`norlab_robot`](https://github.com/norlab-ulaval/norlab_robot) standard to be easily reproduced in case something happens to the Jetson. 
 
 The first requirement was to connect the flight controller (PX4) to ROS2 to read sensors and send commands to the drone. To achieve this, three options were considered: 
-1. 
+1. (Best) Zenoh Pico running natively on PX4, direct UART link to Jetson. Unfortunately, Zenoh will only be available in PX4 v1.17...
+2. (Recommended): Use [uXRCE-DDS](https://docs.px4.io/main/en/middleware/uxrce_dds) middleware and bridge to DDS (FastRTPS). Unfortunately, FastRTPS is not compatible with Zenoh for our systems...
+3. (Okay): Use [MAVROS](https://github.com/mavlink/mavros) to create a bridge between ROS2 and MAVLink messages. 
+
+Given the circumstances, we chose to use MAVROS as a bridge between the flight controller and the companion computer, and it turned out to be pretty smooth. We followed the [Installation instructions](https://github.com/mavlink/mavros/blob/ros2/mavros/README.md#installation) and the [README](https://github.com/mavlink/mavros/blob/ros2/mavros/README.md#installation) for initial configuration. It can be installed with: 
+
+```
+sudo apt install ros-humble-mavros ros-humble-mavros-extras
+```
+
+We adapted the provided [PX4 launch file](https://github.com/mavlink/mavros/blob/ros2/mavros/launch/px4.launch) as well as the provided [configuration file](https://github.com/mavlink/mavros/blob/ros2/mavros/launch/px4_config.yaml) to connect to our flight controller and enable the required plugins. The relevant parameters are shown below: 
+
+```yaml
+/**:
+  mavros_node:
+    ros__parameters:
+      fcu_url: /dev/ttyTHS1:921600
+      gcs_url: udp://192.168.6.100@192.168.6.99:14550;udp://192.168.0.100@192.168.0.99:14550
+
+/**:
+  mavros:
+    ros__parameters:      
+      fcu_protocol: "v2.0"
+      plugin_allowlist:
+        - 'command'
+        - 'imu'
+        - 'sys_status'
+        - 'sys_time'
+        - 'setpoint_attitude'
+        - 'setpoint_position'
+        - 'global_position'
+        - 'local_position'
+        - 'gps_rtk'
+```
+
+MAVROS is forwarding MAVLink messages to QGroundControl, a.k.a. the Ground Control Station (GCS). The `gcs_url` setting defines who can connect to this. Hence, with the above configuration, the GCS needs to set its IP address to either `192.168.6.100` or `192.168.0.100`. It is possible to add more hosts to the configuration, but we have not found a way yet to make it work for anyone on the network. 
+
+
+> Note: It would still be interesting to lookout for a native Zenoh connection in the future PX4 release.
