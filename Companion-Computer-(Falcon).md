@@ -118,5 +118,21 @@ MAVROS is forwarding MAVLink messages to QGroundControl, a.k.a. the Ground Contr
 
 ## Raspberry Pi Camera HQ
 
+This camera connects directly to the Jetson through a CSI connector, which makes it a very low-latency option with a decent sensor. Initially, the Jetson would not detect the camera. The CSI connector needed to be configured through `jetson-io`, using this command:
+```bash
+sudo /opt/nvidia/jetson-io/jetson-io.py
+```
+Then, select *Configure Jetson 24pin CSI Connector* > *Configure for compatible hardware* > *Camera IMX477 Dual*. Then, save and reboot to configure pins. To test if the camera is detected, run: 
+```bash
+ls /dev | grep video
+```
+You should see at least one device, most likely `video0`.
+
+When the camera is detected, you can test if the image is read properly with: 
+```bash
+nvgstcapture-1.0
+```
+
+Once this worked, we needed a way to capture images in ROS2, which is fairly easy, but also stream the images to QGroundControl to help hte pilot. To achieve this, a [custom ROS2 driver](https://github.com/norlab-ulaval/arducam_falcon), using OpenCV and gstreamer, was written to achieve really efficient image reading and streaming at the same time. This package could be adapted to another camera in the future. 
 
 ## RTK GNSS
