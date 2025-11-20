@@ -28,7 +28,3 @@ The Jetson dev-kit carrier boards (Xavier NX, Orin Nano, etc.) use an auto-direc
 To fix that, we put two transistors in a push-pull configuration on the Jetson's TX pin directly on a custom connector, see image below. 
 
 <img width="500" alt="UART Shenanigans" src="https://github.com/user-attachments/assets/b2f795f7-fd44-484c-992d-cfaaf0e0d442" />
-
-
-## Raspicam Not Detected
-TODO
