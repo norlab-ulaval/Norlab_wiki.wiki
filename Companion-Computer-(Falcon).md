@@ -141,4 +141,4 @@ For precise positioning, we need a fixed GNSS receiver (called base), that can s
 
 <img width="1000" alt="Falcon_RTK_pipeline" src="https://github.com/user-attachments/assets/4fa4d458-5d7f-47c1-98a2-28fef1b1fb72" />
 
-To convey these NTRIP corrections up to the receiver, we need to transmit them to the flight controller using [MAVLink GPS_RTCM_DATA](https://mavlink.io/en/messages/common.html#GPS_RTCM_DATA) messages. 
+It can be seen that the NTRIP message navigates up to the Jetson, where it is converted to [MAVLink GPS_RTCM_DATA](https://mavlink.io/en/messages/common.html#GPS_RTCM_DATA) messages. This is done using the ROS2 package [`ntrip_client`](https://github.com/LORD-MicroStrain/ntrip_client/tree/ros2) that connects to the NTRIP server, converts the corrections to RTCM format and publishes to the `/mavros/gps_rtk/send_rtcm` topic, which is handled by MAVROS and sent to the flight controller.  
