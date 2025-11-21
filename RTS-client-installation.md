@@ -40,8 +40,7 @@ sudo apt install nmcli
 sudo apt install git -y
 sudo apt install cmake -y
 sudo apt install python3-pip -y
-#sudo apt install python3-serial
-#sudo apt install libusb-1.0-0-dev -y
+sudo apt install libusb-1.0-0-dev -y
 ```
 ---
 Verify serial interface status:
