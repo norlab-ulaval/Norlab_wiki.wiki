@@ -21,7 +21,7 @@ OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use
 
 # Pi Zero Boot
 ```shell
-sudo micro /boot/firmware/config.txt
+sudo nano /boot/firmware/config.txt
 ```
 At the end of the file in the section all copy paste the following:
 ```txt
@@ -36,6 +36,7 @@ enable_uart=1
 Install requirements:
 ```shell
 sudo apt update
+sudo apt upgrade
 sudo apt install nmcli
 sudo apt install git -y
 sudo apt install cmake -y
