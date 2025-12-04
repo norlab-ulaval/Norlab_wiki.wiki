@@ -188,3 +188,7 @@ sudo systemctl daemon-reload
 sudo systemctl restart theodolite.service
 sudo systemctl status theodolite.service
 ```
+
+---
+
+## PPS time sync
