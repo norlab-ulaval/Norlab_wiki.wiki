@@ -1,4 +1,4 @@
-The client used to controll the Robotic Total Station (RTS) is a raspberry pi zero 2W with a [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) for communication and a [Waveshare LC29H (XX) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) for time synchronisation (PPS).
+The client used to controll the Robotic Total Station (RTS) is a raspberry pi zero 2W with a [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) for communication and a [Waveshare LC29H (XX) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) for time synchronization (PPS).
 OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use ARM32 since the SDK is meant for that architecture).
 
 ---
@@ -17,13 +17,36 @@ OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/ab8187c6-053e-4b72-a0bf-dab656a9481a" />
 
  - Unplug the LoRa module and put back the M1 jumper
----
 
 ---
 # GPS Module Setup
 
+Since the LoRa module already uses the main UART (serial port 0) we need to enable a mini-UART (serial port 1) to connect the GPS pins for GND, 5V, RX and TX pins. To do so we need to follow [this blog](https://forums.raspberrypi.com/viewtopic.php?t=392386) on how to scrape and solder the GPIO 23 and 24 to re wire them to GPIO 23/24 for RX and TX as follow.
+
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/3bbc4f7c-9db1-45b0-b737-6cc1cf558cbb" />
+
 <img height="400" alt="image" src="https://github.com/user-attachments/assets/29905179-d19a-4ff8-aff5-693685dac342" />
 
+In the end the wyring of both LoRa and GPS modules should look like this:
+```
+Pi Zero 2 W                   LC29H GPS HAT                  LoRa HAT
++-----------+                  +------------+                 +------------+
+|           |                  |            |                 |            |
+| GPIO23 TX | <--------------  | GPS RX     |                 |            |
+| GPIO24 RX | -------------->  | GPS TX     |                 |            |
+| GPIO18 PPS| <--------------  | PPS OUT    |                 |            |
+| GND       | ---------------- | GND        | --------------- | GND        |
+| 3.3V/5V   | ---------------- | VCC        | --------------- | VCC        |
+| GPIO14 TX | ----------------------------------------------> | RX         |
+| GPIO15 RX | <---------------------------------------------- | TX         |
++-----------+                  +------------+                 +------------+
+
+Notes:
+- GPS HAT UART1 wired to GPIO23/24 → mini UART (/dev/serial1)
+- PPS from GPS connected to GPIO18 for time sync
+- LoRa HAT uses UART0 (GPIO14/15) → no conflict
+```
+---
 
 # Pi Zero Boot
 ```shell
