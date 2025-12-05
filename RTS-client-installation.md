@@ -59,6 +59,8 @@ dtoverlay=dwc2,dr_mode=host
 dtoverlay=pitft28-capacitive,rotate=90,speed=3200000,fps=20
 dtoverlay=disable-bt
 enable_uart=1
+dtoverlay=uart1,txd1_pin=32,rxd1_pin=33
+dtoverlay=pps-gpio,gpiopin=18
 ```
 
 # Installation
@@ -192,3 +194,40 @@ sudo systemctl status theodolite.service
 ---
 
 ## PPS time sync
+
+### Test pps:
+```
+sudo ppstest /dev/pps0
+```
+You should see timestamps pooping in.
+
+### Install and configure chrony:
+```shell
+sudo apt update
+sudo apt install chrony pps-tools
+sudo micro /etc/chrony/chrony.conf
+```
+```conf
+refclock PPS /dev/pps0 refid PPS
+```
+```shell
+sudo systemctl restart chrony
+chronyc sources -v
+chronyc tracking
+```
+You should see PPS as Reference ID after waiting a few minutes.
+```shell
+sudo systemctl enable chrony
+sudo systemctl is-active chrony
+```
+
+### Compare with the robotic platform time:
+```shell
+watch -n 0.1 date -u +"%H:%M:%S.%N"
+```
+
+### Install and configure gpsd:
+```shell
+sudo apt update
+sudo apt install gpsd gpsd-clients
+```
