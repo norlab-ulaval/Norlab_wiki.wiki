@@ -70,7 +70,7 @@ The `warthog-high-level` is using the serial device `/dev/serial/by-id/usb-Silic
 The installation guide and implementation details of the master can be found at [[RTS master installation]].
 
 ### Raspberry Pi Clients
-There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of the active prism at 2.5Hz and transmits it with the LoRa module to the master. A [Waveshare LC29H (DA) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) module (Figure 6) is used for time synchronization (PPS) of the Raspberry Pi clock.
+There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the Total Station with a COM to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of the active prism at 2.5Hz and transmits it with the LoRa module to the master. A [Waveshare LC29H (DA) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) module (Figure 6) is used for time synchronization (PPS) of the Raspberry Pi clock.
 The installation guide and implementation details of the client at [[RTS client installation]].
 
 > The credentials for logging in the clients are the following:
@@ -125,8 +125,8 @@ This node can be launched using one, two or three total station that respectivel
 
 ## Client Software
 
-A [theodolite_client](https://github.com/norlab-ulaval/theodolite_client) ROS2 package was developed in order to convert the measurements from `/theodolite_master` to the topic `theodolite_pose`.
-First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the [[Warthog]] by getting the tf of the prisms on the plateform.
+A [theodolite_client](https://github.com/norlab-ulaval/theodolite_client) C++ repos was developed in order to have an executable `theodolite_client` that uses the SDK to send and receives the Total Station measurements with the master.
+First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the robotic platform by getting the TF of the prisms, see [[Deployment of Robotic Total Stations (RTS)]] on how to deploy the system.
 This node can be launched using one, two or three total station that respectively result in 3-DoF, 4DoF, 5-DoF ground-truth (WIP only 1 working for now in real-time).
 
 A [theodolite_interface](https://github.com/norlab-ulaval/theodolite_interface)) SDK was developed in order to interface with the Total Station and send command such as track a prism on a channel, record measurements in the `/SSIServer` folder. This SDK is built upon a pre-compiled library in C++ provided to us in the `/lib` and `/share` folders. 
