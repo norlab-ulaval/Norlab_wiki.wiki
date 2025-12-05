@@ -230,4 +230,6 @@ watch -n 0.1 date -u +"%H:%M:%S.%N"
 ```shell
 sudo apt update
 sudo apt install gpsd gpsd-clients
+cgps -s
 ```
+Test to GPS to verify that NMEA messages are getting in.
