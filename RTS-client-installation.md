@@ -21,7 +21,7 @@ OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use
 ---
 # GPS Module Setup
 
-Since the LoRa module already uses the main UART (serial port 0) we need to enable a mini-UART (serial port 1) to connect the GPS pins for GND, 5V, RX and TX pins. To do so we need to follow [this blog](https://forums.raspberrypi.com/viewtopic.php?t=392386) on how to scrape and solder the GPIO 23 and 24 to re wire them to GPIO 23/24 for RX and TX as follow.
+Since the LoRa module already uses the main UART (serial port 0) we need to enable a mini-UART (serial port 1) to connect the GPS pins for GND, 5V, RX and TX pins. To do so we need to follow [this blog](https://forums.raspberrypi.com/viewtopic.php?t=392386) on how to scrape and solder the GPIO 23 and 24 to re wire them to GPIO 32/33 for RX and TX as follow.
 
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/3bbc4f7c-9db1-45b0-b737-6cc1cf558cbb" />
 
