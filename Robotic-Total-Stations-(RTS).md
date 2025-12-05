@@ -60,18 +60,17 @@ In order to perform measurements, the theodolite needs a target:<br>
 
 For data acquisition with a total station the setup is composed of a master: the robotic platform main computer and a client: a raspberry pi zero. Both equipped with a Long Range (LoRa) module (Figure 5) for transmitting the data between the master and the client.
 
-### Master
-A [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) module is plugged in the `warthog-high-level` under the serial `/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0` acting as the master to request and receive the RTS measurements. The installation guide and implementation details of the master can be found at [[RTS master installation]].
-
-The main package running is [theodolite_master](https://github.com/norlab-ulaval/theodolite_master) on ROS2 `humble` which handles the LoRa communication of the measurements between the different total stations' clients and transmits it to the topic `/theodolite_data` as a custom message [theodolite_node_msgs](https://github.com/norlab-ulaval/theodolite_node_msgs).
-
 <figure>
   <img src="https://github.com/user-attachments/assets/e9ca69f8-acea-4d65-87d0-50a6863114a1" alt="LoRa module" height="300" /><br>
   <figcaption><strong>Figure 5:</strong> LoRa module (Waveshare SX126X).</figcaption>
 </figure>
 
+### Master
+The `warthog-high-level` is using the serial device `/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0` ([Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm)) to request and receive the RTS measurements.
+The installation guide and implementation details of the master can be found at [[RTS master installation]].
+
 ### Raspberry Pi Clients
-There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of a tracked prism from a total station to the master at 2.5Hz with [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm). A [Waveshare LC29H (DA) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) module is used for time synchronization (PPS) of the pi clock.
+There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of the active prism at 2.5Hz and transmits it with the LoRa module to the master. A [Waveshare LC29H (DA) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) module (Figure 6) is used for time synchronization (PPS) of the Raspberry Pi clock.
 The installation guide and implementation details of the client at [[RTS client installation]].
 
 > The credentials for logging in the clients are the following:
@@ -116,11 +115,21 @@ The installation guide and implementation details of the client at [[RTS client 
 <details open>
 <summary><h2>Software</h2></summary>
 
-## Real-time acquisition
+### Master Software
+
+The main package running is [theodolite_master](https://github.com/norlab-ulaval/theodolite_master) on ROS2 `humble` which handles the LoRa communication of the measurements between the different total stations' clients and transmits it to the topic `/theodolite_data` as a custom message [theodolite_node_msgs](https://github.com/norlab-ulaval/theodolite_node_msgs).
 
 A [theodolite_pose](https://github.com/norlab-ulaval/theodolite_pose) ROS2 package was developed in order to convert the measurements from `/theodolite_master` to the topic `theodolite_pose`.
 First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the [[Warthog]] by getting the tf of the prisms on the plateform.
 This node can be launched using one, two or three total station that respectively result in 3-DoF, 4DoF, 5-DoF ground-truth (WIP only 1 working for now in real-time).
+
+## Client Software
+
+A [theodolite_client](https://github.com/norlab-ulaval/theodolite_client) ROS2 package was developed in order to convert the measurements from `/theodolite_master` to the topic `theodolite_pose`.
+First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the [[Warthog]] by getting the tf of the prisms on the plateform.
+This node can be launched using one, two or three total station that respectively result in 3-DoF, 4DoF, 5-DoF ground-truth (WIP only 1 working for now in real-time).
+
+A [theodolite_interface](https://github.com/norlab-ulaval/theodolite_interface)) SDK was developed in order to interface with the Total Station and send command such as track a prism on a channel, send measurements 
 
 ## SDK
 
@@ -133,7 +142,7 @@ features under Trimble Access.
 The company Cansel has provided us a pre-completed libraries of C++ code to use some of the theodolite
 features on Linux.
 This repository is built upon a project that was intended to be used as a Telnet server for interfacing with a
-Trimble TotalStation robotic theodolite. Its main program was modified heavily by removing the telnet server functionality and replacing it with a sequence of simple commands that are sent to the theodolite. This was
+Trimble Robotic Total Station. Its main program was modified heavily by removing the telnet server functionality and replacing it with a sequence of simple commands that are sent to the theodolite. This was
 done in order to test and explore what type of interfacing could be done with the theodolites we have at the
 lab, which are 3 Trimble TotalStation S7. In other words, the main program now consists of a small sequence of
 commands that are sent to the theodolite before terminating.
@@ -146,7 +155,7 @@ This was implemented by Maxime Vaidis, a most recent version have been separated
 > two main classes that we will use are Observationlistener and Ssiinstrument, present in the src directory.
 
 
-### Implementation of the communication
+### SDK
 
 The Trimble TotalStation SSeries supports many types of communication channels, such as Bluetooth, radio,
 serial, USB, WiFi, etc. However, we were not able to connect the Raspberry Pi to the TotalStation S7 via
