@@ -1,8 +1,22 @@
+<figure>
+  <img src="https://github.com/user-attachments/assets/ddc21815-fa6d-4970-8726-21843ea635c5" alt="RTS Setup" width="1000" /><br>
+  <figcaption><strong>Figure 1:</strong> Robotic Total Stations.</figcaption>
+</figure>
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/ddc21815-fa6d-4970-8726-21843ea635c5" />
+<summary><h3><a href="#introduction">Introduction</a></h3></summary>
 
+<summary><h3><a href="#equipements">Equipements</a></h3></summary>
 
-## Introduction
+<summary><h3><a href="#raspberry-pi">Raspberry Pi</a></h3></summary>
+
+<summary><h3><a href="#software">Software</a></h3></summary>
+
+<summary><h3><a href="#papers">Papers</a></h3></summary>
+
+---
+
+<details open>
+<summary><h2>Introduction</h2></summary>
 
 In mobile robotics, it may be important to have reference data in order to compare and validate the results
 obtained by an algorithm. This comparison is important for assessing the location of a mobile platform. Indeed,
@@ -19,22 +33,23 @@ thousandth of a degree, and the accuracy of the distance measurement is of the o
 As a result, it is possible to obtain a very accurate survey of any target objects. By placing different targets
 on a mobile robot, we could then get its full reference pose. These baseline data can then be used to assess ICP
 accuracy and quantify its bias over time.
+</details>
 
-## Equipements
+---
+
+<details>
+<summary><h2>Equipements</h2></summary>
 
 ### Theodolite
 
-The theodolite we use is a Trimble Total Station ([S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf)).
+The theodolite we use is a Trimble Total Station ([S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf)). A digital tablet is attached to the theodolite (Trimble CU Controller).
+This tablet has a windows OS with Trimble Access software that allows communicating commands to the theodolite. The theodolite can take into account different means of communication: Bluetooth, Radio and USB. Bluetooth mode can be direct (computer to theodolite via Trimble Access). This Bluetooth mode can also be used for indirect communication to the theodolite. In this case, a Trimble TDL 2.4 relay should be used to link the computer to the theodolite. The computer must connect to this relay via Bluetooth, and via the Trimble Access application. Afterwards, the relay will communicate by radio with the theodolite, which allows to control it remotely (up to about 600
+meters).
 
-<img width="218" height="448" alt="image" src="https://github.com/user-attachments/assets/dfa1073b-1f85-443c-b4cb-4fe8adfbae66" />
-
-A digital tablet is attached to the theodolite (Trimble CU Controller).
-This tablet has a windows OS with Trimble Access software that allows communicating commands to the
-theodolite. The theodolite can take into account different means of communication: Bluetooth, Radio and USB. Bluetooth mode can be direct
-(computer to theodolite via Trimble Access). This Bluetooth mode can also be used for indirect communication to the theodolite. In this case, a Trimble TDL 2.4 relay should be used to link the computer to the theodolite.
-The computer must connect to this relay via Bluetooth, and via the Trimble Access application. Afterwards,
-the relay will communicate by radio with the theodolite, which allows to control it remotely (up to about 600
-meters). The last mode of communication is via USB. This is the one we will use mainly afterwards.
+<figure>
+  <img src="https://github.com/user-attachments/assets/dfa1073b-1f85-443c-b4cb-4fe8adfbae66" alt="Trimble S7" width="218" /><br>
+  <figcaption><strong>Figure 2:</strong> Trimble S7 Total Station.</figcaption>
+</figure>
 
 ### Target
 
@@ -68,26 +83,33 @@ with a battery that activates its electronic signature. It is possible to set th
 from 1 to 8) to differentiate it from other prisms. This target is quite heavy and expensive. When used, it should
 be taken care of and used safely to avoid damage. A paper leaflet is provided with the equipment, illustrating
 its use and the precautions to be taken.
+</details>
 
-## Communication
+---
 
-Communication of data to a robotic platform becomes difficult with the equipment supplied with the theodolite.
-The USB or Bluetooth is not suitable, while the relay is only usable under the Trimble Access application that
-works on Windows exclusively. We decided to use another communication module to solve this problem. It is a
-Lora antenna communication module on a printed circuit board that can be configured to transmit data over long
-ranges. This module will be installed on a Raspeberry Pi 3B+ board, which will receive the theodolite data via
-USB. The robotic platform will also be equipped with a Raspberry Pi 3B+ and a Lora module to communicate
-with the theodolite, which will allow us to save the data at distance.
-
-## Raspberry Pi
+<details>
+<summary><h2>Acquisition Setup</h2></summary>
 
 ### Master
-A [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) module is plugged in the `warthog-high-level` under the serial `/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0` acting as the master to request and receive the RTS measurements. The setup and installation guide of the master can be found at [[RTS master installation]].
+A [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) module is plugged in the `warthog-high-level` under the serial `/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0` acting as the master to request and receive the RTS measurements. The installation guide and implementation details of the master can be found at [[RTS master installation]].
 
 The main package running is [theodolite_master](https://github.com/norlab-ulaval/theodolite_master) on ROS2 `humble` which handles the LoRa communication of the measurements between the different total stations' clients and transmits it to the topic `/theodolite_data` as a custom message [theodolite_node_msgs](https://github.com/norlab-ulaval/theodolite_node_msgs).
 
-Old version:
-> A Raspberry Pi (3 model B+) master running Ubuntu 22.04 LTS is installed in the [[Warthog]] at the `ip` the `192.168.3.7`, accessible through ssh via `warthog-rpi-master`.
+
+### Raspberry Pi Clients
+There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of a tracked prism from a total station to the master at 2.5Hz with [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm). A [Waveshare LC29H (DA) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) module is used for time synchronization (PPS) of the pi clock.
+The installation guide and implementation details of the client at [[RTS client installation]].
+
+The credentials for logging in the clients are the following:
+
+• User: robot
+• Password: you know what
+
+<details>
+<summary><h3 style="color:gray; margin:0;">Old setup</h3></summary>
+
+> ### Pi master:
+>  A Raspberry Pi (3 model B+) master running Ubuntu 22.04 LTS is installed in the [[Warthog]] at the `ip` the `192.168.3.7`, accessible through ssh via `warthog-rpi-master`.
 > The `master` is time synchronized with the `high-level` using [[Time Synchronization (PTP)]].
 > The setup and installation guide of the master can be found at [[RTS master old installation]].
 > 
@@ -95,17 +117,9 @@ Old version:
 > 
 > • User: robot
 > • Password: you know what
-
-### Clients
-There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of a tracked prism from a total station to the master at 2.5Hz with [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm). The setup and installation guide of the client and LoRa module can be found at [[RTS client installation]].
-
-The credentials for logging in the clients are the following:
-
-• User: robot
-• Password: you know what
-
-Old version:
-> There are 3 Raspberry Pi (3 model B+) clients running Ubuntu Mate 18.04.2. The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable. This system enable the recordings of measurements of a tracked prism from the total station to the master.
+>
+> ### Pi client:
+> There are 3 Raspberry Pi (3 model B+) clients running Ubuntu Mate 18.04.2. The clients are interfaced with the COM port of the Trimble S7 port through a 6 pin to USB cable. This system enable the recordings of measurements of a tracked prism from the total station to the master.
 >
 > The credentials for logging in the clients are the following:
 >
@@ -114,14 +128,22 @@ Old version:
 >
 > A backup of the PI is available on [bigfoot](https://132.203.26.197:5001/) NAS: RTS > RTS_backup. 
 
+</details>
+
+
+</details>
+--- 
+
+<details>
+<summary><h2>Software</h2></summary>
 
 ## Real-time acquisition
 
 A [theodolite_pose](https://github.com/norlab-ulaval/theodolite_pose) ROS2 package was developed in order to convert the measurements from `/theodolite_master` to the topic `theodolite_pose`.
 First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the [[Warthog]] by getting the tf of the prisms on the plateform.
-This node can be launched using one, two or three total station that respectively result in 3-DoF, 4DoF, 5-DoF ground-truth (WIP only 1 working for now in real-time).  
+This node can be launched using one, two or three total station that respectively result in 3-DoF, 4DoF, 5-DoF ground-truth (WIP only 1 working for now in real-time).
 
-## Software
+## SDK
 
 The configuration of the theodolite can be done in two different ways. The easiest and fastest to implement
 is using the Trimble Access application. This application is only available on Windows, but allows using all
@@ -145,7 +167,7 @@ This was implemented by Maxime Vaidis, a most recent version have been separated
 > two main classes that we will use are Observationlistener and Ssiinstrument, present in the src directory.
 
 
-## Implementation of the communication
+### Implementation of the communication
 
 The Trimble TotalStation SSeries supports many types of communication channels, such as Bluetooth, radio,
 serial, USB, WiFi, etc. However, we were not able to connect the Raspberry Pi to the TotalStation S7 via
@@ -166,5 +188,10 @@ a custom communication class which inherits from ICommunicator and implements th
 ICommunicator interface. The classes USBCommunicator and TCPCommunicator are two implementations of
 this interface. They are used in the SsiInstrument class in the Connect method.
 
-# PDF
-A report was created on June 10 2020, detailing the old [RTS_ROS_node_Trimble](https://github.com/norlab-ulaval/RTS_ROS_node_Trimble) node functionalities check the [pdf version](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/theodolite_report.pdf).
+> ## PDF
+> A report was created on June 10 2020, detailing the old [RTS_ROS_node_Trimble](https://github.com/norlab-ulaval/RTS_ROS_node_Trimble) node functionalities check the [pdf version](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/theodolite_report.pdf).
+</details>
+
+<details>
+<summary><h2>Papers</h2></summary>
+</details>
