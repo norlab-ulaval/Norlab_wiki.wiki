@@ -36,7 +36,7 @@ The theodolite we use is a Trimble Total Station ([S7](https://trl.trimble.com/d
 This Control Unit uses the Trimble Access software allowing to control the total station, setup the leveling (bubble alignment), record measurements, etc. However, as explained in [Acquisition setup](#acquisition-setup) we don't use this tablet for data acquisition.
 
 <figure>
-  <img src="https://github.com/user-attachments/assets/dfa1073b-1f85-443c-b4cb-4fe8adfbae66" alt="Trimble S7" width="218" /><br>
+  <img src="https://github.com/user-attachments/assets/e643da74-20ea-4bef-a641-c978b746aa37" alt="Trimble S7" height="500" /><br>
   <figcaption><strong>Figure 2:</strong> Trimble S7 Total Station.</figcaption>
 </figure>
 
@@ -58,20 +58,31 @@ In order to perform measurements, the theodolite needs a target:<br>
 <details open>
 <summary><h2>Acquisition Setup</h2></summary>
 
+For data acquisition with a total station the setup is composed of a master: the robotic platform main computer and a client: a raspberry pi zero. Both equipped with a Long Range (LoRa) module (Figure 5) for transmitting the data between the master and the client.
+
 ### Master
 A [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) module is plugged in the `warthog-high-level` under the serial `/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0` acting as the master to request and receive the RTS measurements. The installation guide and implementation details of the master can be found at [[RTS master installation]].
 
 The main package running is [theodolite_master](https://github.com/norlab-ulaval/theodolite_master) on ROS2 `humble` which handles the LoRa communication of the measurements between the different total stations' clients and transmits it to the topic `/theodolite_data` as a custom message [theodolite_node_msgs](https://github.com/norlab-ulaval/theodolite_node_msgs).
 
+<figure>
+  <img src="https://github.com/user-attachments/assets/e9ca69f8-acea-4d65-87d0-50a6863114a1" alt="LoRa module" height="300" /><br>
+  <figcaption><strong>Figure 5:</strong> LoRa module (Waveshare SX126X).</figcaption>
+</figure>
 
 ### Raspberry Pi Clients
 There are 3 Raspberry Pi (Zero 2W) clients running Pi OS Bookworm (equivalent Ubuntu 22). The clients are interfaced with the COM port of the [Trimble S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf) port through a 6 pin to USB cable under a udev rule as `/dev/theodolyte`. This system enable the recordings of measurements of a tracked prism from a total station to the master at 2.5Hz with [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm). A [Waveshare LC29H (DA) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) module is used for time synchronization (PPS) of the pi clock.
 The installation guide and implementation details of the client at [[RTS client installation]].
 
-The credentials for logging in the clients are the following:
+> The credentials for logging in the clients are the following:
+>
+> • User: robot
+> • Password: you know what
 
-• User: robot
-• Password: you know what
+<figure>
+  <img src="https://github.com/user-attachments/assets/45e37dc5-9b9f-4ef9-b31d-bb48a169e76a" alt="GPS module" height="300" /><br>
+  <figcaption><strong>Figure 5:</strong> GPS module (Waveshare LC29H(DA)).</figcaption>
+</figure>
 
 <details>
 <summary><h3 style="color:gray; margin:0;">Old setup</h3></summary>
