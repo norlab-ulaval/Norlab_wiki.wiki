@@ -3,16 +3,6 @@
   <figcaption><strong>Figure 1:</strong> Robotic Total Stations.</figcaption>
 </figure>
 
-<summary><h3><a href="#introduction">Introduction</a></h3></summary>
-
-<summary><h3><a href="#equipements">Equipements</a></h3></summary>
-
-<summary><h3><a href="#raspberry-pi">Raspberry Pi</a></h3></summary>
-
-<summary><h3><a href="#software">Software</a></h3></summary>
-
-<summary><h3><a href="#papers">Papers</a></h3></summary>
-
 ---
 
 <details open>
@@ -37,57 +27,35 @@ accuracy and quantify its bias over time.
 
 ---
 
-<details>
+<details open>
 <summary><h2>Equipements</h2></summary>
 
 ### Theodolite
 
 The theodolite we use is a Trimble Total Station ([S7](https://trl.trimble.com/docushare/dsweb/Get/Document-751940/022516-154I_TrimbleS7_Specsheet_USL_0424_LR_SEC.pdf)). A digital tablet is attached to the theodolite (Trimble CU Controller).
-This tablet has a windows OS with Trimble Access software that allows communicating commands to the theodolite. The theodolite can take into account different means of communication: Bluetooth, Radio and USB. Bluetooth mode can be direct (computer to theodolite via Trimble Access). This Bluetooth mode can also be used for indirect communication to the theodolite. In this case, a Trimble TDL 2.4 relay should be used to link the computer to the theodolite. The computer must connect to this relay via Bluetooth, and via the Trimble Access application. Afterwards, the relay will communicate by radio with the theodolite, which allows to control it remotely (up to about 600
-meters).
+This Control Unit uses the Trimble Access software allowing to control the total station, setup the leveling (bubble alignment), record measurements, etc. However, as explained in [Acquisition setup](#acquisition-setup) we don't use this tablet for data acquisition.
 
 <figure>
   <img src="https://github.com/user-attachments/assets/dfa1073b-1f85-443c-b4cb-4fe8adfbae66" alt="Trimble S7" width="218" /><br>
   <figcaption><strong>Figure 2:</strong> Trimble S7 Total Station.</figcaption>
 </figure>
 
-### Target
+### Targets
 
-#### Markers
+In order to perform measurements, the theodolite needs a target:<br>
+- The reflective foil target (Figure 3) can be placed on a sensor to measure accurately its position, we use those when computing the sensors position relative to `base_link` on the sensor rack (TF trees). Watch out when doing calibration to **set the laser to DR** (Direct Reflection) and set the **prism constant = 0mm**.
 
-In order to perform measurements, the theodolite needs a target. These targets can be of different types. The
-most common is the reflective foil target that can be placed on a sensor to measure accurately its position.
+- The active 360° prism (Figure 4), is a MultiTrack Target ([MT1000](https://positioningsolutions.com/products/trimble-mt1000-active-track-prism-for-s-sps-rts-series-robotic-total-stations?srsltid=AfmBOopr3eU-f2QND3nkBuykc77YJ_wEew2_fSDyEZXsLlsSqARhQB5q)). This prism is the target tracked on our robotic plateform, the Total Station automatically tracks it and enable us to acquire ground truth trajectories. Later in the software we use a **prism constant = +10 mm**. This constant is the extra distance traveled by the laser inside the prism that is a corner cube (when you look directly at it you see your eye :wink:). The prism have between 1 to 8 channels that emits a frequency for the total station to track and stay locked into.<br>
+**A single prism cost around 5,000$ so be careful with it !**
 
-<img src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/112c5c70-dd97-47b0-b35a-69923aff4df3" width="200">
-
-These targets are provided with the theodolite and can be placed on any object. However the theodolite can only measure one target at a time. Theodolite makes no distinction between these different reflective targets.
-Thus, if it detects a new target near another target, it can change the target to be measured automatically.
-The performance is lower with this type of target (reduced distance and precision). This is why we prefer to use them to calibrate theodolite over short distances, rather than to use them for distant measurements.
-
-#### Active Prism
-
-The target that we will most often used to track our robotic platform is a MultiTrack Target ([MT1000](https://positioningsolutions.com/products/trimble-mt1000-active-track-prism-for-s-sps-rts-series-robotic-total-stations?srsltid=AfmBOopr3eU-f2QND3nkBuykc77YJ_wEew2_fSDyEZXsLlsSqARhQB5q)) active 360° prism. **A single prism cost around 5,000$ so be careful with it !**
-
-<img width="300" alt="prism" src="https://github.com/user-attachments/assets/2052622d-4fda-401b-8f38-17ff98c754c2" />
-
-Specs:
-
-• Prism constant: +10 mm
-
-This prism has many assets. First, it is possible to ask a theodolite to lock onto it. Theodolite will not change
-target during measurement. The prism contains a unique digital signature that guarantees this lock. This makes
-it possible to place several prisms on the same robotic platform while guaranteeing the correct measurement.
-In addition, the performance of the measurements is increased. It is possible to follow the prism over longer
-distances with increased precision. Finally, it can be fixed securely to a platform via a screw. The prism works
-with a battery that activates its electronic signature. It is possible to set the number of this signature (ranging
-from 1 to 8) to differentiate it from other prisms. This target is quite heavy and expensive. When used, it should
-be taken care of and used safely to avoid damage. A paper leaflet is provided with the equipment, illustrating
-its use and the precautions to be taken.
+<img width="300" src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/112c5c70-dd97-47b0-b35a-69923aff4df3"> 
+<img width="300" alt="prism" src="https://github.com/user-attachments/assets/2052622d-4fda-401b-8f38-17ff98c754c2" /><br>
+<figcaption><strong>Figure 3:</strong> Reflective foil target.</figcaption><br> <figcaption><strong>Figure 4:</strong> Active 360° prism (MT1000).</figcaption>
 </details>
 
 ---
 
-<details>
+<details open>
 <summary><h2>Acquisition Setup</h2></summary>
 
 ### Master
@@ -130,11 +98,11 @@ The credentials for logging in the clients are the following:
 
 </details>
 
-
 </details>
+
 --- 
 
-<details>
+<details open>
 <summary><h2>Software</h2></summary>
 
 ## Real-time acquisition
@@ -192,6 +160,8 @@ this interface. They are used in the SsiInstrument class in the Connect method.
 > A report was created on June 10 2020, detailing the old [RTS_ROS_node_Trimble](https://github.com/norlab-ulaval/RTS_ROS_node_Trimble) node functionalities check the [pdf version](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/theodolite_report.pdf).
 </details>
 
-<details>
+---
+
+<details open>
 <summary><h2>Papers</h2></summary>
 </details>
