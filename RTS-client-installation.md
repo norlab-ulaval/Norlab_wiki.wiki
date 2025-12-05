@@ -1,4 +1,4 @@
-The client used to controll the Robotic Total Station (RTS) is a raspberry pi zero 2W with a [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) for communication and a [Waveshare LC29H (XX) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) for time synchronization (PPS).
+The client used to controll the Robotic Total Station (RTS) is a raspberry pi zero 2W with a [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) for communication and a [Waveshare LC29H (DA) GPS Hat](https://www.waveshare.com/lc29h-gps-hat.htm) for time synchronization (PPS).
 OS installed is PI OS Bookworm Lite (Ubuntu 22) in 32-bit (it's important to use ARM32 since the SDK is meant for that architecture).
 
 ---
