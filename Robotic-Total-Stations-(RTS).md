@@ -66,7 +66,7 @@ For data acquisition with a total station the setup is composed of a master: the
 </figure>
 
 ### Master
-The `warthog-high-level` is using the serial device `/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0` ([Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm)) to request and receive the RTS measurements.
+The LoRa module is plugged in the robotic platform main computer and using the [Waveshare SX126X LoRa Hat](https://www.waveshare.com/sx1262-868m-lora-hat.htm) module as serial device under `/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0` to request and receive the Total Station measurements.
 The installation guide and implementation details of the master can be found at [[RTS master installation]].
 
 ### Raspberry Pi Clients
