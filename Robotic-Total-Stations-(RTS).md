@@ -129,59 +129,8 @@ A [theodolite_client](https://github.com/norlab-ulaval/theodolite_client) ROS2 p
 First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the [[Warthog]] by getting the tf of the prisms on the plateform.
 This node can be launched using one, two or three total station that respectively result in 3-DoF, 4DoF, 5-DoF ground-truth (WIP only 1 working for now in real-time).
 
-A [theodolite_interface](https://github.com/norlab-ulaval/theodolite_interface)) SDK was developed in order to interface with the Total Station and send command such as track a prism on a channel, send measurements 
-
-## SDK
-
-The configuration of the theodolite can be done in two different ways. The easiest and fastest to implement
-is using the Trimble Access application. This application is only available on Windows, but allows using all
-the functionalities of the theodolite quite quickly. The second way is to use C++ code libraries that allow
-communicating with the theodolite. These libraries can be used under Linux, but do not contain all the possible
-features under Trimble Access.
-
-The company Cansel has provided us a pre-completed libraries of C++ code to use some of the theodolite
-features on Linux.
-This repository is built upon a project that was intended to be used as a Telnet server for interfacing with a
-Trimble Robotic Total Station. Its main program was modified heavily by removing the telnet server functionality and replacing it with a sequence of simple commands that are sent to the theodolite. This was
-done in order to test and explore what type of interfacing could be done with the theodolites we have at the
-lab, which are 3 Trimble TotalStation S7. In other words, the main program now consists of a small sequence of
-commands that are sent to the theodolite before terminating.
-
-This was implemented by Maxime Vaidis, a most recent version have been separated into 3 repositories ([theodolite_master](https://github.com/norlab-ulaval/theodolite_master), [theodolite_client](https://github.com/norlab-ulaval/theodolite_client) and [theodolite_interface](https://github.com/norlab-ulaval/theodolite_interface)):
-> In the [theodolite node ROS package](https://github.com/norlab-ulaval/RTS_ROS_node_Trimble), these libraries are in the lib directory. The .h header files that use its
-> libraries are in the include directory. To use these precompiled libraries, .cpp and .h files were created in the
-> src directory. These files are from an SDK provided by Trimble. We will detail this in future subsections. The
-> functions defined in these files will be explained, mainly those we used to obtain the data of the theodolite. The
-> two main classes that we will use are Observationlistener and Ssiinstrument, present in the src directory.
-
-
-### SDK
-
-The Trimble TotalStation SSeries supports many types of communication channels, such as Bluetooth, radio,
-serial, USB, WiFi, etc. However, we were not able to connect the Raspberry Pi to the TotalStation S7 via
-Bluetooth or WiFi. The lab has in its possession three Trimble TDL2.4 data link radios, which connect to a
-computer via Bluetooth and connect to a theodolite via 2.4 GHz radio channel. They could prove useful for
-long-distance communication between the Raspberry Pi and the theodolite, but we have not been able yet to
-connect them to a Raspberry Pi and use them. They currently only work with the tablet controller of the
-theodolite.
-
-This repo currently only supports communication between the Raspberry Pi and the theodolite via a USB
-and TCP connection. The theodolite shows up in Linux as a USB device with idProduct: 0101, idVendor: 099e
-and Trimble as manufacturers. A udev rule was created in Ubuntu Mate in order to give users access to the
-theodolite USB connection. Any user in the group users can run the program and communicate with the device.
-The TCP connection that was already implemented has not been used or tested.
-Since the SDK was made to be used on Windows, the default classes for instantiating a communication channel
-with the theodolite don’t work on Linux. The SDK supports custom communication type, as long as you define
-a custom communication class which inherits from ICommunicator and implements the methods defined in the
-ICommunicator interface. The classes USBCommunicator and TCPCommunicator are two implementations of
-this interface. They are used in the SsiInstrument class in the Connect method.
+A [theodolite_interface](https://github.com/norlab-ulaval/theodolite_interface)) SDK was developed in order to interface with the Total Station and send command such as track a prism on a channel, record measurements in the `/SSIServer` folder. This SDK is built upon a pre-compiled library in C++ provided to us in the `/lib` and `/share` folders. 
 
 > ## PDF
-> A report was created on June 10 2020, detailing the old [RTS_ROS_node_Trimble](https://github.com/norlab-ulaval/RTS_ROS_node_Trimble) node functionalities check the [pdf version](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/theodolite_report.pdf).
-</details>
-
----
-
-<details open>
-<summary><h2>Papers</h2></summary>
+> A report was created on June 10 2020, detailing the code implementation of the SDK: [pdf version](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/theodolite_report.pdf).
 </details>
