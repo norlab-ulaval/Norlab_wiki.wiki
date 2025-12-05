@@ -195,16 +195,16 @@ sudo systemctl status theodolite.service
 
 ## PPS time sync
 
-### Test pps:
+### Install and test pps:
 ```
+sudo apt update
+sudo apt install chrony pps-tools
 sudo ppstest /dev/pps0
 ```
 You should see timestamps pooping in.
 
-### Install and configure chrony:
+### Configure chrony:
 ```shell
-sudo apt update
-sudo apt install chrony pps-tools
 sudo micro /etc/chrony/chrony.conf
 ```
 ```conf
