@@ -1,10 +1,10 @@
 This guide describes the general guidelines for the usage of Synology NAS in Norlab.
 We have four NASes. To access any of them, you must be connected to ULaval's network or have a direct link between the NAS and your computer. The four NASes are:
 
-1. [Bucheron](http://132.203.26.203:5000/#/signin):Dataset graveyard; not organized. DS418
-2. [Yeti](https://nas-yeti.norlab.ulaval.ca:5001/#/signin): Norlab's album; not organized. DS1618+
-3. [Bigfoot](https://nas-bigfoot.norlab.ulaval.ca:5001/): Actively maintained; datasets; organized; hosts LDAP server. DS1821+
-4. [Sasquatch](http://192.168.3.70:5000/): Actively maintained; robot backups; is located in the workshop. DS923+
+1. [Bucheron](http://132.203.26.203:5000/#/signin):Dataset graveyard; not organized. [DS418](https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/18-year/DS418/enu/Synology_DS418_Data_Sheet_enu.pdf)
+2. [Yeti](https://nas-yeti.norlab.ulaval.ca:5001/#/signin): Norlab's album; not organized. [DS1618+](https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/18-year/DS1618+/enu/Synology_DS1618_Plus_Data_Sheet_enu.pdf)
+3. [Bigfoot](https://nas-bigfoot.norlab.ulaval.ca:5001/): Actively maintained; datasets; organized; hosts LDAP server. [DS1821+](https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/21-year/DS1821%2B/enu/Synology_DS1821%2B_Data_Sheet_enu.pdf)
+4. [Sasquatch](http://192.168.3.70:5000/): Actively maintained; robot backups; is located in the workshop. [DS923+](https://global.download.synology.com/download/Document/Hardware/DataSheet/DiskStation/23-year/DS923%2B/enu/Synology_DS923%2B_Data_Sheet_enu.pdf)
 
 Sasquatch is currently not connected to ULaval's network.
 
