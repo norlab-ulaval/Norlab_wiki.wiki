@@ -9,20 +9,16 @@
 <summary><h2>Introduction</h2></summary>
 
 In mobile robotics, it may be important to have reference data in order to compare and validate the results
-obtained by an algorithm. This comparison is important for assessing the location of a mobile platform. Indeed,
-sensors such as Global Position System (GPS) have an inaccuracy which can be several meters and cannot be a
-reliable source to accurately evaluate a location algorithm. Algorithms such as Iterative Closest Point (ICP) are
-more accurate, but have long-term biases which distort location.
+obtained by an algorithm. This comparison is important for assessing the location of a mobile platform. Indeed,external
+sensors such as Global Position System (GPS) are dependent of satellite obstruction and environment which can't always be a
+reliable source to evaluate a localization algorithm.
 
-To overcome this problem of inaccuracy measurements, some trades such topographers or surveyors use
-devices called theodolite. A theodolite is a geodetic instrument supplemented by an optical instrument, which
-makes it possible to measure angles in both horizontal and vertical planes in order to determine a direction.
-These devices can also measure the distance of a target from them. Their angular accuracy is less than one
+To overcome this problem, surveyors uses devices called Total Station. A Total Station is a geodetic instrument supplemented by an optical instrument, which makes it possible to measure angles in both horizontal and vertical planes in order to determine a direction.
+These devices have an EDM (Electonic Distance Measurement) which measures the distance of a target. Their angular accuracy is less than one
 thousandth of a degree, and the accuracy of the distance measurement is of the order of a millimeter.
 
 As a result, it is possible to obtain a very accurate survey of any target objects. By placing different targets
-on a mobile robot, we could then get its full reference pose. These baseline data can then be used to assess ICP
-accuracy and quantify its bias over time.
+on a mobile robot, we could then get its full reference pose known as ground truth.
 </details>
 
 ---
@@ -120,10 +116,10 @@ The installation guide and implementation details of the client at [[RTS client 
 The main package running is [theodolite_master](https://github.com/norlab-ulaval/theodolite_master) on ROS2 `humble` which handles the LoRa communication of the measurements between the different total stations' clients and transmits it to the topic `/theodolite_data` as a custom message [theodolite_node_msgs](https://github.com/norlab-ulaval/theodolite_node_msgs).
 
 A [theodolite_pose](https://github.com/norlab-ulaval/theodolite_pose) ROS2 package was developed in order to convert the measurements from `/theodolite_master` to the topic `theodolite_pose`.
-First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the [[Warthog]] by getting the tf of the prisms on the plateform.
+First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the [[Warthog]] by getting the TF of the prisms on the platform.
 This node can be launched using one, two or three total station that respectively result in 3-DoF, 4DoF, 5-DoF ground-truth (WIP only 1 working for now in real-time).
 
-## Client Software
+### Client Software
 
 A [theodolite_client](https://github.com/norlab-ulaval/theodolite_client) C++ repos was developed in order to have an executable `theodolite_client` that uses the SDK to send and receives the Total Station measurements with the master.
 First an initialization need to be done by aiming at the three prisms with a single total station, which then can determine the total station position related to the robotic platform by getting the TF of the prisms, see [[Deployment of Robotic Total Stations (RTS)]] on how to deploy the system.
