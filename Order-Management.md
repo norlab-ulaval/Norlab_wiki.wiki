@@ -4,7 +4,7 @@ Order management at UL is a bit tricky, this page proposes a set of guidelines t
 The University has a list of official sellers from which it is easier to order. You should always try to go with these if possible. Ask Edith to know if a seller is in the list. (Amazon is not, we should avoid it as much as possible)
 
 For office stuff:
-- Staples
+- Staples (https://www.eway.ca/fr)
 - Coop Zone
 
 For electronics:
