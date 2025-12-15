@@ -3,6 +3,10 @@
 Falcon is equipped with a Jetson Orin Nano that handles high-level autonomy and ROS2. This page will describe how the computer was configured and why. 
 
 
+## Backups
+
+A backup of the Jetson's SSD is available on the Sasquatch NAS, under `robot-backups/falcon`.
+
 ## Remote Access
 
 The Jetson can be accessed using one of two ways: 
