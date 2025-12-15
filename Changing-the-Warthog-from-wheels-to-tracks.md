@@ -2,6 +2,7 @@
 - Lift (The one that is all black, the other gray one does not go high enough)
 <img src="https://github.com/user-attachments/assets/28645144-8bc7-4a58-8ccf-ebef8fc00ec3" height="400">
 
+- Wood pieces from the "Dépannage" packout
 - Blue towels
 - WD40
 - Grease
@@ -16,7 +17,7 @@
 - The four "Bracket triangle" (Picture below)
 <img src="https://github.com/user-attachments/assets/32f11f6b-7cc0-407f-876b-5f8dd4ab741b" height="400">
 
-2. Raise the rear of the Warthog by placing the lift near the hitch
+2. Raise the rear of the Warthog by placing the lift near the hitch with the two wood pieces on the lift
 <img src="https://github.com/user-attachments/assets/ad5467e6-25c8-4b21-aecc-92e4cf3b9e8b" height="400">
 
 3. Place the candles underneath the Warthog to secure it in case the lift fails (See picture above)
