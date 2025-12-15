@@ -2,13 +2,13 @@
 - Lift (The one that is all black, the other gray one does not go high enough)
 - Blue towels
 - WD40
-- Blue and red ratchet kit
+- Blue and red ratchet kit (We need a 9/16 and 11/16 ratchet with extension)
 - Tracks
 - Candles
 - The four "Bracket triangle" (Picture below)
 <img src="https://github.com/user-attachments/assets/32f11f6b-7cc0-407f-876b-5f8dd4ab741b" height="400">
 
-2. Raise the Warthog by placing the lift near the hitch
+2. Raise the rear of the Warthog by placing the lift near the hitch
 <img src="https://github.com/user-attachments/assets/ad5467e6-25c8-4b21-aecc-92e4cf3b9e8b" height="400">
 
 3. Place the candles underneath the Warthog to secure it in case the lift fails (See picture above)
@@ -28,6 +28,12 @@
 11. Make sure the tracks have the black plate placed like this. We usually store them with the black plate on the inside
 <img src="https://github.com/user-attachments/assets/c66158dc-58c1-4eac-bf8d-2f122fc629b5" height="400">
 
-12. Place the
+12. The holes in blue are the bolt pattern for the wheels. The holes in red are the bolt pattern for the track. Notice that one hole is common to the two patterns. Place the common hole on top just like in the picture
+<img src="https://github.com/user-attachments/assets/24994d74-5db0-4103-8848-100ea957ea1a" height="400">
 
-9. Now is the time the screw the
+13. Place the track's holes that are marked red (See picture below) into the red holes from the picture above. Hand screw the four screws in place. You can help yourself with the guide (Black stick).
+<img src="https://github.com/user-attachments/assets/a9d4fa28-ae4f-4249-87c7-20511a6a2582" height="400">
+
+14. Once the four screws are in place, you can use the 9/16 ratchet like this to tighten them. You can tighten a screw then rotate the tracks to align the next one.
+<img src="https://github.com/user-attachments/assets/2db861d1-81c0-4393-b293-cd5dca2ddb0d" height="400">
+
