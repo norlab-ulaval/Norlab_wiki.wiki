@@ -12,7 +12,8 @@ To upload pictures to the photo library, you have two options. Either you use th
 Open http://nas-yeti.norlab.ulaval.ca:2283 in your browser. Log in and in the left menu, navigate to albums. Select the album that you wanna add pictures to (or create a new one). Then, click the left-most button in the top menu (Add photos). The photos will be uploaded inside the selected album.
 
 ⚠️**The album naming convention is: YYYYMMDD-Name of the event**⚠️
-<img width="2011" height="899" alt="image" src="https://github.com/user-attachments/assets/28552f69-8914-4c8e-beba-96161c7ba1e0" />
+<img width="1242" height="660" alt="image" src="https://github.com/user-attachments/assets/bc0293a9-8bd2-4507-b81c-cfbc9573936e" />
+
 
 #### Mobile app
 1. Download the Immich mobile app:
@@ -25,3 +26,4 @@ Open http://nas-yeti.norlab.ulaval.ca:2283 in your browser. Log in and in the le
 6. Hit upload
 7. Open Photos
 8. Move pictures to the desired albums
+<img width="414" height="896" alt="Screenshot 2025-12-15 at 10 59 42" src="https://github.com/user-attachments/assets/0c06cefd-76ea-4900-9bdf-5108f1b11645" />
