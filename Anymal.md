@@ -9,3 +9,4 @@ Wifi name: anymal-d172-wifi
 Locomotion PC : 192.168.0.68  
 Navigation PC : 192.168.0.69
 
+All passwords are in 1Password
