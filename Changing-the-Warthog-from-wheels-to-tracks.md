@@ -1,4 +1,4 @@
-1. Get all this stuff:
+1. Get all this stuff (Most of it is in the warthog box):
 - Lift (The one that is all black, the other gray one does not go high enough)
 <img src="https://github.com/user-attachments/assets/28645144-8bc7-4a58-8ccf-ebef8fc00ec3" height="400">
 
@@ -25,10 +25,10 @@
 5. Unscrew both rear wheels with the 11/16 ratchet and place them aside
 6. Use a blue towel and WD40 to clean the screws you just unscrewed
 7. Put the warthog powertrain in neutral
-8. Unscrew the three gray screws underneath the plate using 9/16 ratchet (Not the black one on the top). You can use the big hole in the plate to pass the ratchet
+8. Unscrew the three gray screws behind the plate using but **not the black one on the top** (Using 9/16 ratchet). You can use the big hole in the plate to pass the ratchet as in the picture below
 <img src="https://github.com/user-attachments/assets/17e97327-a9fb-4679-ad03-1d9775a1cb4e" height="400">
 
-9. Place the "bracket triangle" and screw them using the screws from last step. The bracket is assymetric so it should fit in only one direction
+9. Place the "bracket triangle" and screw them using the screws from last step. The bracket is asymetric so it should fit in only one direction. Like on the picture above, you can use the big hole in the plate to pass the ratchet
 <img src="https://github.com/user-attachments/assets/aec50677-f446-4d7d-8617-5fb7e20edb94" height="400">
 
 10. Find the rear right and rear left tracks. Look for the yellow sticker on the image below to know which track goes where
