@@ -15,6 +15,7 @@ nmcli con up Sasquatch
 sudo mount -a
 sudo dd if=/dev/nvme0n1 of=/mnt/sasquatch/falcon_bk_$(date +\%Y_\%m_\%d).img bs=4M conv=noerror,sync status=progress
 ```
+> If you get errors, make sure you can ping the NAS (192.168.0.1) and that its properly mounted (ls /mnt/sasquatch) 
 
 ## Remote Access
 
