@@ -4,6 +4,7 @@
 
 - Blue towels
 - WD40
+- Grease
 - Blue and red ratchet kit (We need a 9/16 and 11/16 ratchet with extension)
 - Tracks
 - Candles (Picture below)
@@ -38,7 +39,7 @@
 12. The holes in blue are the bolt pattern for the wheels. The holes in red are the bolt pattern for the track. Notice that one hole is common to the two patterns. Place the common hole on top just like in the picture
 <img src="https://github.com/user-attachments/assets/24994d74-5db0-4103-8848-100ea957ea1a" height="400">
 
-13. Place the track's holes that are marked red (See picture below) into the red holes from the picture above. Hand screw the four screws in place. You can help yourself with the screwing guide (Black stick) by placing them in the holes before placing the screw.
+13. Place the track's holes that are marked red (See picture below) into the red holes from the picture above. Dip each screw in grease and then hand screw them in place. You can help yourself with the screwing guide (Black stick) by placing them in the holes before placing the screw.
 <img src="https://github.com/user-attachments/assets/a9d4fa28-ae4f-4249-87c7-20511a6a2582" height="400">
 
 14. Once the four screws are in place, you can use the 9/16 ratchet like on the picture below to tighten them. You can tighten a screw then rotate the tracks to align the next one.
