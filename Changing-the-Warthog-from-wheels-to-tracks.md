@@ -1,10 +1,14 @@
 1. Get all this stuff:
 - Lift (The one that is all black, the other gray one does not go high enough)
+<img src="https://github.com/user-attachments/assets/28645144-8bc7-4a58-8ccf-ebef8fc00ec3" height="400">
+
 - Blue towels
 - WD40
 - Blue and red ratchet kit (We need a 9/16 and 11/16 ratchet with extension)
 - Tracks
-- Candles
+- Candles (Picture below)
+<img src="https://github.com/user-attachments/assets/bf7fe719-75ea-453f-9d32-fc8e74e7b949" height="400">
+
 - Screwing guides (Picture below)
 <img src="https://github.com/user-attachments/assets/a0b4289f-e04c-4654-9d59-8941eeeb5c28" height="400">
 
@@ -37,7 +41,7 @@
 13. Place the track's holes that are marked red (See picture below) into the red holes from the picture above. Hand screw the four screws in place. You can help yourself with the screwing guide (Black stick) by placing them in the holes before placing the screw.
 <img src="https://github.com/user-attachments/assets/a9d4fa28-ae4f-4249-87c7-20511a6a2582" height="400">
 
-14. Once the four screws are in place, you can use the 9/16 ratchet like this to tighten them. You can tighten a screw then rotate the tracks to align the next one.
+14. Once the four screws are in place, you can use the 9/16 ratchet like on the picture below to tighten them. You can tighten a screw then rotate the tracks to align the next one.
 <img src="https://github.com/user-attachments/assets/2db861d1-81c0-4393-b293-cd5dca2ddb0d" height="400">
 
 15. Screw the suspension into the remaining bracket triangle hole using a screw and a lock nut. The nut should be on the side of the track so that you can pass a ratchet and an wrench to tighten
@@ -51,4 +55,6 @@
 18. On both side, screw the black bar underneath each black plate
 <img src="https://github.com/user-attachments/assets/f99afec9-0165-4111-b38d-0bd24f827549" height="400">
 
-19. Once all the tracks are in place, make sure you have four remaining screws (One per tyre) and store them in the box. We will need them once we put back the wheels.
+19. Once all the tracks are in place, re-engage the powertrain for all the wheels
+
+20. Make sure you have four remaining screws (One per tyre) and store them in the box. We will need them once we put back the wheels.
