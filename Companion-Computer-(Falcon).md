@@ -13,9 +13,8 @@ To make a new one, do the following steps:
 ```
 nmcli con up Sasquatch
 sudo mount -a
+sudo dd if=/dev/nvme0n1 of=/mnt/sasquatch/falcon_bk_$(date +\%Y_\%m_\%d).img bs=4M conv=noerror,sync status=progress
 ```
-1. Make sure the NAS is mounted with `ls /mnt/sasquatch`
-1. Start backup with ``
 
 ## Remote Access
 
