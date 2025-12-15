@@ -7,6 +7,16 @@ Falcon is equipped with a Jetson Orin Nano that handles high-level autonomy and 
 
 A backup of the Jetson's SSD is available on the Sasquatch NAS, under `robot-backups/falcon`.
 
+To make a new one, do the following steps:
+1. Connect the Jetson's ethernet port to the STATIC LAN port of the Sasquatch NAS.
+1. In the Jetson, run these commands: 
+```
+nmcli con up Sasquatch
+sudo mount -a
+```
+1. Make sure the NAS is mounted with `ls /mnt/sasquatch`
+1. Start backup with ``
+
 ## Remote Access
 
 The Jetson can be accessed using one of two ways: 
