@@ -37,3 +37,6 @@
 14. Once the four screws are in place, you can use the 9/16 ratchet like this to tighten them. You can tighten a screw then rotate the tracks to align the next one.
 <img src="https://github.com/user-attachments/assets/2db861d1-81c0-4393-b293-cd5dca2ddb0d" height="400">
 
+15. Screw the suspension into the remaining bracket triangle hole using a screw and a lock nut. The nut on the side of the track so that you can pass the ratchet to tighten
+<img src="https://github.com/user-attachments/assets/c9c8a888-aba0-4b76-a386-9214228d2d2d" height="400">
+
