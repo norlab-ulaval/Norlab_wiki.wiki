@@ -16,7 +16,7 @@
 5. Unscrew both rear wheels with the 11/16 ratchet and place them aside
 6. Use a blue towel and WD40 to clean the screws you just unscrewed
 7. Put the warthog powertrain in neutral
-8. Unscrew those three screws
+8. Unscrew those three screws (Using 9/16 ratchet)
 TODO: INSERT IMAGE
 
 9. Place the "bracket triangle" and screw them using the screws from last step
