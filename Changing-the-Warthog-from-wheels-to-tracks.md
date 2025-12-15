@@ -5,6 +5,9 @@
 - Blue and red ratchet kit (We need a 9/16 and 11/16 ratchet with extension)
 - Tracks
 - Candles
+- Screwing guides (Picture below)
+<img src="https://github.com/user-attachments/assets/a0b4289f-e04c-4654-9d59-8941eeeb5c28" height="400">
+
 - The four "Bracket triangle" (Picture below)
 <img src="https://github.com/user-attachments/assets/32f11f6b-7cc0-407f-876b-5f8dd4ab741b" height="400">
 
@@ -31,12 +34,21 @@
 12. The holes in blue are the bolt pattern for the wheels. The holes in red are the bolt pattern for the track. Notice that one hole is common to the two patterns. Place the common hole on top just like in the picture
 <img src="https://github.com/user-attachments/assets/24994d74-5db0-4103-8848-100ea957ea1a" height="400">
 
-13. Place the track's holes that are marked red (See picture below) into the red holes from the picture above. Hand screw the four screws in place. You can help yourself with the guide (Black stick).
+13. Place the track's holes that are marked red (See picture below) into the red holes from the picture above. Hand screw the four screws in place. You can help yourself with the screwing guide (Black stick) by placing them in the holes before placing the screw.
 <img src="https://github.com/user-attachments/assets/a9d4fa28-ae4f-4249-87c7-20511a6a2582" height="400">
 
 14. Once the four screws are in place, you can use the 9/16 ratchet like this to tighten them. You can tighten a screw then rotate the tracks to align the next one.
 <img src="https://github.com/user-attachments/assets/2db861d1-81c0-4393-b293-cd5dca2ddb0d" height="400">
 
-15. Screw the suspension into the remaining bracket triangle hole using a screw and a lock nut. The nut on the side of the track so that you can pass the ratchet to tighten
+15. Screw the suspension into the remaining bracket triangle hole using a screw and a lock nut. The nut should be on the side of the track so that you can pass a ratchet and an wrench to tighten
 <img src="https://github.com/user-attachments/assets/c9c8a888-aba0-4b76-a386-9214228d2d2d" height="400">
 
+16. Screw the black plate on the Warthog body like on the picture below. 
+<img src="https://github.com/user-attachments/assets/9af2acd1-e9ef-4066-8f5b-89b96e47968a" height="400">
+
+17. Release the lift and repeat steps 2-16, but with the front wheels
+
+18. On both side, screw the black bar underneath each black plate
+<img src="https://github.com/user-attachments/assets/f99afec9-0165-4111-b38d-0bd24f827549" height="400">
+
+19. Once all the tracks are in place, make sure you have four remaining screws (One per tyre) and store them in the box. We will need them once we put back the wheels.
