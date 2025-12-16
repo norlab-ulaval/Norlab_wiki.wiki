@@ -1,6 +1,10 @@
 ## Robot's SSH config
 
-Put this code into your `.ssh/config` file (or download the file directly with `wget -O ~/.ssh/config https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/config`) to get easy access to Norlab's robots without the hassle of remembering IP addresses.
+Put this code into your `.ssh/config` file or download the file directly to get easy access to Norlab's robots without the hassle of remembering IP addresses.
+```
+wget -O ~/.ssh/config https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/config
+```
+
 
 ### 👉 [View the SSH config file](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/config)
 
