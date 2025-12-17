@@ -87,7 +87,6 @@ Norlab robot is a general package that's shared between all robots using ROS in 
  Sensor        | Brand           | Model           
  ------------- | --------------- | ---------------
  Lidar         | RS-LIDAR-32     | [LS-C16][Robosense_RS-32_User_Guide.pdf](https://github.com/user-attachments/files/24222046/Robosense_RS-32_User_Guide.pdf)
-         
  IMU           | Xsens           | [MTI-100](https://www.movella.com/products/sensor-modules/xsens-mti-100-imu)          
  Lidar (x6)   | Airy          | 
 [airy documentation.pdf](https://github.com/user-attachments/files/24222053/airy.documentation.pdf)
