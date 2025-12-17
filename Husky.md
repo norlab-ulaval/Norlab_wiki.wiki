@@ -86,11 +86,11 @@ Norlab robot is a general package that's shared between all robots using ROS in 
 
  Sensor        | Brand           | Model           
  ------------- | --------------- | ---------------
- Lidar         | Leishen         | [LS-C16](https://www.leishenlidar.com/lidar-sensor-products/cx-series-surround-lidar/)             
+ Lidar         | RS-LIDAR-32     | [LS-C16][Robosense_RS-32_User_Guide.pdf](https://github.com/user-attachments/files/24222046/Robosense_RS-32_User_Guide.pdf)
+         
  IMU           | Xsens           | [MTI-100](https://www.movella.com/products/sensor-modules/xsens-mti-100-imu)          
- Camera (x6)   | Basler          | [a2a1920-51gcpro](https://www.baslerweb.com/en/shop/a2a1920-51gcpro/)
- Microphone    | Audio-Technica  | [ATR4650-USB](https://www.audio-technica.com/fr-ca/atr4650-usb)
- Depth Camera  | Intel Realsense | [D435](https://store.intelrealsense.com/buy-intel-realsense-depth-camera-d435.html)
+ Lidar (x6)   | Airy          | 
+[airy documentation.pdf](https://github.com/user-attachments/files/24222053/airy.documentation.pdf)
 
 ***
 
@@ -98,7 +98,9 @@ Norlab robot is a general package that's shared between all robots using ROS in 
 
 ## Motors
 
-The Husky utilizes [MMP S22-346F-24V GP52-079](https://midwestmotion.com/products/brgp/24v/50-59rpm/200-265inlb/MMP%20S22-346F-24V%20GP52-079.pdf) motors with the following parameters :
+The Husky utilizes [MMP S22-346F-24
+[Robosense_RS-32_User_Guide.pdf](https://github.com/user-attachments/files/24222042/Robosense_RS-32_User_Guide.pdf)
+V GP52-079](https://midwestmotion.com/products/brgp/24v/50-59rpm/200-265inlb/MMP%20S22-346F-24V%20GP52-079.pdf) motors with the following parameters :
 
 ![Husky Motor](https://raw.githubusercontent.com/norlab-ulaval/Norlab_wiki/main/robots/husky/husky-motors.png)
 
