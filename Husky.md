@@ -8,6 +8,38 @@
 <img src="https://github.com/norlab-ulaval/Norlab_wiki/assets/123117664/76a89097-d82a-42f9-93ba-485cbc3f821b" alt="Husky Network"  width="600"/>
 
 Currently the switch, with the camera connected to it is not plugged in !
+The switch is not used to do the routing between the lidar subnet (192.168.1) and the robot subnet (192.168.7) because the switch itself can not do the routing due to the model. After couple hours and the help of chat, it seems that the computer has a VLAN 14 that is use specifically to talk with the 192.168.1 and its normal ip adress that is 192.168.7.2. 
+
+The vlan is in (to show: ip -4 addr show enp1s0.14) 
+
+enp1s0.14@enp1s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    inet 192.168.1.102/24 brd 192.168.1.255 scope global noprefixroute enp1s0.14
+       valid_lft forever preferred_lft forever
+
+To create temporary a Vlan: 
+
+On husky: 
+sudo ip link add link enp1s0 name enp1s0.14 type vlan id 14
+sudo ip addr add 192.168.1.102/24 dev enp1s0.14
+sudo ip link set enp1s0.14 up
+
+On the switch side: 
+
+> VLAN settings
+> > Create VLAN ID 14
+> Add:
+
+> PC port → Tagged (T)
+
+> > LiDAR port → Untagged (U)
+
+> > Set PVID = 14 on LiDAR port
+
+If you can ping the lidar, make the change permanent by refering to the vlan14:
+
+sudo micro /etc/netplan/90-NM-56a31287-3be5-44c0-afa6-b574bb47f6cc.yaml 
+
+
 
 Diagram saved at : [Husky_network.drawio](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/Husky_network.drawio)
 
