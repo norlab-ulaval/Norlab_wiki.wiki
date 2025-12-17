@@ -19,10 +19,11 @@ enp1s0.14@enp1s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state
 To create temporary a Vlan: 
 
 On husky: 
+```
 sudo ip link add link enp1s0 name enp1s0.14 type vlan id 14
 sudo ip addr add 192.168.1.102/24 dev enp1s0.14
 sudo ip link set enp1s0.14 up
-
+```
 On the switch side: 
 
 > VLAN settings
@@ -37,8 +38,9 @@ On the switch side:
 
 If you can ping the lidar, make the change permanent by refering to the vlan14:
 
+```
 sudo micro /etc/netplan/90-NM-56a31287-3be5-44c0-afa6-b574bb47f6cc.yaml 
-
+```
 
 
 Diagram saved at : [Husky_network.drawio](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/Husky_network.drawio)
