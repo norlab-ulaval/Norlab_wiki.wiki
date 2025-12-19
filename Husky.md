@@ -41,6 +41,10 @@ If you can ping the lidar, make the change permanent by refering to the vlan14:
 ```
 sudo micro /etc/netplan/90-NM-56a31287-3be5-44c0-afa6-b574bb47f6cc.yaml 
 ```
+Apply the changes : 
+```
+netplan apply
+```
 
 
 Diagram saved at : [Husky_network.drawio](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/Documents/Husky_network.drawio)
