@@ -44,3 +44,15 @@ The password used for the clients to the LDAP server is stored in Norlab's 1Pass
 ### Changing permissions
 Permissions are managed in two places: the Control Panel for Shared Folders and File Station for general directories/files inside a Shared Folder. When modifying the permissions start writing the user's username/group and it will appear:
 <img width="1573" height="941" alt="image" src="https://github.com/user-attachments/assets/b13b4b3d-9b81-4321-ba65-2071587708b2" />
+
+## UPS
+
+UPS (uninterruptible power supply) is a big battery box located under the NAS desk. It serves as an emergency power source when the power outlet voltage drops. In that case, it sends a signal to the Bigfoot NAS, which informs the other NASes, and they all shut down after 5 minutes.
+
+### Basic information:
+- **Model**: APV Back-UPS Pro 1300G/1500G
+- **Installation date**: January 4th 2026
+- **Battery replacement**: 2030
+- **User guide and warranty location**: Office supplies cabinet
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/5f051ff6-6c80-485d-92a0-c5dc9486fcad" />
+
