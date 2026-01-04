@@ -75,6 +75,7 @@
 * [RTS-GT Dataset 2023](https://github.com/norlab-ulaval/Norlab_wiki/wiki/RTS%E2%80%90GT-Dataset-2023)
 * [Deschenes2021 Dataset](https://norlab.s3.valeria.science/deschenes2021_dataset/dataset.zip?AWSAccessKeyId=FOSIRHLLSYU1ZZU5GKBS&Expires=2267380611&Signature=Z4d8OQyuMaf2KdpUbg1B%2BuxnBBI%3D)
 * [[TIGS Dataset]]
+* [[HRMC Dataset]]
 * [[DRIVE Datasets]]
 * [BorealHDR](https://github.com/norlab-ulaval/BorealHDR)
 * [TimberSeg 1.0](https://github.com/norlab-ulaval/logpiles_segmentation)
