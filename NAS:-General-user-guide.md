@@ -50,7 +50,7 @@ Permissions are managed in two places: the Control Panel for Shared Folders and 
 UPS (uninterruptible power supply) is a big battery box located under the NAS desk. It serves as an emergency power source when the power outlet voltage drops. In that case, it sends a signal to the Bigfoot NAS, which informs the other NASes, and they all shut down after 5 minutes.
 
 ### Basic information:
-- **Model**: APV Back-UPS Pro 1300G/1500G
+- **Model**: APV Back-UPS Pro 1500
 - **Installation date**: January 4th 2026
 - **Battery replacement**: 2030
 - **User guide and warranty location**: Office supplies cabinet
