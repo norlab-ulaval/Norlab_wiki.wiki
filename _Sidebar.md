@@ -144,7 +144,6 @@
 * [[NAS: General user guide]]
 * [[NAS: Mounting-on-your-computer]]
 * [[NAS: Link 2 NASes together]]
-* [[NAS: Uploading photos]]
 * [[NAS: Using 10Gbit Eth‐thunderbolt adapter with Bigfoot NAS]]
 * [[NAS: Photos and videos]]
 * [[GPU Servers]]
