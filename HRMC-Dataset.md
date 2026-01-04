@@ -4,7 +4,7 @@
 </p>
 
 ## Download link
-The dataset is available for download <a href="http://norlab.s3.valeria.science">here</a>.
+The dataset is available for download <a href="http://norlab.s3.valeria.science/deschenes2023_dataset/TIGS.zip?AWSAccessKeyId=FOSIRHLLSYU1ZZU5GKBS&Expires=2299607474&Signature=AOMobUpwc6oIyF884MkBfw5H6PU%3D">here</a>.
 
 ## Calibration
 The extrinsic calibration between the lidar and IMU can be published as TFs in ROS 2 Humble using the following launch file:
