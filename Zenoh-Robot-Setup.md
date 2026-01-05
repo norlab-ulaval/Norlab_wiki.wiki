@@ -43,7 +43,7 @@ Wants=network-online.target
 [Service]
 Type=forking
 WorkingDirectory=/home/robot/
-ExecStart=/home/robot/ros2_ws/src/norlab_robot/scripts/startup/launch-zenoh.sh
+ExecStart=/home/robot/ros2_ws/src/norlab_robot/scripts/startup/launch_zenoh.sh
 KillMode=mixed
 KillSignal=SIGINT
 RestartKillSignal=SIGINT
@@ -89,6 +89,15 @@ If you have any other ROS services running at startup, make sure to add the foll
 After=launch_zenoh
 Wants=launch_zenoh
 ```
+To configure the service:
+
+```bash
+sudo chmod +x /home/robot/ros2_ws/src/norlab_robot/scripts/startup/launch-zenoh.sh
+sudo systemctl daemon-reload
+sudo systemctl enable launch-zenoh.service
+sudo systemctl start launch-zenoh.service
+```
+
 Finally, we will need to specify that we want to use `zenoh_rmw` for all our nodes. This can be done by placing 
 ```bash
 export RMW_IMPLEMENTATION=rmw_zenoh_cpp
