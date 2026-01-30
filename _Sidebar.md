@@ -5,19 +5,19 @@
 <details open>
   <summary><h2>Robots<h2></summary>
 
+* [[SSH Config]]
 * [[Warthog]]
+* [[MTT]]
 * [[Anymal]]
-* [[Marmotte]]
 * [[Castor]]
 * [[Husky]]
 * [[Backpack]]
+* [[Falcon]]
 * [[UR10E Robotic Arm]]
 * [[Robotic Total Stations (RTS)]]
 * [[Hedgehog]]
-* [[Falcon]]
-* [[MTT]]
-* [[SSH Config]]
-* [[Mobile lab]]
+* [[Marmotte]]
+
 <!--* [[Common problems Warthog]]-->
 </details>
 
@@ -51,6 +51,7 @@
   <summary><h2>Ressources<h2></summary>
 
 * [[Workshop Inventory]]
+* [[Mobile lab]]
 * [[Lessons Learned]]
 * [[Robots' 3D Models]]
 * [[Order Management]]
