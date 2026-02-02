@@ -41,6 +41,7 @@ and log in
 ## Windows
 
 ### 1. Press Windows key + R
-### 2. Enter `\\` followed by the NAS IP or hostname (for example: `\\nas-bigfoot.norlab.ulaval.ca`)
-### 3. Right-click on the server you want to mount and select *ap network drive
+### 2. Enter `\\` followed by the NAS IP or hostname
+ (for example: `\\nas-bigfoot.norlab.ulaval.ca`)
+### 3. Right-click on the server you want to mount and select map network drive
 ### 4. Check Reconnect at sign-in and Connect using different credentials, then click Finish and log in
