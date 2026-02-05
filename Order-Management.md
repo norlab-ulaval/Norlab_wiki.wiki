@@ -10,6 +10,7 @@ For office stuff:
 For electronics:
 - Digikey
 - Mouser
+    - Write to canadasales@mouser.com with the email template below
 - Sparkfun
 - BestBuy
    - Write directly to Zuccaro, Marco: mzuccaro@bestbuycanada.ca who manages the Ulaval's BestBuy account.
