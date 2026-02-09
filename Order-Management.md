@@ -1,7 +1,10 @@
 Order management at UL is a bit tricky, this page proposes a set of guidelines to help you minimize the time between order and delivery. 
 
+## First step
+Before going to fast and asking for quote, find multiple supplier that have similar product to what you have. Then, verify that the seller is in the official UL supplier list 
+
 ## Authorized sellers
-The University has a list of official sellers from which it is easier to order. You should always try to go with these if possible. Ask Edith to know if a seller is in the list. (Amazon is not, we should avoid it as much as possible)
+The University has a list of official sellers from which it is easier to order. You should always try to go with these if possible. Ask Edith to know if a seller is in the list by sending her the "supplier's name" and the "postal code". Ideally, sed her one message with multiple suppliers to not always poke Edith.  (Amazon is not, we should avoid it as much as possible)
 
 For office stuff:
 - Staples (https://www.eway.ca/fr)
