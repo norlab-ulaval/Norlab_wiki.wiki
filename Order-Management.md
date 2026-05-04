@@ -108,4 +108,14 @@ Merci beaucoup,
 
 Nicolas Samson
 
+
+# The lost & problematic quote
+
+If you do not have any update on an order after two week start asking questions because university is big and orders get lost. 
+ 1. Ask edith with to look if she can have any update and see if the PO is out. 
+ 2. Ask your seller if they have received the PO and if they sent the order. 
+ 3. If not, you can contact the [Finance department](https://www.sf.ulaval.ca/zone-fournisseurs/bon-de-commande
+) to know if they need more informations. 
+4. Then contact back the company to untie any problems. 
+
    
