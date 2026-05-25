@@ -10,6 +10,7 @@ This page documents the assembly and configuration of a custom drone (Falcon), w
 
 ## Table of Content
 The documentation is split in multiple pages for clarity: 
+- [[Getting Started|Getting Started (Falcon)]]
 - [[Hardware Selection|Hardware Selection (Falcon)]]
 - [[Mechanical Considerations|Mechanical Considerations (Falcon)]]
 - [[Electrical Schematics|Electrical Schematics (Falcon)]]
