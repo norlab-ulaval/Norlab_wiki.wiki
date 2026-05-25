@@ -7,7 +7,7 @@ Falcon's hardware was carefully selected to ensure robust and safe flight. A det
 * [Motors and Propellers](#motors-and-propellers)
 * [Electronic Speed Controllers (ESCs)](#electronic-speed-controllers)
 * [Flight Controller](#flight-controller)
-* [Companon Computer](#companion-computer)
+* [Companion Computer](#companion-computer)
 * [GNSS Receiver](#gnss-receiver)
 * [Radio Link](#radio-link)
 
