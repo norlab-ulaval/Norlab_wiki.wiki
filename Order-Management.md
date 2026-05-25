@@ -23,7 +23,7 @@ For electronics:
 For hardware:
 - McMaster-Carr ([Procedure](https://ulavaldti.sharepoint.com/:b:/r/sites/NorLabPartage/Documents%20partages/Administration/Achats/How%20to%20order%20with%20McMaster%20electronic%20basket.pdf?csf=1&web=1&e=gRAXLc))
 - Robotshop
-- Canadian Tire - Vanier ([servicectc101@hotmail.com](mailto:servicectc101@hotmail.com)) 
+- Canadian Tire - Route de l'église ([commandes.ct245@gmail.com](mailto:commandes.ct245@gmail.com)) 
 - Princess Auto
 
 For batteries:
