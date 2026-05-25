@@ -11,18 +11,18 @@ Choose a clear open area with minimal wind for your first flights. Always perfor
 
 # 1. In-Lab System Checks
 
-### Remove Propellers
+## Remove Propellers
 
 Before powering the drone indoors, remove all propellers. This prevents accidental injury during motor tests and system setup.
 
-### Power and Connect the Drone
+## Power and Connect the Drone
 
 1. Insert the battery into the drone.
 2. Fasten the battery securely.
 3. Connect the voltage checker.
 4. Plug in the drone power.
 
-### Setup the Deployment Computer
+## Setup the Deployment Computer
 
 1. Turn on the deployment computer (**Super Rosie**).
 2. Launch **QGroundControl (QGC)**.
@@ -31,7 +31,7 @@ Before powering the drone indoors, remove all propellers. This prevents accident
    - QGC successfully connects to the drone
    - The live camera feed is visible
 
-### Check the Remote Controller
+## Check the Remote Controller
 
 1. Turn on the remote controller.
 2. Flip the 3-way flight mode switch and verify the modes change correctly.
@@ -41,7 +41,7 @@ The three modes should be:
 - **Altitude**
 - **Position**
 
-### Test Motor Arming
+## Test Motor Arming
 
 > **IMPORTANT**  
 > Propellers must still be removed during this test.
