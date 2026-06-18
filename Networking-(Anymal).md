@@ -34,7 +34,7 @@ nmcli connection modify "anymal-d172-wifi"     +ipv4.routes "192.168.0.0/24 192.
 
 ## Sharing the laptop's internet with the robot
 
-The robot already routes its internet via `192.168.0.1` (the router). The router, however, sent internet to the dead `192.168.0.5`. To share the laptop's internet we just repoint the **router's** default route at the current laptop.
+The robot already routes its internet via `192.168.0.1` (the router). The router, however, sends internet traffic to the dead `192.168.0.5`. To share the laptop's internet we just repoint the **router's** default route at the current laptop.
 
 `anymal-share-internet.sh` (run on the laptop) does three things:
 
