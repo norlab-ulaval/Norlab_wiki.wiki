@@ -23,7 +23,7 @@ Connecting to the robot should be straightforward:
 
 However, if you want to have wired internet while being connected to the robot's wifi, it blocks. This is because the robot subnet `192.168.0.0/24` lives **behind** `192.168.123.1`. Without an explicit route, the laptop's `eth0` default route hijacks all `192.168.0.x` traffic, so the robot is only reachable with ethernet unplugged.
 
-**Fix:** route the robot subnet via the wifi router. Made permanent in NetworkManager on the wifi profiles:
+**Fix:** route the robot subnet via the wifi router. Make it permanent in NetworkManager on the wifi profiles:
 
 ```bash
 nmcli connection modify "anymal-d172-wifi-2.4" +ipv4.routes "192.168.0.0/24 192.168.123.1"
