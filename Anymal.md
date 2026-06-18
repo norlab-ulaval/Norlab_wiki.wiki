@@ -1,6 +1,8 @@
 ### Add any interesting information about the Anymal that could help other students
 ---
 
+# [[Networking Guide|Networking (Anymal)]]
+
 # Robot connection information
 Robot name: D172  
 Wifi name: anymal-d172-wifi
