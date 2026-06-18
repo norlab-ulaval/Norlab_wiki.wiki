@@ -12,7 +12,6 @@ An overview of the ANYmal's network configuration.
 | OpenWRT router – robot side     | `192.168.0.1`    | robot's default gateway                 |
 | Robot LPC (`anymal-d172-lpc`)   | `192.168.0.68`   | locomotion PC, gateway `192.168.0.1`    |
 | Robot NPC (`anymal-d172-npc`)   | `192.168.0.69`   | wired `enp0s31f6`, gateway `192.168.0.1`|
-| (legacy) internet gateway slot  | `192.168.0.5`    | router's old default route, now offline |
 
 
 ## SSH Configuration
