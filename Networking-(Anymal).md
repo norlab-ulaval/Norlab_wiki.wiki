@@ -21,7 +21,7 @@ Connecting to the robot should be straightforward:
 1. Connect your computer to `anymal-d172-wifi`
 2. `ssh integration@192.168.0.68`
 
-However, if you want to have internet while being connected to the robot, it blocks. This is because the robot subnet `192.168.0.0/24` lives **behind** `192.168.123.1`. Without an explicit route, the laptop's `eth0` default route hijacks all `192.168.0.x` traffic, so the robot is only reachable with ethernet unplugged.
+However, if you want to have wired internet while being connected to the robot's wifi, it blocks. This is because the robot subnet `192.168.0.0/24` lives **behind** `192.168.123.1`. Without an explicit route, the laptop's `eth0` default route hijacks all `192.168.0.x` traffic, so the robot is only reachable with ethernet unplugged.
 
 **Fix:** route the robot subnet via the wifi router. Made permanent in NetworkManager on the wifi profiles:
 
@@ -29,6 +29,8 @@ However, if you want to have internet while being connected to the robot, it blo
 nmcli connection modify "anymal-d172-wifi-2.4" +ipv4.routes "192.168.0.0/24 192.168.123.1"
 nmcli connection modify "anymal-d172-wifi"     +ipv4.routes "192.168.0.0/24 192.168.123.1"
 ```
+
+> Note: You can also connect you computer to the robot's ethernet port and set a static IP on the 192.168.0.0/24 subnet. 
 
 
 ## Sharing the laptop's internet with the robot
