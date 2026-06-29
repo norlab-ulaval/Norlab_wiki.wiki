@@ -6,3 +6,12 @@ The connectors are as follows:
 - J6 - Amphenol ICC (FCI), 98424-G52-10LF
 - J7 - JST Sales America Inc., BM06B-PASS-TFT(LF)(SN)
 - J10 - Amphenol ICC (FCI), 98424-G52-12LF
+
+Here is the info we have on the pinouts:
+
+<img height="200" alt="105200_J3_PWR" src="https://github.com/user-attachments/assets/924d7079-2b54-4bc3-b00f-255da092a959" />
+<img height="200" alt="105200_J7_RS485" src="https://github.com/user-attachments/assets/f8c34461-58e5-4f7b-945e-d2e1dfb039a8" />
+<img height="200" alt="105200_J10_USB2" src="https://github.com/user-attachments/assets/27098ba4-4e1e-4792-b439-62a04f11ce6c" />
+
+## Internal IMU
+The integrated IMU in the Anymal-D is a Epson M-G365PD: [Datasheet](https://www.epsondevice.com/sensing/en/pdf/m-g365pdc1_pdf1_briefsheet_e_rev20230630.pdf)
