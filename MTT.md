@@ -3,6 +3,18 @@
 - [Owner's Manual](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/mtt/OwnerManual-EN.pdf) ([French version](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/mtt/OwnerManual-FR.pdf))
 - [Electric Hydraulic Actuator (EHA) specs](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/mtt/ElectricHydraulicActuatorSpec.pdf)
 
+
+# Remote usage
+
+<img width="966" height="741" alt="image" src="https://github.com/user-attachments/assets/1fb45a32-2532-45d0-a401-f52099d2d031" />
+
+
+1. 3 s: Set Home (zero calibration). 5 s: Go to Home (deadman required). 
+2. Press once, then A to start replay. Hold deadman during replay 
+3. Press once to release the brake before operation. 
+4. Lock articulation/COM at the current position.
+
+
 # Troubleshooting steps
 
 1. Look for the troubleshooting section in the owner's manual
