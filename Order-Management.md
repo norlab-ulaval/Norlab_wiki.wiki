@@ -17,7 +17,7 @@ For electronics:
 - Sparkfun
 - BestBuy
    - Write directly to Zuccaro, Marco: mzuccaro@bestbuycanada.ca who manages the Ulaval's BestBuy account.
-
+- Canada Computers
 
 
 For hardware:
