@@ -118,4 +118,31 @@ If you do not have any update on an order after two week start asking questions 
 ) to know if they need more informations. 
 4. Then contact back the company to untie any problems. 
 
+# To unlock a Digikey order
+
+Digikey orders used to be simple and arrive within 2-3 days, for a while now, the orders get stuck on a question about customs that the university either does not answer or does not receive. To unlock the order, you can do the following:
+1. Find the order number on the Digikey website and date at which it was entered in the sytem, you will need access to the Norlab digikey account for that.
+2. Write an email to "orders@digikey.com" explaining the problem and specifying the order number and date of the order. The digikey support should write back pretty quickly saying the order is now on the move.
+
+Here's an example of what can be written in the email:
+
+Object: 
+
+Problem with order #99432122 by François Pomerleau Université Laval
+
+Content:
+
+Hi, 
+
+I am writing to you to have information on order # 99432122 which was sent in on 2026-05-26.
+
+When I log into the account on the Digikey website and go to track the order, it tells me that all items on the order are backordered, however, when I look at the list I created to get the quote that was sent for this order, every item is in stock.
+
+Is there a reason why the two systems do not have the same information? The items on this order are needed soon, so I would like to have an update if I need to look elsewhere if the items are actually out of stock. Most of the items are common and listed at over 10,000 available when looking at the list from which the quote was created.
+
+Thanks in advance,
+
+William Dubois
+
+Ph.D. Student under François Pomerleau
    
