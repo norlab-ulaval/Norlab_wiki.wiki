@@ -132,6 +132,7 @@
   <summary><h2>Tips & tricks<h2></summary>
 
 * [[LaTeX]]
+* [[How to synchronize an Overleaf Project with a GitHub repository]]
 * [[Tikz]]
 * [[Raspberry Pi]]
 * [[Troubleshooting Robot URDF (Foxglove Studio)]]
