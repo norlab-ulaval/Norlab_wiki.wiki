@@ -1,6 +1,16 @@
 ## Internal IMU
 The integrated IMU in the Anymal-D is a Epson M-G365PD: [Datasheet](https://www.epsondevice.com/sensing/en/pdf/m-g365pdc1_pdf1_briefsheet_e_rev20230630.pdf)
 
+## Depth Cameras
+
+The anymal is equipped with 4x [Realsense Depth Module D430](https://www.intel.com/content/www/us/en/products/sku/98320/intel-realsense-depth-module-d430/specifications.html) (OEM model with no color sensor). 
+
+## Wide Angle Cameras
+
+The front and back wide angle cameras appear to be Flir/Teledyne Blackfly S, model [BFS-PGE-16S2C-CS](https://www.teledynevisionsolutions.com/products/blackfly-s-gige/?model=BFS-PGE-16S2C-CS&vertical=machine%20vision&segment=iis). 
+
+Connection: GigE Vision, each camera sits on its own isolated PoE-capable subnet (enp4s0 192.168.20.1/24 for front, enp5s0 192.168.30.1/24 for rear), MTU 9000 (jumbo frames) with rx/tx ring buffers bumped via udev.
+
 ## Payload Connectors
 
 The connectors are as follows:
