@@ -11,6 +11,8 @@ The front and back wide angle cameras appear to be Flir/Teledyne Blackfly S, mod
 
 Connection: GigE Vision, each camera sits on its own isolated PoE-capable subnet (enp4s0 192.168.20.1/24 for front, enp5s0 192.168.30.1/24 for rear), MTU 9000 (jumbo frames) with rx/tx ring buffers bumped via udev.
 
+Resolution: 1440×1080, equidistant (fisheye) distortion model
+
 ## Payload Connectors
 
 The connectors are as follows:
