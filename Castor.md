@@ -1,4 +1,16 @@
 ---
+# Wifi & Connect
+
+The router is named `norlab-castor` and to connect to the computer:
+```
+ssh castor-pc
+```
+config avalaible [here](https://github.com/norlab-ulaval/Norlab_wiki/wiki/SSH-Config).
+
+# OS & ROS version
+
+The lenovo computer runs on Ubuntu 24.4 LTS and ROS2 jazzy.
+
 # Network
 Diagram's draw.io file is located [here](https://github.com/norlab-ulaval/Norlab_wiki/blob/main/robots/castor/castor_networking.drawio).
 
