@@ -1,6 +1,5 @@
 # Quebec Music
-Historically, quebec music is often reduced the pop artist that can pass at radio. However, there are a lot of groups that do not play on the radio or that no longer do. 
-Historically, Quebec music is often reduced to the pop artists that can play on the radio. However, there are a lot of groups that do not play on the radio or that no longer do. Thus, this page is to help people who wants to discover Quebec music by genre. The stereotype of Quebec music is someone with a guitar and a mic just singning. While we excel in that genre, there is a lot more.  
+Historically, quebec music is often reduced the pop artist that can pass at radio. However, there are a lot of groups that do not play on the radio or that no longer do. Thus, this page is to help people who wants to discover Quebec music by genre. The stereotype of Quebec music is someone with a guitar and a mic just singning. While we excel in that genre, there is a lot more.  
 
 **Coup de coeur Nicolas Samson**
 * Harmonium (if you like prog rock) 
