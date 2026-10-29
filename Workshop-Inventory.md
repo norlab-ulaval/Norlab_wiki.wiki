@@ -2,7 +2,7 @@
 
 We keep a list of the **standard components** for the workshop to simplify reordering. 
 
-⚠️ [**SPREADSHEET LINK**](https://ulavaldti-my.sharepoint.com/:x:/g/personal/efdau_ulaval_ca/EZs6PzaWf3ZJgrMlgv_kQdkB8LNrNj5vKD7B4p11Tixs-A?e=Na44PT)
+⚠️ [**SPREADSHEET LINK**](https://ulavaldti.sharepoint.com/:x:/r/sites/NorLabPartage/Documents%20partages/Workshop/Workshop%20Inventory.xlsx?d=w3e99ae19df5c47f3be6e1ff83d53c5f6&csf=1&web=1&e=39z9Ro)
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/b9caca04-350d-4a51-833c-bbb02e7447ce" />
 
