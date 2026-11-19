@@ -163,5 +163,5 @@ sudo micro ~/ros2_ws/src/norlab_robot/config/_theodolite.yaml
 # Enable service
 ```
 sudo systemctl daemon-reload
-sudo systemctl enable launch_theodolite.sh
+sudo systemctl enable launch_theodolite.service
 ```
