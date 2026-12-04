@@ -150,6 +150,7 @@
 * [[NAS: Photos and videos]]
 * [[GPU Servers]]
 * [[Mamba Server Setup]]
+* [[Mamba Connection to NAS]]
 * [[Servers]]
 * [[VPN & NAS Connection]]
 </details>
