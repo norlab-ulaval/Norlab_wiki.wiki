@@ -104,7 +104,7 @@ On Synology, `home` is the logged-in user's own folder. pam\_mount (automatic mo
 
 ## Troubleshooting
 
-Do not install `nmcli` it will mess up with the ethernet (internet) connection of device `enp70s0` !!
+Do not install `nmcli` it will mess up with the ethernet (internet) connection of device `enp68s0` !!
 
 | Symptom | Cause | Fix |
 | --- | --- | --- |
