@@ -1,6 +1,6 @@
 # mamba — mounting Bigfoot NAS shares
 
-Dec 4, 2026 · @Effie Daum
+Dec 8, 2026 · @Effie Daum
 
 ## Overview
 
@@ -12,7 +12,7 @@ mamba reaches the Bigfoot NAS (Synology) over a private link through a dedicated
 | mamba, private interface | `enp70s0`, 192.168.2.5/24 (static) |
 | NAS, private address | 192.168.2.1 (campus: 132.203.26.197) |
 | Deployments | NFSv4.1 `/volume2/Deployments` → `/mnt/bigfoot/Deployments`, at boot, readable by all users |
-| User home | SMB `//192.168.2.1/home` → `/home/<user>/nas`, mounted by the user with their DSM password |
+| User home | SMB `//192.168.2.1/home` → `/home/<mamba_user>/nas`, mounted by the user with their DSM password |
 
 ## Network setup on mamba
 
@@ -68,7 +68,7 @@ ls /mnt/bigfoot/Deployments   # as a normal user
 
 ## User home folder (SMB, mounted by the user)
 
-Each user mounts their own NAS home with their DSM password; no password is stored on mamba. It mounts in a subfolder, `~/nas`, so the local home and SSH keys still work when the NAS is down. Example below for user `efdau`; repeat per user.
+Each user mounts their own NAS home with their DSM password; no password is stored on mamba. It mounts in a subfolder, `~/nas`, so the local home and SSH keys still work when the NAS is down.
 
 **On the NAS (DSM):**
 
@@ -80,13 +80,13 @@ Each user mounts their own NAS home with their DSM password; no password is stor
 
 ```bash
 sudo apt install cifs-utils
-sudo mkdir -p /home/<user>/nas && sudo chown <user>:<user> /home/<user>/nas
+sudo mkdir -p /home/<mamba_user>/nas && sudo chown <mamba_user>:<mamba_user> /home/<mamba_user>/nas
 ```
 
 Line in `/etc/fstab` (`user,noauto`: not mounted at boot, the user may mount it, no password in the file):
 
 ```
-//192.168.2.1/home  /home/<user>/nas  cifs  user,noauto,username=<user>,uid=<user>,gid=<user>,file_mode=0600,dir_mode=0700  0  0
+//192.168.2.1/home  /home/<mamba_user>/nas  cifs  user,noauto,username=<nas_user>,uid=<mamba_user>,gid=<mamba_user>,file_mode=0600,dir_mode=0700  0  0
 ```
 
 ```bash
