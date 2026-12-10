@@ -1,6 +1,6 @@
 This guide's purpose is to give a quick overview of how to use the Mamba Server.
 
-Mamba is the lab's GPU server. It has 2 x NVIDIA RTX A6000 (48 GB), 64 CPU threads, and 256 GB of RAM, and runs Debian 13.
+Mamba is the lab's GPU server. It has 2 x NVIDIA RTX PRO 6000 Max-Q (96 GB), 2 x NVIDIA RTX A6000 (48 GB), 64 CPU threads, and 256 GB of RAM, and runs Debian 13.
 Everything that needs a GPU or a lot of CPU runs as a Slurm job.
 
 The admins are David-Alexandre Duclos and Gabriel Jeanson. For how Mamba is set up, see [this guide](https://github.com/norlab-ulaval/Norlab_wiki/wiki/Mamba-Server-Setup-Guide).
@@ -41,10 +41,10 @@ Build the image on your own computer and copy it to Mamba, or build it in a job.
 ```bash
 apptainer build myproject.sif Apptainer.def
 # or
-apptainer build myproject.sif docker://pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime
+apptainer build myproject.sif docker://pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime
 ```
 
-The NVIDIA driver (550) supports **CUDA 12.x**. PyTorch builds for CUDA 12 (`cu124`, `cu126`) work. Builds for CUDA 13 (`cu130`) do not.
+The RTX PRO 6000 needs **CUDA 12.8 or newer**. PyTorch builds for CUDA 12.8 or newer (`cu128`, `cu129`, `cu130`) work on all four GPUs. Older builds (`cu124`, `cu126`) only work on the A6000.
 
 Run your code in the container with `--nv` to see the GPUs, and with `--bind` to mount your data.
 ```bash
@@ -77,10 +77,10 @@ sacct -X           # your finished jobs, with their state
 ```
 
 Things to know:
-- **GPUs.** `--gres=gpu:1` gives you one GPU, and `--gres=gpu:2` gives you both (multi-GPU training). A job without `--gres` sees no GPU. Slurm sets `CUDA_VISIBLE_DEVICES` for you, so don't change it.
+- **GPUs.** `--gres=gpu:1` gives you any free GPU. To choose the type, use `--gres=gpu:pro6000:1` or `--gres=gpu:a6000:1`. For multi-GPU training, ask for two GPUs of the same type, for example `--gres=gpu:pro6000:2`. A job without `--gres` sees no GPU. Slurm sets `CUDA_VISIBLE_DEVICES` for you, so don't change it.
 - **CPUs and memory.** Ask for what you need. Without options, you get 1 core (2 threads) and 8 GB. A job that goes over its `--mem` is killed and shows `OUT_OF_MEMORY` in `sacct`.
 - **Time.** The maximum is **1 day**, and a job asking for more is rejected. For longer training, save checkpoints and resume in a new job.
-- **Fair share.** When the GPUs are busy, the person who used Mamba the least in the last week or two goes first. Running jobs are never stopped.
+- **Fair share.** When the GPUs are busy, the person who used Mamba the least in the last week or two goes first. An RTX PRO 6000 hour counts as twice an A6000 hour. Running jobs are never stopped.
 
 ## Interactive jobs
 
