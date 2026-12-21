@@ -171,23 +171,19 @@ There are **no automatic updates**. Upgrade manually, and plan a reboot after a 
     AccountingStorageType=accounting_storage/slurmdbd
     AccountingStorageHost=localhost
     AccountingStorageEnforce=associations
-    AccountingStorageTRES=gres/gpu,gres/gpu:a6000,gres/gpu:pro6000
+    AccountingStorageTRES=gres/gpu,gres/gpu:a6000,gres/gpu:pro_6000
     JobAcctGatherType=jobacct_gather/cgroup
     PriorityType=priority/multifactor
     PriorityWeightFairshare=10000
     PriorityWeightAge=1000
-    NodeName=mamba CPUs=64 Boards=1 SocketsPerBoard=1 CoresPerSocket=32 ThreadsPerCore=2 RealMemory=265000 Gres=gpu:a6000:2,gpu:pro6000:2
-    PartitionName=gpu Nodes=mamba Default=YES DefaultTime=1-00:00:00 MaxTime=1-00:00:00 TRESBillingWeights="CPU=1.0,GRES/gpu:a6000=16,GRES/gpu:pro6000=32" State=UP
+    NodeName=mamba CPUs=64 Boards=1 SocketsPerBoard=1 CoresPerSocket=32 ThreadsPerCore=2 RealMemory=265000 Gres=gpu:a6000:2,gpu:pro_6000:2
+    PartitionName=gpu Nodes=mamba Default=YES DefaultTime=1-00:00:00 MaxTime=1-00:00:00 TRESBillingWeights="CPU=1.0,GRES/gpu:a6000=16,GRES/gpu:pro_6000=32" State=UP
     ```
-    List the GPUs by type. The numbers below are Mamba's current order. Check which `/dev/nvidiaN` is which card with `grep -h -E 'Model|Minor' /proc/driver/nvidia/gpus/*/information`, and adjust them if the cards move.
+    Let Slurm detect the GPUs each time it starts. The `/dev/nvidiaN` numbers of the cards can change at a reboot, so they are not listed by hand.
     ```
-    sudo nano /etc/slurm/gres.conf
+    echo 'AutoDetect=nvidia' | sudo tee /etc/slurm/gres.conf
     ```
-    ```
-    Name=gpu Type=a6000 File=/dev/nvidia0
-    Name=gpu Type=pro6000 File=/dev/nvidia[1-2]
-    Name=gpu Type=a6000 File=/dev/nvidia3
-    ```
+    Slurm names each GPU type after the card's model, in lowercase with underscores instead of spaces (`nvidia_rtx_a6000` and `nvidia_rtx_pro_6000_blackwell_max-q_workstation_edition`). A type in `slurm.conf` matches every card whose name contains it, so we use `a6000` and `pro_6000`.
     Isolate each job to its CPUs, GPUs, and memory. A job uses at most 96% of its `--mem` in RAM and 4% in swap.
     ```
     sudo nano /etc/slurm/cgroup.conf
@@ -307,8 +303,9 @@ There are **no automatic updates**. Upgrade manually, and plan a reboot after a 
 18. Reboot and check that the node is `idle`.
     ```
     sudo reboot
-    sinfo
+    sinfo -o "%n %G %t"
     ```
+    It should show `mamba gpu:a6000:2(S:0),gpu:pro_6000:2(S:0) idle`. `sudo slurmd -G` lists each card with its detected type and `/dev/nvidiaN`.
 
 # Add a new user
 
