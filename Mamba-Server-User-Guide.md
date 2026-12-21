@@ -77,7 +77,7 @@ sacct -X           # your finished jobs, with their state
 ```
 
 Things to know:
-- **GPUs.** `--gres=gpu:1` gives you any free GPU. To choose the type, use `--gres=gpu:pro6000:1` or `--gres=gpu:a6000:1`. For multi-GPU training, ask for two GPUs of the same type, for example `--gres=gpu:pro6000:2`. A job without `--gres` sees no GPU. Slurm sets `CUDA_VISIBLE_DEVICES` for you, so don't change it.
+- **GPUs.** `--gres=gpu:1` gives you any free GPU. To choose the type, use `--gres=gpu:pro_6000:1` or `--gres=gpu:a6000:1`. For multi-GPU training, ask for two GPUs of the same type, for example `--gres=gpu:pro_6000:2`. A job without `--gres` sees no GPU. Slurm sets `CUDA_VISIBLE_DEVICES` for you, so don't change it.
 - **CPUs and memory.** Ask for what you need. Without options, you get 1 core (2 threads) and 8 GB. A job that goes over its `--mem` is killed and shows `OUT_OF_MEMORY` in `sacct`.
 - **Time.** The maximum is **1 day**, and a job asking for more is rejected. For longer training, save checkpoints and resume in a new job.
 - **Fair share.** When the GPUs are busy, the person who used Mamba the least in the last week or two goes first. An RTX PRO 6000 hour counts as twice an A6000 hour. Running jobs are never stopped.
